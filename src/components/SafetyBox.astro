@@ -1,0 +1,9 @@
+---
+/** Highlighted safety note. Content goes in the slot. */
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<aside class="safety-box" role="note">
+  <p class="safety-title">{title}</p>
+  <slot />
+</aside>

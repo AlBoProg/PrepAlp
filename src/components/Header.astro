@@ -1,0 +1,42 @@
+---
+import Logo from './Logo.astro';
+import { THEMES, LOCALES, themeUrl, homeUrl } from '../data/site.mjs';
+import { t, type Lang } from '../data/ui';
+
+interface Props { lang: Lang; alternates: Partial<Record<Lang, string>> }
+const { lang, alternates } = Astro.props;
+const current = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href={homeUrl(lang)} aria-label={`PrepAlp – ${t(lang).home}`}>
+      <Logo />
+    </a>
+    <nav class="main-nav" aria-label={t(lang).themes}>
+      <ul>
+        {THEMES.map((th) => {
+          const href = themeUrl(lang, th.key);
+          return (
+            <li>
+              <a href={href} aria-current={current.startsWith(href) ? 'page' : undefined}>{th.title[lang]}</a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+    <nav class="lang-switch" aria-label={t(lang).chooseLanguage}>
+      <ul>
+        {LOCALES.map((l) => (
+          <li>
+            <a
+              href={alternates[l as Lang] ?? homeUrl(l)}
+              hreflang={l}
+              lang={l}
+              aria-current={l === lang ? 'true' : undefined}
+            >{l.toUpperCase()}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,40 @@
+---
+import { getProduct, productName, productAnchor, offerHref } from '../lib/products';
+import { t, swissDate, type Lang } from '../data/ui';
+
+interface Props { id: string; lang: Lang; rank?: number }
+const { id, lang, rank } = Astro.props;
+const p = getProduct(id);
+const s = t(lang);
+---
+<article class="product-card" id={productAnchor(p)}>
+  <header>
+    {rank && <span class="rank">{rank}</span>}
+    <div>
+      <h3>{productName(p)}</h3>
+      <p class="best-for">{s.colBestFor}{lang === 'fr' ? ' : ' : ': '}{p.bestFor[lang]}</p>
+    </div>
+  </header>
+  <p class="key-points">{p.keyPoints[lang]}</p>
+  <div class="pros-cons">
+    <div>
+      <h4>{s.pros}</h4>
+      <ul class="pros">{p.pros[lang].map((x) => <li>{x}</li>)}</ul>
+    </div>
+    <div>
+      <h4>{s.cons}</h4>
+      <ul class="cons">{p.cons[lang].map((x) => <li>{x}</li>)}</ul>
+    </div>
+  </div>
+  <footer>
+    <p class="price">
+      <strong>{s.priceRange(p.price.min, p.price.max)}</strong>
+      <span class="muted">{s.checked(swissDate(p.checked))}</span>
+    </p>
+    <div class="offers">
+      {p.offers.map((o) => (
+        <a class="btn" href={offerHref(o)} rel="nofollow sponsored noopener" target="_blank">{s.seePrice(o.merchant)}</a>
+      ))}
+    </div>
+  </footer>
+</article>

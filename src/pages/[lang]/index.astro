@@ -1,0 +1,68 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { LOCALES, THEMES, themeUrl, homeUrl, alternatesFor } from '../../data/site.mjs';
+import { homeText, hubs } from '../../data/hubs';
+import { t, type Lang } from '../../data/ui';
+import { allGuides, urlOf, type Guide } from '../../lib/content';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const h = homeText[lang];
+const latest = (await allGuides()).filter((g) => g.data.lang === lang).slice(0, 6);
+---
+<Base
+  lang={lang}
+  title={h.title}
+  description={h.description}
+  path={homeUrl(lang)}
+  alternates={alternatesFor((l: Lang) => homeUrl(l))}
+  type="website"
+>
+  <section class="home-hero">
+    <div class="wrap">
+      <p class="eyebrow">{s.tagline}</p>
+      <h1>{h.h1}</h1>
+      <p class="lead">{h.lead}</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="themes-h">
+      <h2 id="themes-h">{s.themes}</h2>
+      <ul class="theme-grid">
+        {THEMES.map((th) => (
+          <li>
+            <a class="theme-card" href={themeUrl(lang, th.key)}>
+              <span class="theme-title">{th.title[lang]}</span>
+              <span class="theme-desc">{hubs[th.key][lang].description}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    {latest.length > 0 && (
+      <section aria-labelledby="latest-h">
+        <h2 id="latest-h">{s.latestGuides}</h2>
+        <ul class="card-grid">
+          {latest.map((g: Guide) => (
+            <li class="card">
+              <a href={urlOf(g)}>
+                <Image src={g.data.hero} alt="" width={640} height={360} format="webp" loading="lazy" />
+                <h3>{g.data.title}</h3>
+                <p>{g.data.description}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <p class="safety-line">{h.safety}</p>
+  </div>
+</Base>

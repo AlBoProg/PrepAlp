@@ -1,0 +1,107 @@
+---
+/**
+ * JSON-LD for every page, as one @graph:
+ * Organization + WebSite always; WebPage or Article; BreadcrumbList; FAQPage when questions exist.
+ */
+import { SITE_URL, SITE_NAME, HREFLANG } from '../data/site.mjs';
+import type { Lang } from '../data/ui';
+
+export interface Crumb { name: string; url: string }
+export interface QA { q: string; a: string }
+
+interface Props {
+  lang: Lang;
+  type: 'website' | 'webpage' | 'article';
+  url: string; // absolute
+  title: string;
+  description: string;
+  breadcrumbs?: Crumb[];
+  faq?: QA[];
+  datePublished?: Date;
+  dateModified?: Date;
+  image?: string; // absolute
+}
+
+const { lang, type, url, title, description, breadcrumbs = [], faq = [], datePublished, dateModified, image } = Astro.props;
+
+const orgId = `${SITE_URL}/#organization`;
+const siteId = `${SITE_URL}/#website`;
+
+const graph: Record<string, unknown>[] = [
+  {
+    '@type': 'Organization',
+    '@id': orgId,
+    name: SITE_NAME,
+    url: SITE_URL + '/',
+    logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png`, width: 512, height: 512 },
+    email: 'contact@prepalp.ch',
+    areaServed: 'CH',
+  },
+  {
+    '@type': 'WebSite',
+    '@id': siteId,
+    url: SITE_URL + '/',
+    name: SITE_NAME,
+    publisher: { '@id': orgId },
+    inLanguage: Object.values(HREFLANG),
+  },
+];
+
+const pageNode: Record<string, unknown> = {
+  '@type': 'WebPage',
+  '@id': `${url}#webpage`,
+  url,
+  name: title,
+  description,
+  inLanguage: HREFLANG[lang],
+  isPartOf: { '@id': siteId },
+  ...(breadcrumbs.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
+  ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),
+};
+graph.push(pageNode);
+
+if (type === 'article') {
+  graph.push({
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: title,
+    description,
+    inLanguage: HREFLANG[lang],
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    author: { '@id': orgId },
+    publisher: { '@id': orgId },
+    ...(image ? { image: [image] } : {}),
+    ...(datePublished ? { datePublished: datePublished.toISOString() } : {}),
+    ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),
+  });
+}
+
+if (breadcrumbs.length) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
+    itemListElement: breadcrumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: c.url,
+    })),
+  });
+}
+
+if (faq.length) {
+  graph.push({
+    '@type': 'FAQPage',
+    '@id': `${url}#faq`,
+    inLanguage: HREFLANG[lang],
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  });
+}
+
+const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+---
+<script type="application/ld+json" set:html={json} />

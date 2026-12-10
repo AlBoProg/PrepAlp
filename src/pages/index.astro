@@ -1,0 +1,36 @@
+---
+/** prepalp.ch/ — language selector. No automatic redirect: each language has its own indexable home. */
+import Base from '../layouts/Base.astro';
+import Logo from '../components/Logo.astro';
+import { LOCALES, homeUrl, alternatesFor } from '../data/site.mjs';
+import { homeText } from '../data/hubs';
+import type { Lang } from '../data/ui';
+
+const labels: Record<Lang, { name: string; cta: string }> = {
+  de: { name: 'Deutsch', cta: 'Outdoor-Ratgeber für die Schweiz' },
+  fr: { name: 'Français', cta: 'Guides outdoor pour la Suisse' },
+  it: { name: 'Italiano', cta: 'Guide outdoor per la Svizzera' },
+};
+---
+<Base
+  lang="root"
+  title="PrepAlp – Outdoor · Suisse · Schweiz · Svizzera"
+  description={`${homeText.de.description} ${homeText.fr.description}`}
+  path="/"
+  alternates={alternatesFor((l: Lang) => homeUrl(l))}
+>
+  <section class="lang-picker">
+    <Logo light />
+    <h1 class="visually-hidden">PrepAlp</h1>
+    <ul>
+      {LOCALES.map((l) => (
+        <li>
+          <a href={homeUrl(l)} hreflang={l} lang={l}>
+            <span class="lp-name">{labels[l as Lang].name}</span>
+            <span class="lp-cta">{labels[l as Lang].cta}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

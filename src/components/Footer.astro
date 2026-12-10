@@ -1,0 +1,39 @@
+---
+import Logo from './Logo.astro';
+import { THEMES, FIXED_PAGES, themeUrl, fixedPageUrl, LOCALES, homeUrl, LANGUAGE_NAMES } from '../data/site.mjs';
+import { t, type Lang } from '../data/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const pageTitles: Record<string, Record<Lang, string>> = {
+  about: { de: 'Über uns & Methodik', fr: 'À propos et méthodologie', it: 'Chi siamo e metodologia' },
+  affiliate: { de: 'Affiliate-Hinweis', fr: 'Liens d’affiliation', it: 'Link di affiliazione' },
+  legal: { de: 'Impressum & Datenschutz', fr: 'Mentions légales et confidentialité', it: 'Note legali e privacy' },
+  contact: { de: 'Kontakt', fr: 'Contact', it: 'Contatti' },
+};
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <Logo light />
+      <p class="muted">{t(lang).footerAbout}</p>
+      <p class="emergency">{t(lang).emergency}</p>
+    </div>
+    <nav aria-label={t(lang).themes}>
+      <h2 class="footer-h">{t(lang).themes}</h2>
+      <ul>{THEMES.map((th) => <li><a href={themeUrl(lang, th.key)}>{th.title[lang]}</a></li>)}</ul>
+    </nav>
+    <nav aria-label="PrepAlp">
+      <h2 class="footer-h">PrepAlp</h2>
+      <ul>{FIXED_PAGES.map((p) => <li><a href={fixedPageUrl(lang, p.key)}>{pageTitles[p.key][lang]}</a></li>)}</ul>
+    </nav>
+    <nav aria-label={t(lang).chooseLanguage}>
+      <h2 class="footer-h">{t(lang).chooseLanguage}</h2>
+      <ul>{LOCALES.map((l) => <li><a href={homeUrl(l)} hreflang={l} lang={l}>{LANGUAGE_NAMES[l]}</a></li>)}</ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom muted">
+    <p>© {year} PrepAlp · {t(lang).affiliateShort}</p>
+  </div>
+</footer>

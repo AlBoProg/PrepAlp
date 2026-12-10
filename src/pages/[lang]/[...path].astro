@@ -1,0 +1,212 @@
+---
+/**
+ * One route for every page under /de/, /fr/, /it/:
+ *  - theme hubs      /fr/hiver/
+ *  - guides          /fr/hiver/raquettes-a-neige/
+ *  - fixed pages     /fr/a-propos/, /fr/mentions-legales/ …
+ */
+import { getCollection, render } from 'astro:content';
+import { Image, getImage } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import QuickAnswer from '../../components/QuickAnswer.astro';
+import {
+  LOCALES, THEMES, FIXED_PAGES, themeByKey, themeUrl, fixedPageUrl, homeUrl, absolute, alternatesFor,
+} from '../../data/site.mjs';
+import { hubs } from '../../data/hubs';
+import { t, swissDate, type Lang } from '../../data/ui';
+import { allGuides, urlOf, guideAlternates, relatedGuides, type Guide } from '../../lib/content';
+import { extractFaq } from '../../lib/faq';
+
+export async function getStaticPaths() {
+  const guides = await allGuides();
+  const pages = await getCollection('pages');
+  const paths: any[] = [];
+
+  for (const lang of LOCALES) {
+    for (const th of THEMES) {
+      paths.push({ params: { lang, path: th.slug[lang] }, props: { kind: 'hub', themeKey: th.key } });
+    }
+    for (const fp of FIXED_PAGES) {
+      const entry = pages.find((p) => p.data.key === fp.key && p.data.lang === lang);
+      if (entry) paths.push({ params: { lang, path: fp.slug[lang] }, props: { kind: 'page', entry } });
+    }
+  }
+  for (const g of guides) {
+    paths.push({
+      params: { lang: g.data.lang, path: `${themeByKey(g.data.theme).slug[g.data.lang]}/${g.data.slug}` },
+      props: { kind: 'guide', entry: g },
+    });
+  }
+  return paths;
+}
+
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const props = Astro.props as any;
+const guides = await allGuides();
+const homeCrumb = { name: s.home, url: absolute(homeUrl(lang)) };
+
+let view: any;
+
+if (props.kind === 'hub') {
+  const th = themeByKey(props.themeKey);
+  const text = hubs[th.key][lang];
+  const list = guides.filter((g) => g.data.lang === lang && g.data.theme === th.key);
+  view = {
+    kind: 'hub',
+    title: `${text.h1} | PrepAlp`,
+    description: text.description,
+    path: themeUrl(lang, th.key),
+    alternates: alternatesFor((l: Lang) => themeUrl(l, th.key)),
+    crumbs: [homeCrumb, { name: th.title[lang], url: absolute(themeUrl(lang, th.key)) }],
+    text,
+    list,
+    noindex: list.length === 0, // thin hub: kept out of the index until it has guides
+  };
+} else if (props.kind === 'page') {
+  const entry = props.entry;
+  const { Content } = await render(entry);
+  const path = fixedPageUrl(lang, entry.data.key);
+  view = {
+    kind: 'page',
+    title: `${entry.data.title} | PrepAlp`,
+    description: entry.data.description,
+    path,
+    alternates: alternatesFor((l: Lang) => fixedPageUrl(l, entry.data.key)),
+    crumbs: [homeCrumb, { name: entry.data.title, url: absolute(path) }],
+    entry,
+    Content,
+  };
+} else {
+  const g: Guide = props.entry;
+  const th = themeByKey(g.data.theme);
+  const { Content, headings } = await render(g);
+  const og = await getImage({ src: g.data.hero, width: 1200, height: 630, format: 'jpg', fit: 'cover' });
+  view = {
+    kind: 'guide',
+    title: `${g.data.title} | PrepAlp`,
+    description: g.data.description,
+    path: urlOf(g),
+    alternates: guideAlternates(g, guides),
+    crumbs: [
+      homeCrumb,
+      { name: th.title[lang], url: absolute(themeUrl(lang, th.key)) },
+      { name: g.data.title, url: absolute(urlOf(g)) },
+    ],
+    g,
+    th,
+    Content,
+    toc: headings.filter((h) => h.depth === 2),
+    faq: extractFaq(g.body ?? ''),
+    related: relatedGuides(g, guides),
+    ogImage: absolute(og.src),
+  };
+}
+---
+<Base
+  lang={lang}
+  title={view.title}
+  description={view.description}
+  path={view.path}
+  alternates={view.alternates}
+  type={view.kind === 'guide' ? 'article' : 'webpage'}
+  breadcrumbs={view.crumbs}
+  faq={view.faq}
+  datePublished={view.g?.data.published}
+  dateModified={view.g?.data.updated ?? view.entry?.data.updated}
+  ogImage={view.ogImage}
+  noindex={view.noindex}
+>
+  <div class="wrap">
+    <Breadcrumbs items={view.crumbs} />
+
+    {view.kind === 'hub' && (
+      <>
+        <header class="page-head">
+          <h1>{view.text.h1}</h1>
+          {view.text.intro.map((p: string) => <p class="lead">{p}</p>)}
+        </header>
+        <section aria-labelledby="hub-guides">
+          <h2 id="hub-guides">{s.hubGuides}</h2>
+          {view.list.length > 0 ? (
+            <ul class="card-grid">
+              {view.list.map((g: Guide) => (
+                <li class="card">
+                  <a href={urlOf(g)}>
+                    <Image src={g.data.hero} alt="" width={640} height={360} format="webp" loading="lazy" />
+                    <h3>{g.data.title}</h3>
+                    <p>{g.data.description}</p>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="muted">{s.hubEmpty}</p>
+          )}
+          {view.text.planned.length > 0 && (
+            <ul class="planned">{view.text.planned.map((x: string) => <li>{x}</li>)}</ul>
+          )}
+        </section>
+      </>
+    )}
+
+    {view.kind === 'page' && (
+      <article class="prose page">
+        <h1>{view.entry.data.title}</h1>
+        <view.Content />
+        <p class="muted small">{s.updated} {swissDate(view.entry.data.updated)}</p>
+      </article>
+    )}
+
+    {view.kind === 'guide' && (
+      <article class="guide">
+        <header class="page-head">
+          <h1>{view.g.data.title}</h1>
+          <p class="meta muted">
+            {s.by} · {s.updated} <time datetime={view.g.data.updated.toISOString().slice(0, 10)}>{swissDate(view.g.data.updated)}</time>
+          </p>
+        </header>
+
+        <Image
+          class="hero"
+          src={view.g.data.hero}
+          alt={view.g.data.heroAlt}
+          width={1200}
+          height={675}
+          format="webp"
+          loading="eager"
+          fetchpriority="high"
+        />
+
+        <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} />
+
+        {view.toc.length > 2 && (
+          <nav class="toc" aria-label={s.toc}>
+            <p class="toc-title">{s.toc}</p>
+            <ol>{view.toc.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </nav>
+        )}
+
+        <div class="prose">
+          <view.Content />
+        </div>
+
+        {view.g.data.sources.length > 0 && (
+          <section class="sources" aria-labelledby="sources-h">
+            <h2 id="sources-h">{s.sources}</h2>
+            <ul>{view.g.data.sources.map((src: any) => <li><a href={src.url} rel="noopener" target="_blank">{src.label}</a></li>)}</ul>
+          </section>
+        )}
+
+        <nav class="related" aria-labelledby="related-h">
+          <h2 id="related-h">{s.related}</h2>
+          <ul>
+            <li><a href={themeUrl(lang, view.th.key)}>{s.backToHub(view.th.title[lang])}</a></li>
+            {view.related.map((r: Guide) => <li><a href={urlOf(r)}>{r.data.title}</a></li>)}
+          </ul>
+        </nav>
+      </article>
+    )}
+  </div>
+</Base>

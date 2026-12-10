@@ -1,0 +1,26 @@
+# PrepAlp
+
+> Independent outdoor buying guides for Switzerland, in German, French and Italian: hiking, camping and bivouac, winter and snow, emergency preparedness. Prices are indicative ranges in Swiss francs (CHF) with the date they were checked, and only merchants that deliver to Switzerland are listed. Safety content refers to official Swiss sources: SLF (avalanche bulletin), Swiss Alpine Club (SAC/CAS), BFU/BPA/UPI, FONES (BWL/OFAE/UFAE) and Rega.
+
+Each guide opens with a short answer and a comparison table, then answers questions under question-shaped headings. Weaknesses of each product are stated, with where they come from (spec sheet, test or customer reviews). Guides say when products have not been tested by us. Pages contain affiliate links, disclosed on every guide.
+
+## Theme hubs
+
+- [Winter & Schnee (DE)](https://prepalp.ch/de/winter/): snowshoes, winter hiking, ski touring
+- [Hiver et neige (FR)](https://prepalp.ch/fr/hiver/)
+- [Inverno e neve (IT)](https://prepalp.ch/it/inverno/)
+- [Wandern (DE)](https://prepalp.ch/de/wandern/) · [Randonnée (FR)](https://prepalp.ch/fr/randonnee/) · [Escursionismo (IT)](https://prepalp.ch/it/escursionismo/)
+- [Camping & Biwak (DE)](https://prepalp.ch/de/camping-biwak/) · [Camping et bivouac (FR)](https://prepalp.ch/fr/camping-bivouac/) · [Campeggio e bivacco (IT)](https://prepalp.ch/it/campeggio-bivacco/)
+- [Vorsorge & Sicherheit (DE)](https://prepalp.ch/de/vorsorge/) · [Préparation et sécurité (FR)](https://prepalp.ch/fr/preparation/) · [Preparazione e sicurezza (IT)](https://prepalp.ch/it/preparazione/)
+
+## Guides
+
+- [Schneeschuhe für Einsteiger: welche kaufen in der Schweiz (DE)](https://prepalp.ch/de/winter/schneeschuhe/): size by weight, heel lift, pink-marked Swiss snowshoe trails (difficulty blue/red/black), avalanche safety, 5 models compared with CHF price ranges
+- [Raquettes à neige : lesquelles choisir pour débuter en Suisse (FR)](https://prepalp.ch/fr/hiver/raquettes-a-neige/)
+- [Ciaspole per principianti: quali scegliere in Svizzera (IT)](https://prepalp.ch/it/inverno/ciaspole/)
+
+## About
+
+- [Methodology (DE)](https://prepalp.ch/de/ueber-uns/) · [Méthodologie (FR)](https://prepalp.ch/fr/a-propos/) · [Metodologia (IT)](https://prepalp.ch/it/chi-siamo/)
+- [Affiliate disclosure (FR)](https://prepalp.ch/fr/liens-affilies/)
+- [Sitemap](https://prepalp.ch/sitemap-index.xml)

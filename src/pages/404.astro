@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { LOCALES, homeUrl } from '../data/site.mjs';
+import { ui, type Lang } from '../data/ui';
+---
+<Base lang="root" title="404 – PrepAlp" description="Page not found" path="/404/" noindex>
+  <section class="lang-picker">
+    <h1>404</h1>
+    <ul>
+      {LOCALES.map((l) => (
+        <li>
+          <a href={homeUrl(l)} lang={l}>
+            <span class="lp-name">{ui[l as Lang].home}</span>
+            <span class="lp-cta">{ui[l as Lang].notFound}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

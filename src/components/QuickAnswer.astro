@@ -1,0 +1,41 @@
+---
+/** Direct answer (2–3 lines) + comparison table, shown first on every guide. */
+import { getProducts, productName, productAnchor } from '../lib/products';
+import { t, swissDate, type Lang } from '../data/ui';
+
+interface Props { lang: Lang; answer: string; products: string[] }
+const { lang, answer, products } = Astro.props;
+const s = t(lang);
+const items = getProducts(products);
+const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null;
+---
+<section class="quick-answer" aria-labelledby="quick-answer-h">
+  <h2 id="quick-answer-h">{s.quickAnswer}</h2>
+  <p class="answer">{answer}</p>
+  {items.length > 0 && (
+    <div class="table-wrap">
+      <table>
+        <caption>{s.compareTitle}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{s.colModel}</th>
+            <th scope="col">{s.colBestFor}</th>
+            <th scope="col">{s.colKey}</th>
+            <th scope="col">{s.colPrice}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {items.map((p) => (
+            <tr>
+              <th scope="row"><a href={`#${productAnchor(p)}`}>{productName(p)}</a></th>
+              <td>{p.bestFor[lang]}</td>
+              <td>{p.keyPoints[lang]}</td>
+              <td class="nowrap">{s.priceRange(p.price.min, p.price.max)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {checked && <p class="table-note muted">{s.priceNote} {s.checked(swissDate(checked))}.</p>}
+    </div>
+  )}
+</section>
