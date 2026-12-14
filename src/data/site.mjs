@@ -35,6 +35,12 @@ export const THEMES = [
     title: { de: 'Vorsorge & Sicherheit', fr: 'Préparation et sécurité', it: 'Preparazione e sicurezza' },
     icon: 'shield',
   },
+  {
+    key: 'destinations',
+    slug: { de: 'wohin', fr: 'ou-aller', it: 'dove-andare' },
+    title: { de: 'Wohin', fr: 'Où aller', it: 'Dove andare' },
+    icon: 'map',
+  },
 ];
 
 /** Fixed pages (E-E-A-T and Swiss legal requirements). */

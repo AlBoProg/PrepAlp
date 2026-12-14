@@ -111,6 +111,32 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       planned: ['Scorte d’emergenza in Svizzera: la lista completa', 'La migliore radio d’emergenza per la Svizzera (DAB+ e FM)', 'Kit d’emergenza per l’auto in inverno'],
     },
   },
+  destinations: {
+    de: {
+      h1: 'Wohin in der Schweiz: Touren nach Region',
+      description: 'Markierte Schneeschuh- und Winterrouten in der Schweiz, Region für Region, mit Schwierigkeit, Länge und Zugang.',
+      intro: [
+        'Wo kann man in der Schweiz Schneeschuhwandern? Hier sammeln wir markierte Routen Kanton für Kanton, mit Schwierigkeit, Länge und Ausgangspunkt. Für die passende Ausrüstung siehe unsere Kaufberatung.',
+      ],
+      planned: ['Schneeschuhwandern im Kanton Waadt', 'Schneeschuhwandern im Wallis', 'Winterwandern in der Westschweiz'],
+    },
+    fr: {
+      h1: 'Où aller en Suisse : itinéraires par région',
+      description: 'Itinéraires raquettes et randonnée hivernale balisés en Suisse, région par région, avec difficulté, distance et accès.',
+      intro: [
+        'Où faire des raquettes en Suisse ? Nous rassemblons ici des itinéraires balisés canton par canton, avec difficulté, distance et point de départ. Pour l’équipement, voyez nos guides d’achat.',
+      ],
+      planned: ['Raquettes à neige dans le canton de Vaud', 'Raquettes à neige en Valais', 'Randonnée hivernale en Suisse romande'],
+    },
+    it: {
+      h1: 'Dove andare in Svizzera: itinerari per regione',
+      description: 'Percorsi con le ciaspole ed escursioni invernali segnalati in Svizzera, regione per regione, con difficoltà, distanza e accesso.',
+      intro: [
+        'Dove ciaspolare in Svizzera? Qui raccogliamo percorsi segnalati cantone per cantone, con difficoltà, distanza e punto di partenza. Per l’attrezzatura vedi le nostre guide all’acquisto.',
+      ],
+      planned: ['Ciaspole nel Canton Vaud', 'Ciaspole in Vallese', 'Escursioni invernali nella Svizzera romanda'],
+    },
+  },
 };
 
 /** Home page copy */

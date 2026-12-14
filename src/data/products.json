@@ -6,9 +6,15 @@
       "brand": "Quechua",
       "model": "SH500 Mountain",
       "category": "snowshoes",
-      "price": { "min": 105, "max": 120 },
+      "price": {
+        "min": 105,
+        "max": 120
+      },
       "checked": "2026-12-10",
-      "specs": { "frame": "plastic", "heelLift": true },
+      "specs": {
+        "frame": "plastic",
+        "heelLift": true
+      },
       "bestFor": {
         "de": "Erste Touren mit kleinem Budget",
         "fr": "Premières sorties à petit budget",
@@ -20,18 +26,43 @@
         "it": "Superficie media, alzatacco"
       },
       "pros": {
-        "de": ["Tiefster Preis unserer Auswahl", "Steighilfe für die Aufstiege", "Ersatzteile und Reparatur in den Decathlon-Werkstätten"],
-        "fr": ["Le prix le plus bas de notre sélection", "Cale de montée pour les montées", "Pièces et réparation dans les ateliers Decathlon"],
-        "it": ["Il prezzo più basso della nostra selezione", "Alzatacco per le salite", "Ricambi e riparazione nei laboratori Decathlon"]
+        "de": [
+          "Tiefster Preis unserer Auswahl",
+          "Steighilfe für die Aufstiege",
+          "Ersatzteile und Reparatur in den Decathlon-Werkstätten"
+        ],
+        "fr": [
+          "Le prix le plus bas de notre sélection",
+          "Cale de montée pour les montées",
+          "Pièces et réparation dans les ateliers Decathlon"
+        ],
+        "it": [
+          "Il prezzo più basso della nostra selezione",
+          "Alzatacco per le salite",
+          "Ricambi e riparazione nei laboratori Decathlon"
+        ]
       },
       "cons": {
-        "de": ["Weniger steif und griffig als die Modelle der Oberklasse auf hartem Schnee", "Fast nur bei Decathlon erhältlich"],
-        "fr": ["Moins rigide et moins accrocheuse que le haut de gamme sur neige dure", "Vendue presque uniquement chez Decathlon"],
-        "it": ["Meno rigida e meno aggrappante dei modelli di fascia alta sulla neve dura", "In vendita quasi solo da Decathlon"]
+        "de": [
+          "Weniger steif und griffig als die Modelle der Oberklasse auf hartem Schnee",
+          "Fast nur bei Decathlon erhältlich"
+        ],
+        "fr": [
+          "Moins rigide et moins accrocheuse que le haut de gamme sur neige dure",
+          "Vendue presque uniquement chez Decathlon"
+        ],
+        "it": [
+          "Meno rigida e meno aggrappante dei modelli di fascia alta sulla neve dura",
+          "In vendita quasi solo da Decathlon"
+        ]
       },
       "consSource": "Spec comparison; only 11 reviews on decathlon.fr at check date — to confirm with reviews",
       "offers": [
-        { "merchant": "Decathlon", "url": "https://decathlon.ch/en/p/raquettes-a-neige-moyens-tamis-quechua-sh500-mountain/_/R-p-335958", "affiliateUrl": null }
+        {
+          "merchant": "Decathlon",
+          "url": "https://decathlon.ch/en/p/raquettes-a-neige-moyens-tamis-quechua-sh500-mountain/_/R-p-335958",
+          "affiliateUrl": null
+        }
       ]
     },
     {
@@ -39,9 +70,15 @@
       "brand": "TSL",
       "model": "325 Original 2",
       "category": "snowshoes",
-      "price": { "min": 130, "max": 150 },
+      "price": {
+        "min": 130,
+        "max": 150
+      },
       "checked": "2026-12-10",
-      "specs": { "frame": "plastic", "heelLift": true },
+      "specs": {
+        "frame": "plastic",
+        "heelLift": true
+      },
       "bestFor": {
         "de": "Regelmässige Touren auf markierten Trails",
         "fr": "Sorties régulières sur sentiers balisés",
@@ -53,18 +90,43 @@
         "it": "Specialista francese, 3 misure"
       },
       "pros": {
-        "de": ["Marke, die sich auf Schneeschuhe spezialisiert hat", "In drei Grössen (305, 325, 345) je nach Körpergewicht", "In der Schweiz bei vielen Händlern erhältlich"],
-        "fr": ["Marque spécialisée dans la raquette", "Trois tailles (305, 325, 345) selon votre poids", "Facile à trouver chez de nombreux marchands suisses"],
-        "it": ["Marca specializzata nelle ciaspole", "Tre misure (305, 325, 345) secondo il peso", "Facile da trovare presso molti rivenditori svizzeri"]
+        "de": [
+          "Marke, die sich auf Schneeschuhe spezialisiert hat",
+          "In drei Grössen (305, 325, 345) je nach Körpergewicht",
+          "In der Schweiz bei vielen Händlern erhältlich"
+        ],
+        "fr": [
+          "Marque spécialisée dans la raquette",
+          "Trois tailles (305, 325, 345) selon votre poids",
+          "Facile à trouver chez de nombreux marchands suisses"
+        ],
+        "it": [
+          "Marca specializzata nelle ciaspole",
+          "Tre misure (305, 325, 345) secondo il peso",
+          "Facile da trovare presso molti rivenditori svizzeri"
+        ]
       },
       "cons": {
-        "de": ["Kein Metallrahmen: weniger Halt auf vereistem Schnee", "Gewichtsbereich der Grösse vor dem Kauf prüfen"],
-        "fr": ["Pas de cadre métal : moins d’accroche sur neige glacée", "Bien vérifier la plage de poids de la taille avant d’acheter"],
-        "it": ["Nessun telaio in metallo: meno presa sulla neve ghiacciata", "Verificare la fascia di peso della misura prima dell’acquisto"]
+        "de": [
+          "Kein Metallrahmen: weniger Halt auf vereistem Schnee",
+          "Gewichtsbereich der Grösse vor dem Kauf prüfen"
+        ],
+        "fr": [
+          "Pas de cadre métal : moins d’accroche sur neige glacée",
+          "Bien vérifier la plage de poids de la taille avant d’acheter"
+        ],
+        "it": [
+          "Nessun telaio in metallo: meno presa sulla neve ghiacciata",
+          "Verificare la fascia di peso della misura prima dell’acquisto"
+        ]
       },
       "consSource": "Spec comparison — to confirm with customer reviews",
       "offers": [
-        { "merchant": "Manor", "url": "https://www.manor.ch/fr/p/10001306669", "affiliateUrl": null }
+        {
+          "merchant": "Manor",
+          "url": "https://www.manor.ch/fr/p/10001306669",
+          "affiliateUrl": null
+        }
       ]
     },
     {
@@ -72,9 +134,15 @@
       "brand": "MSR",
       "model": "Evo Trail",
       "category": "snowshoes",
-      "price": { "min": 140, "max": 175 },
+      "price": {
+        "min": 140,
+        "max": 175
+      },
       "checked": "2026-12-10",
-      "specs": { "frame": "plastic deck with steel traction rails", "heelLift": false },
+      "specs": {
+        "frame": "plastic deck with steel traction rails",
+        "heelLift": true
+      },
       "bestFor": {
         "de": "Robustheit und intensive Nutzung",
         "fr": "Robustesse et usage intensif",
@@ -86,18 +154,43 @@
         "it": "Piastra in plastica monoblocco, binari in acciaio"
       },
       "pros": {
-        "de": ["Sehr robuste, einfache Bauweise", "Stahlschienen für guten Halt", "Mit «Evo Tails» verlängerbar für Tiefschnee (Zubehör)"],
-        "fr": ["Construction très robuste et simple", "Rails en acier pour une bonne accroche", "Rallonges « Evo Tails » en option pour la poudreuse"],
-        "it": ["Costruzione molto robusta e semplice", "Binari in acciaio per una buona presa", "Prolunghe «Evo Tails» opzionali per la neve fresca"]
+        "de": [
+          "Sehr robuste, einfache Bauweise",
+          "Stahlschienen für guten Halt",
+          "Mit «Evo Tails» verlängerbar für Tiefschnee (Zubehör)"
+        ],
+        "fr": [
+          "Construction très robuste et simple",
+          "Rails en acier pour une bonne accroche",
+          "Rallonges « Evo Tails » en option pour la poudreuse"
+        ],
+        "it": [
+          "Costruzione molto robusta e semplice",
+          "Binari in acciaio per una buona presa",
+          "Prolunghe «Evo Tails» opzionali per la neve fresca"
+        ]
       },
       "cons": {
-        "de": ["Keine Steighilfe in der Trail-Version", "Für Tiefschnee braucht es die Verlängerungen (Zusatzkosten)"],
-        "fr": ["Pas de cale de montée sur la version Trail", "Rallonges à acheter en plus pour la neige profonde"],
-        "it": ["Nessun alzatacco nella versione Trail", "Prolunghe da acquistare a parte per la neve profonda"]
+        "de": [
+          "Nur bis 80 kg Körpergewicht (mit Gepäck)",
+          "Für Tiefschnee braucht es die Verlängerungen (Zusatzkosten)"
+        ],
+        "fr": [
+          "Jusqu’à 80 kg seulement (chargement compris)",
+          "Rallonges à acheter en plus pour la neige profonde"
+        ],
+        "it": [
+          "Solo fino a 80 kg (zaino compreso)",
+          "Prolunghe da acquistare a parte per la neve profonda"
+        ]
       },
-      "consSource": "Spec comparison — to confirm with customer reviews",
+      "consSource": "Specs Bergzeit (Steighilfe vorhanden, max. 80 kg) — mit Kundenmeinungen zu bestätigen",
       "offers": [
-        { "merchant": "Oliunid", "url": "https://www.oliunid.com/fr_ch/autres-activites/neve/raquettes-a-neige", "affiliateUrl": null }
+        {
+          "merchant": "Galaxus",
+          "url": "https://www.galaxus.ch/en/s3/product/msr-evo-trail-22-snowshoes-21628355",
+          "affiliateUrl": null
+        }
       ]
     },
     {
@@ -105,9 +198,21 @@
       "brand": "TSL",
       "model": "Symbioz Access",
       "category": "snowshoes",
-      "price": { "min": 210, "max": 240 },
+      "price": {
+        "min": 210,
+        "max": 240
+      },
       "checked": "2026-12-10",
-      "specs": { "frame": "flexible plastic (Hyperflex)", "heelLift": true, "weightGramsPairM": 1820, "maxLoadKg": { "S": 80, "M": 120, "L": 140 } },
+      "specs": {
+        "frame": "flexible plastic (Hyperflex)",
+        "heelLift": true,
+        "weightGramsPairM": 1820,
+        "maxLoadKg": {
+          "S": 80,
+          "M": 120,
+          "L": 140
+        }
+      },
       "bestFor": {
         "de": "Komfort und natürliches Abrollen",
         "fr": "Confort et déroulé du pied naturel",
@@ -119,19 +224,48 @@
         "it": "Telaio flessibile, attacco a cricchetto, fino a 140 kg"
       },
       "pros": {
-        "de": ["Flexibler Rahmen passt sich dem Gelände an", "Schnelle Ratschenbindung mit gespeicherter Schuhgrösse", "Drei Grössen: bis 80, 120 oder 140 kg"],
-        "fr": ["Cadre flexible qui épouse le terrain", "Fixation à cliquet rapide, pointure mémorisée", "Trois tailles : jusqu’à 80, 120 ou 140 kg"],
-        "it": ["Telaio flessibile che si adatta al terreno", "Attacco a cricchetto rapido, misura memorizzata", "Tre misure: fino a 80, 120 o 140 kg"]
+        "de": [
+          "Flexibler Rahmen passt sich dem Gelände an",
+          "Schnelle Ratschenbindung mit gespeicherter Schuhgrösse",
+          "Drei Grössen: bis 80, 120 oder 140 kg"
+        ],
+        "fr": [
+          "Cadre flexible qui épouse le terrain",
+          "Fixation à cliquet rapide, pointure mémorisée",
+          "Trois tailles : jusqu’à 80, 120 ou 140 kg"
+        ],
+        "it": [
+          "Telaio flessibile che si adatta al terreno",
+          "Attacco a cricchetto rapido, misura memorizzata",
+          "Tre misure: fino a 80, 120 o 140 kg"
+        ]
       },
       "cons": {
-        "de": ["Deutlich teurer als die Einsteigermodelle", "Laut einer Kundenbewertung eher wenig Auftrieb in tiefem, unverspurtem Schnee"],
-        "fr": ["Nettement plus chère que les modèles d’entrée de gamme", "Selon un avis client, portance un peu juste en neige profonde non tracée"],
-        "it": ["Decisamente più cara dei modelli entry level", "Secondo una recensione, galleggiamento limitato nella neve profonda non battuta"]
+        "de": [
+          "Deutlich teurer als die Einsteigermodelle",
+          "Laut einer Kundenbewertung eher wenig Auftrieb in tiefem, unverspurtem Schnee"
+        ],
+        "fr": [
+          "Nettement plus chère que les modèles d’entrée de gamme",
+          "Selon un avis client, portance un peu juste en neige profonde non tracée"
+        ],
+        "it": [
+          "Decisamente più cara dei modelli entry level",
+          "Secondo una recensione, galleggiamento limitato nella neve profonda non battuta"
+        ]
       },
       "consSource": "Bergfreunde.ch: 2 reviews (5/5), one mentions limited flotation in deep untracked snow",
       "offers": [
-        { "merchant": "Bergfreunde", "url": "https://www.berg-freunde.ch/tsl-symbioz-access-schneeschuhe/", "affiliateUrl": null },
-        { "merchant": "Galaxus", "url": "https://www.galaxus.ch/en/s3/product/tsl-hyperflex-2067-snowshoes-12204405", "affiliateUrl": null }
+        {
+          "merchant": "Bergfreunde",
+          "url": "https://www.berg-freunde.ch/tsl-symbioz-access-schneeschuhe/",
+          "affiliateUrl": null
+        },
+        {
+          "merchant": "Galaxus",
+          "url": "https://www.galaxus.ch/en/s3/product/tsl-hyperflex-2067-snowshoes-12204405",
+          "affiliateUrl": null
+        }
       ]
     },
     {
@@ -139,9 +273,15 @@
       "brand": "MSR",
       "model": "Lightning Ascent",
       "category": "snowshoes",
-      "price": { "min": 265, "max": 335 },
+      "price": {
+        "min": 265,
+        "max": 335
+      },
       "checked": "2026-12-10",
-      "specs": { "frame": "aluminium, 360° traction", "heelLift": true },
+      "specs": {
+        "frame": "aluminium, 360° traction",
+        "heelLift": true
+      },
       "bestFor": {
         "de": "Steiles Gelände und harter Schnee",
         "fr": "Terrain raide et neige dure",
@@ -153,18 +293,43 @@
         "it": "Telaio in alluminio con presa perimetrale, alzatacco"
       },
       "pros": {
-        "de": ["Maximaler Halt auf hartem Schnee und in Querungen", "Steighilfe für lange Aufstiege", "Für anspruchsvolle Touren gebaut"],
-        "fr": ["Accroche maximale sur neige dure et en dévers", "Cale de montée pour les longues montées", "Conçue pour les sorties exigeantes"],
-        "it": ["Presa massima su neve dura e nei traversi", "Alzatacco per le salite lunghe", "Progettata per uscite impegnative"]
+        "de": [
+          "Maximaler Halt auf hartem Schnee und in Querungen",
+          "Steighilfe für lange Aufstiege",
+          "Für anspruchsvolle Touren gebaut"
+        ],
+        "fr": [
+          "Accroche maximale sur neige dure et en dévers",
+          "Cale de montée pour les longues montées",
+          "Conçue pour les sorties exigeantes"
+        ],
+        "it": [
+          "Presa massima su neve dura e nei traversi",
+          "Alzatacco per le salite lunghe",
+          "Progettata per uscite impegnative"
+        ]
       },
       "cons": {
-        "de": ["Teuerstes Modell unserer Auswahl", "Für einfache, markierte Trails überdimensioniert"],
-        "fr": ["Le modèle le plus cher de notre sélection", "Surdimensionnée pour les sentiers balisés faciles"],
-        "it": ["Il modello più caro della nostra selezione", "Sovradimensionata per i percorsi segnalati facili"]
+        "de": [
+          "Teuerstes Modell unserer Auswahl",
+          "Für einfache, markierte Trails überdimensioniert"
+        ],
+        "fr": [
+          "Le modèle le plus cher de notre sélection",
+          "Surdimensionnée pour les sentiers balisés faciles"
+        ],
+        "it": [
+          "Il modello più caro della nostra selezione",
+          "Sovradimensionata per i percorsi segnalati facili"
+        ]
       },
       "consSource": "Spec comparison — to confirm with customer reviews",
       "offers": [
-        { "merchant": "Oliunid", "url": "https://www.oliunid.com/fr_ch/autres-activites/neve/raquettes-a-neige", "affiliateUrl": null }
+        {
+          "merchant": "Galaxus",
+          "url": "https://www.galaxus.ch/en/s3/product/msr-lightning-ascent-2205-snowshoes-11852228",
+          "affiliateUrl": null
+        }
       ]
     }
   ]

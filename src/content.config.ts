@@ -9,7 +9,7 @@ const guides = defineCollection({
     z.object({
       key: z.string(), // same value in every language: links the translations
       lang: z.enum(['de', 'fr', 'it']),
-      theme: z.enum(['winter', 'hiking', 'camping', 'prep']),
+      theme: z.enum(['winter', 'hiking', 'camping', 'prep', 'destinations']),
       slug: z.string(),
       title: z.string(),
       description: z.string().max(170),
