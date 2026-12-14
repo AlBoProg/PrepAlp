@@ -168,16 +168,19 @@ if (props.kind === 'hub') {
           </p>
         </header>
 
-        <Image
-          class="hero"
-          src={view.g.data.hero}
-          alt={view.g.data.heroAlt}
-          width={1200}
-          height={675}
-          format="webp"
-          loading="eager"
-          fetchpriority="high"
-        />
+        <figure class="hero-figure">
+          <Image
+            class="hero"
+            src={view.g.data.hero}
+            alt={view.g.data.heroAlt}
+            width={1200}
+            height={675}
+            format="webp"
+            loading="eager"
+            fetchpriority="high"
+          />
+          {view.g.data.heroCaption && <figcaption class="hero-caption muted">{view.g.data.heroCaption}</figcaption>}
+        </figure>
 
         <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} />
 

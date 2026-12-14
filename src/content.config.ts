@@ -19,6 +19,7 @@ const guides = defineCollection({
       sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
       hero: image(),
       heroAlt: z.string(),
+      heroCaption: z.string().optional(),
       published: z.coerce.date(),
       updated: z.coerce.date(),
       draft: z.boolean().default(false),

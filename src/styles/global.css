@@ -71,7 +71,9 @@ table { border-collapse: collapse; width: 100%; }
 
 /* Guide */
 .guide { padding-bottom: 40px; }
-.hero { width: 100%; max-width: 1200px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); margin: 20px 0 28px; }
+.hero { width: 100%; max-width: 1200px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); margin: 0; }
+.hero-figure { margin: 20px 0 28px; }
+.hero-caption { font-size: 0.85rem; text-align: center; margin-top: 8px; }
 .prose { max-width: var(--prose); }
 .prose p, .prose li { max-width: var(--prose); }
 .prose ul, .prose ol { padding-left: 1.3em; }
