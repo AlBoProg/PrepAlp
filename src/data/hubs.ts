@@ -2,7 +2,7 @@ import type { Lang } from './ui';
 
 type HubText = { h1: string; description: string; intro: string[]; planned: string[] };
 
-/** Text of the 4 theme hubs. `planned` lists upcoming guides (shown without links). */
+/** Text of the 5 theme hubs. `planned` lists upcoming guides (shown without links). */
 export const hubs: Record<string, Record<Lang, HubText>> = {
   winter: {
     de: {
@@ -83,6 +83,32 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
         'In Svizzera il campeggio libero non è vietato in linea di principio, ma le regole cambiano da un cantone e da un comune all’altro. Qui trovi le regole e l’attrezzatura adatta.',
       ],
       planned: ['Bivacco e campeggio libero in Svizzera: le regole cantone per cantone', 'La migliore tenda leggera per il bivacco', 'Fornello da campeggio: quale cartuccia trovare in Svizzera'],
+    },
+  },
+  prep: {
+    de: {
+      h1: 'Vorsorge & Sicherheit: Notvorrat, Notfallradio, Stromausfall',
+      description: 'Notvorrat nach den Empfehlungen des BWL, Notfallradio mit DAB+ und UKW, Powerstations und Notfallset fürs Auto.',
+      intro: [
+        'Das Bundesamt für wirtschaftliche Landesversorgung (BWL) empfiehlt jedem Haushalt einen Notvorrat für rund eine Woche. Hier findest du, was dazugehört, und die Geräte, die bei einem Stromausfall wirklich helfen.',
+      ],
+      planned: ['Bestes Notfallradio für die Schweiz (DAB+ und UKW)', 'Notfallset fürs Auto im Winter'],
+    },
+    fr: {
+      h1: 'Préparation et sécurité : provisions, radio d’urgence, panne de courant',
+      description: 'Provisions d’urgence selon l’OFAE, radio d’urgence DAB+ et FM, stations électriques et kit voiture pour l’hiver.',
+      intro: [
+        'L’Office fédéral pour l’approvisionnement économique du pays (OFAE) recommande à chaque ménage des provisions pour environ une semaine. Vous trouverez ici ce qu’elles doivent contenir et le matériel vraiment utile en cas de panne de courant.',
+      ],
+      planned: ['Meilleure radio d’urgence pour la Suisse (DAB+ et FM)', 'Kit d’urgence voiture pour l’hiver'],
+    },
+    it: {
+      h1: 'Preparazione e sicurezza: scorte, radio d’emergenza, blackout',
+      description: 'Scorte d’emergenza secondo l’UFAE, radio d’emergenza DAB+ e FM, power station e kit per l’auto in inverno.',
+      intro: [
+        'L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) raccomanda a ogni economia domestica scorte per circa una settimana. Qui trovi cosa devono contenere e il materiale davvero utile in caso di blackout.',
+      ],
+      planned: ['La migliore radio d’emergenza per la Svizzera (DAB+ e FM)', 'Kit d’emergenza per l’auto in inverno'],
     },
   },
   destinations: {
