@@ -1,0 +1,78 @@
+---
+key: winter-car-kit
+lang: fr
+theme: prep
+slug: kit-urgence-voiture-hiver-suisse
+title: "Kit d’urgence voiture pour l’hiver en Suisse"
+description: "Que mettre dans sa voiture en hiver en Suisse ? Check-list complète (pelle, booster, couverture, lampe), obligations légales et recommandations TCS/BPA."
+answer: "En hiver sur les routes suisses, un kit d’urgence voiture doit contenir au minimum un gilet réfléchissant, un triangle de panne, une couverture chaude (ou sac de couchage), une pelle à neige pliable, un booster de batterie (ou câbles), une lampe frontale, des gants et de l’eau. En cas de blocage sur un col ou une autoroute enneigée, ces équipements garantissent votre sécurité en attendant les secours."
+products: []
+related:
+  - emergency-supplies
+  - emergency-radio
+sources:
+  - label: "TCS – Équipement d’hiver et conduite sur neige en Suisse"
+    url: "https://www.tcs.ch"
+  - label: "BPA – Sécurité routière en hiver"
+    url: "https://www.bfu.ch/fr"
+  - label: "OFROU – État des routes et cols suisses"
+    url: "https://www.astra.admin.ch/astra/fr/home.html"
+hero: "../../../assets/guides/kit-voiture-hiver-hero.jpeg"
+heroAlt: "Coffre de voiture ouvert en hiver dans les Alpes suisses avec un kit de secours rangé dans un sac"
+published: 2026-12-15
+updated: 2026-12-15
+---
+import SafetyBox from '../../../components/SafetyBox.astro';
+
+En Suisse, les conditions météorologiques en montagne peuvent basculer en quelques minutes. Un col fermé soudainement, un carambolage sur l’autoroute A1 ou A9 sous de fortes chutes de neige ou une batterie qui lâche par -12 °C : rester immobilisé plusieurs heures dans son véhicule est un scénario fréquent chaque hiver.
+
+Contrairement à une idée reçue, le chauffage d’une voiture à l’arrêt consomme du carburant et présente des risques d’intoxication au monoxyde de carbone si le pot d’échappement est obstrué par la neige. Voici la liste complète du matériel à garder dans votre coffre d’octobre à avril.
+
+## Ce qui est obligatoire vs recommandé en Suisse
+
+En Suisse, la loi sur la circulation routière (LCR) impose peu d’objets à bord, mais le Touring Club Suisse (TCS) et le Bureau de prévention des accidents (BPA) recommandent vivement un équipement complet :
+
+* **Obligatoire par la loi :** le **triangle de panne** (à portée de main dans l’habitacle ou l’entrée du coffre, pas sous les bagages).
+* **Obligatoire si signalé :** les **chaînes à neige** dès que le panneau bleu « Chaînes à neige obligatoires » (signal 2.48) est installé sur une route de montagne — même avec des pneus d’hiver ou un véhicule 4×4.
+* **Fortement recommandé (TCS / BPA) :** gilet de sécurité réfléchissant (obligatoire dès que vous passez la frontière en France, Italie, Autriche ou Allemagne), trousse de premiers secours et matériel de dégagement hivernal.
+
+## Les 8 indispensables de votre kit voiture hiver
+
+| Équipement | Utilité en cas de blocage | Critère de choix | Prix indicatif |
+| :--- | :--- | :--- | :--- |
+| **Pelle à neige pliable (aluminium)** | Dégager les roues et le pot d’échappement | Godet en aluminium (le plastique casse au gel) | ~25 – 45 CHF |
+| **Booster de démarrage lithium** | Redémarrer une batterie à plat par grand froid | Capacité min. 10 000 mAh / 600 A de crête | ~70 – 110 CHF |
+| **Couvertures polaires ou sac de couchage** | Garder la chaleur corporelle moteur éteint | 1 couverture par passager + 2 couvertures de survie | ~20 – 50 CHF |
+| **Lampe frontale + piles de rechange** | Signaler sa position et poser les chaînes de nuit | Résistance au froid, mode clignotant rouge | ~25 – 45 CHF |
+| **Gants de travail isolés + bonnet** | Manipuler chaînes, pelle ou câbles sans gelures | Gants imperméables et doublés | ~15 – 30 CHF |
+| **Grattoir robuste + balayette + dégivrant** | Dégager pare-brise, phares et capteurs | Manche télescopique pour les SUV et breaks | ~15 – 25 CHF |
+| **Réserve d’eau et encas énergétiques** | Hydratation et énergie en cas d’attente prolongée | Bouteilles remplies aux 3/4 (évite l’éclatement au gel) | ~10 – 15 CHF |
+| **Câble de remorquage ou plaques d’adhérence** | Se sortir d’une congère ou d’une place verglacée | Charge minimale 2,5 à 3 tonnes | ~25 – 40 CHF |
+
+## Les équipements à privilégier selon votre usage
+
+### 1. Le booster de démarrage (Jump Starter) : fini l’attente de la dépanneuse
+Le froid réduit la capacité d’une batterie de voiture de 30 à 50 %. Un booster compact au lithium (comme les modèles NOCO Boost ou Osram) permet de redémarrer seul en deux minutes, sans avoir besoin d’un second véhicule.
+* **Les plus :** Ultra-compact (tient dans la boîte à gants), sert aussi de batterie externe USB pour recharger un téléphone.
+* **Les moins :** Doit être rechargé tous les 3 à 4 mois pour conserver sa puissance par grand froid.
+
+### 2. La pelle pliable en aluminium : indispensable en montagne
+Les pelles télescopiques en plastique bon marché se fissurent dès que la neige est tassée ou gelée. Privilégiez une pelle d’avalanche ou de coffre en aluminium anodisé.
+* **Les plus :** Légère, démontable, tranche efficacement la neige durcie par le chasse-neige.
+* **Les moins :** Prend un peu plus de place qu’une simple raclette.
+
+### 3. Chaînes à neige ou chaussettes textiles ?
+En Suisse, seules les **chaînes métalliques homologuées** (norme Ö-Norm V5117 ou EN 16662-1) sont reconnues lorsque le panneau d’obligation est en place. Les chaussettes textiles offrent une aide ponctuelle sur neige fraîche, mais ne remplacent pas les chaînes devant un contrôle de police en montagne.
+
+<SafetyBox title="Bloqué dans la neige : les 4 règles vitales">
+  <p>1. <strong>Dégagez le pot d’échappement :</strong> avant de faire tourner le moteur pour vous chauffer, vérifiez que la neige ne bloque pas la sortie des gaz (risque mortel d’intoxication au CO).</p>
+  <p>2. <strong>Restez dans le véhicule :</strong> sur autoroute ou par visibilité nulle, ne quittez pas votre voiture à pied. Allumez les feux de détresse et enfilez votre gilet réfléchissant avant toute sortie.</p>
+  <p>3. <strong>Économisez la batterie :</strong> faites tourner le moteur par tranches de 10 à 15 minutes par heure plutôt qu’en continu.</p>
+  <p>4. <strong>Numéros d’urgence :</strong> police 117, secours routier TCS 0800 140 140, ambulance 144.</p>
+</SafetyBox>
+
+## Où ranger le kit dans la voiture ?
+
+Ne placez jamais tout votre matériel au fond du coffre sous vos valises ou vos skis :
+* **Dans l’habitacle (boîte à gants ou vide-poches) :** gilets réfléchissants, lampe frontale, grattoir, gants et barres énergétiques.
+* **Juste à l’entrée du coffre (dans un sac ou bac dédié) :** triangle de panne, chaînes à neige, pelle pliable, booster et couvertures chaudes.
