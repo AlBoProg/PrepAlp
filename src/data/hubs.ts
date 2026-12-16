@@ -92,7 +92,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Das Bundesamt für wirtschaftliche Landesversorgung (BWL) empfiehlt jedem Haushalt einen Notvorrat für rund eine Woche. Hier findest du, was dazugehört, und die Geräte, die bei einem Stromausfall wirklich helfen.',
       ],
-      planned: ['Notfallset fürs Auto im Winter'],
+      planned: [],
     },
     fr: {
       h1: 'Préparation et sécurité : provisions, radio d’urgence, panne de courant',
@@ -100,7 +100,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'L’Office fédéral pour l’approvisionnement économique du pays (OFAE) recommande à chaque ménage des provisions pour environ une semaine. Vous trouverez ici ce qu’elles doivent contenir et le matériel vraiment utile en cas de panne de courant.',
       ],
-      planned: ['Kit d’urgence voiture pour l’hiver'],
+      planned: [],
     },
     it: {
       h1: 'Preparazione e sicurezza: scorte, radio d’emergenza, blackout',
@@ -108,4 +108,58 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) raccomanda a ogni economia domestica scorte per circa una settimana. Qui trovi cosa devono contenere e il materiale davvero utile in caso di blackout.',
       ],
-      planned: ['Kit d’emergenza per l’auto in inverno'],
+      planned: [],
+    },
+  },
+  destinations: {
+    de: {
+      h1: 'Wohin in der Schweiz: Touren nach Region',
+      description: 'Markierte Schneeschuh- und Winterrouten in der Schweiz, Region für Region, mit Schwierigkeit, Länge und Zugang.',
+      intro: [
+        'Wo kann man in der Schweiz Schneeschuhwandern? Hier sammeln wir markierte Routen Kanton für Kanton, mit Schwierigkeit, Länge und Ausgangspunkt. Für die passende Ausrüstung siehe unsere Kaufberatung.',
+      ],
+      planned: ['Winterwandern in der Westschweiz'],
+    },
+    fr: {
+      h1: 'Où aller en Suisse : itinéraires par région',
+      description: 'Itinéraires raquettes et randonnée hivernale balisés en Suisse, région par région, avec difficulté, distance et accès.',
+      intro: [
+        'Où faire des raquettes en Suisse ? Nous rassemblons ici des itinéraires balisés canton par canton, avec difficulté, distance et point de départ. Pour l’équipement, voyez nos guides d’achat.',
+      ],
+      planned: ['Randonnée hivernale en Suisse romande'],
+    },
+    it: {
+      h1: 'Dove andare in Svizzera: itinerari per regione',
+      description: 'Percorsi con le ciaspole ed escursioni invernali segnalati in Svizzera, regione per regione, con difficoltà, distanza e accesso.',
+      intro: [
+        'Dove ciaspolare in Svizzera? Qui raccogliamo percorsi segnalati cantone per cantone, con difficoltà, distanza e punto di partenza. Per l’attrezzatura vedi le nostre guide all’acquisto.',
+      ],
+      planned: ['Escursioni invernali nella Svizzera romanda'],
+    },
+  },
+};
+
+/** Home page copy */
+export const homeText: Record<Lang, { title: string; description: string; h1: string; lead: string; safety: string }> = {
+  de: {
+    title: 'PrepAlp – Outdoor-Ratgeber für die Schweiz',
+    description: 'Unabhängige Ratgeber für Wandern, Camping, Winter und Vorsorge in der Schweiz: Ausrüstung, Richtpreise in CHF, offizielle Quellen.',
+    h1: 'Gut ausgerüstet in den Schweizer Bergen',
+    lead: 'Ratgeber für Wandern, Camping, Winter und Vorsorge: klare Antworten, Richtpreise in CHF und nur Händler, die in die Schweiz liefern.',
+    safety: 'Für Lawinen, Hochtouren und Notfälle verweisen wir immer auf die offiziellen Stellen: SLF, SAC, BFU und Rega.',
+  },
+  fr: {
+    title: 'PrepAlp – Guides outdoor pour la Suisse',
+    description: 'Guides indépendants pour la randonnée, le camping, l’hiver et la préparation en Suisse : équipement, prix indicatifs en CHF, sources officielles.',
+    h1: 'Bien équipé dans les montagnes suisses',
+    lead: 'Des guides pour la randonnée, le camping, l’hiver et la préparation : des réponses claires, des prix indicatifs en CHF et uniquement des marchands qui livrent en Suisse.',
+    safety: 'Pour les avalanches, la haute montagne et les urgences, nous renvoyons toujours aux sources officielles : SLF, CAS, BPA et Rega.',
+  },
+  it: {
+    title: 'PrepAlp – Guide outdoor per la Svizzera',
+    description: 'Guide indipendenti per escursionismo, campeggio, inverno e preparazione in Svizzera: attrezzatura, prezzi indicativi in CHF, fonti ufficiali.',
+    h1: 'Ben attrezzati sulle montagne svizzere',
+    lead: 'Guide per escursionismo, campeggio, inverno e preparazione: risposte chiare, prezzi indicativi in CHF e solo rivenditori che consegnano in Svizzera.',
+    safety: 'Per valanghe, alta montagna ed emergenze rimandiamo sempre alle fonti ufficiali: SLF, CAS, UPI e Rega.',
+  },
+};
