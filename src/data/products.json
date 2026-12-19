@@ -62,6 +62,11 @@
           "merchant": "Decathlon",
           "url": "https://decathlon.ch/en/p/raquettes-a-neige-moyens-tamis-quechua-sh500-mountain/_/R-p-335958",
           "affiliateUrl": null
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         }
       ]
     },
@@ -126,6 +131,11 @@
           "merchant": "Manor",
           "url": "https://www.manor.ch/fr/p/10001306669",
           "affiliateUrl": null
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         }
       ]
     },
@@ -190,6 +200,11 @@
           "merchant": "Galaxus",
           "url": "https://www.galaxus.ch/en/s3/product/msr-evo-trail-22-snowshoes-21628355",
           "affiliateUrl": null
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         }
       ]
     },
@@ -265,6 +280,11 @@
           "merchant": "Galaxus",
           "url": "https://www.galaxus.ch/en/s3/product/tsl-hyperflex-2067-snowshoes-12204405",
           "affiliateUrl": null
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         }
       ]
     },
@@ -329,6 +349,290 @@
           "merchant": "Galaxus",
           "url": "https://www.galaxus.ch/en/s3/product/msr-lightning-ascent-2205-snowshoes-11852228",
           "affiliateUrl": null
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        }
+      ]
+    },
+    {
+      "id": "sangean-mmr-99-dab",
+      "brand": "Sangean",
+      "model": "MMR-99 DAB",
+      "category": "radio",
+      "price": {
+        "min": 90,
+        "max": 120
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "dab": true,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": true,
+        "battery": "18650 (austauschbar)",
+        "ip": "IP55"
+      },
+      "bestFor": {
+        "de": "Qualität und Langlebigkeit",
+        "fr": "Qualité et longévité",
+        "it": "Qualità e durata"
+      },
+      "keyPoints": {
+        "de": "DAB+/UKW, Solar, Kurbel, Bluetooth, wechselbarer Akku, IP55",
+        "fr": "DAB+/FM, solaire, manivelle, Bluetooth, batterie remplaçable, IP55",
+        "it": "DAB+/FM, solare, manovella, Bluetooth, batteria sostituibile, IP55"
+      },
+      "pros": {
+        "de": [
+          "Markenqualität, spritzwassergeschützt (IP55)",
+          "Wechselbarer 18650-Akku – entscheidend für ein Notgerät",
+          "DAB+ und UKW, dazu Solar, Kurbel und USB"
+        ],
+        "fr": [
+          "Qualité de marque, résistant aux projections (IP55)",
+          "Batterie 18650 remplaçable – décisif pour un appareil de secours",
+          "DAB+ et FM, plus solaire, manivelle et USB"
+        ],
+        "it": [
+          "Qualità di marca, resistente agli spruzzi (IP55)",
+          "Batteria 18650 sostituibile – decisiva per un dispositivo di emergenza",
+          "DAB+ e FM, più solare, manovella e USB"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Teuerstes Modell unserer Auswahl",
+          "Kleinerer Akku als die China-Modelle (keine grosse Powerbank)"
+        ],
+        "fr": [
+          "Le modèle le plus cher de notre sélection",
+          "Batterie plus petite que les modèles chinois (powerbank limitée)"
+        ],
+        "it": [
+          "Il modello più caro della nostra selezione",
+          "Batteria più piccola dei modelli cinesi (powerbank limitata)"
+        ]
+      },
+      "consSource": "Spec comparison + press reviews (igorslab, drohnen.de), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Sangean+MMR-99+DAB",
+          "affiliateUrl": "https://www.amazon.de/s?k=Sangean+MMR-99+DAB&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "rocam-cr1030-dab",
+      "brand": "ROCAM",
+      "model": "CR1030 DAB",
+      "category": "radio",
+      "price": {
+        "min": 40,
+        "max": 55
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "dab": true,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": true,
+        "battery": "12000 mAh",
+        "display": "Farbdisplay"
+      },
+      "bestFor": {
+        "de": "Bestes Preis-Leistungs-Verhältnis",
+        "fr": "Meilleur rapport qualité-prix",
+        "it": "Miglior rapporto qualità-prezzo"
+      },
+      "keyPoints": {
+        "de": "12000 mAh, DAB+/UKW, Solar, Kurbel, Powerbank, Farbdisplay",
+        "fr": "12000 mAh, DAB+/FM, solaire, manivelle, powerbank, écran couleur",
+        "it": "12000 mAh, DAB+/FM, solare, manovella, powerbank, display a colori"
+      },
+      "pros": {
+        "de": [
+          "Sehr grosser 12000-mAh-Akku, lädt auch das Handy",
+          "DAB+ und UKW zum kleinen Preis",
+          "Solar, Kurbel und USB-C kombiniert"
+        ],
+        "fr": [
+          "Très grosse batterie 12000 mAh, recharge aussi le téléphone",
+          "DAB+ et FM à petit prix",
+          "Solaire, manivelle et USB-C combinés"
+        ],
+        "it": [
+          "Batteria molto grande 12000 mAh, ricarica anche il telefono",
+          "DAB+ e FM a basso prezzo",
+          "Solare, manovella e USB-C combinati"
+        ]
+      },
+      "cons": {
+        "de": [
+          "No-Name-Marke, Langzeitqualität schwer einzuschätzen",
+          "Fest verbauter Akku, nicht wechselbar"
+        ],
+        "fr": [
+          "Marque sans notoriété, durabilité difficile à évaluer",
+          "Batterie intégrée, non remplaçable"
+        ],
+        "it": [
+          "Marca senza notorietà, durata difficile da valutare",
+          "Batteria integrata, non sostituibile"
+        ]
+      },
+      "consSource": "Spec comparison + press coverage (t-online, inside-digital, iphone-ticker), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=ROCAM+CR1030+DAB+Kurbelradio",
+          "affiliateUrl": "https://www.amazon.de/s?k=ROCAM+CR1030+DAB+Kurbelradio&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "technisat-viola-kurbelradio",
+      "brand": "TechniSat",
+      "model": "Viola Kurbelradio",
+      "category": "radio",
+      "price": {
+        "min": 35,
+        "max": 55
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "dab": false,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": true,
+        "battery": "4500 mAh"
+      },
+      "bestFor": {
+        "de": "Deutsche Marke zum kleinen Preis",
+        "fr": "Marque établie à petit prix",
+        "it": "Marca affermata a basso prezzo"
+      },
+      "keyPoints": {
+        "de": "UKW, Bluetooth, Solar, Kurbel, 4500 mAh, Powerbank",
+        "fr": "FM, Bluetooth, solaire, manivelle, 4500 mAh, powerbank",
+        "it": "FM, Bluetooth, solare, manovella, 4500 mAh, powerbank"
+      },
+      "pros": {
+        "de": [
+          "Etablierte deutsche Marke",
+          "Bluetooth-Lautsprecher und Powerbank-Funktion",
+          "Solar, Kurbel und USB zum Nachladen"
+        ],
+        "fr": [
+          "Marque allemande établie",
+          "Enceinte Bluetooth et fonction powerbank",
+          "Solaire, manivelle et USB pour recharger"
+        ],
+        "it": [
+          "Marca tedesca affermata",
+          "Altoparlante Bluetooth e funzione powerbank",
+          "Solare, manovella e USB per ricaricare"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Nur UKW, kein DAB+",
+          "Kleinerer Akku als die 12000-mAh-Modelle"
+        ],
+        "fr": [
+          "FM uniquement, pas de DAB+",
+          "Batterie plus petite que les modèles 12000 mAh"
+        ],
+        "it": [
+          "Solo FM, niente DAB+",
+          "Batteria più piccola dei modelli da 12000 mAh"
+        ]
+      },
+      "consSource": "Spec comparison, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=TechniSat+Viola+Kurbelradio+Notfallradio",
+          "affiliateUrl": "https://www.amazon.de/s?k=TechniSat+Viola+Kurbelradio+Notfallradio&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "sandberg-survivor-4500",
+      "brand": "Sandberg",
+      "model": "Survivor All-in-1 4500",
+      "category": "radio",
+      "price": {
+        "min": 70,
+        "max": 95
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "dab": true,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": false,
+        "battery": "4500 mAh",
+        "light": true
+      },
+      "bestFor": {
+        "de": "Robuster Allrounder fürs Outdoor",
+        "fr": "Polyvalent robuste pour l'outdoor",
+        "it": "Tuttofare robusto per l'outdoor"
+      },
+      "keyPoints": {
+        "de": "FM/DAB, 4500 mAh, Taschenlampe, SOS, Kurbel, Solar, Powerbank",
+        "fr": "FM/DAB, 4500 mAh, lampe, SOS, manivelle, solaire, powerbank",
+        "it": "FM/DAB, 4500 mAh, torcia, SOS, manovella, solare, powerbank"
+      },
+      "pros": {
+        "de": [
+          "Robuster Allrounder mit DAB und UKW",
+          "Taschenlampe und SOS-Signal integriert",
+          "Powerbank, Solar und Kurbel"
+        ],
+        "fr": [
+          "Polyvalent robuste avec DAB et FM",
+          "Lampe torche et signal SOS intégrés",
+          "Powerbank, solaire et manivelle"
+        ],
+        "it": [
+          "Tuttofare robusto con DAB e FM",
+          "Torcia e segnale SOS integrati",
+          "Powerbank, solare e manovella"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Kein Bluetooth",
+          "Teurer als die No-Name-Modelle"
+        ],
+        "fr": [
+          "Pas de Bluetooth",
+          "Plus cher que les modèles sans marque"
+        ],
+        "it": [
+          "Niente Bluetooth",
+          "Più caro dei modelli senza marca"
+        ]
+      },
+      "consSource": "Spec comparison (military.eu, igorslab), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio",
+          "affiliateUrl": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio&tag=prepalp-21"
         }
       ]
     }
