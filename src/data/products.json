@@ -136,6 +136,11 @@
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=TSL+325+Original+Schneeschuhe",
+          "affiliateUrl": "https://www.amazon.de/s?k=TSL+325+Original+Schneeschuhe&tag=prepalp-21"
         }
       ]
     },
@@ -205,6 +210,11 @@
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=MSR+Evo+Trail+Schneeschuhe",
+          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Evo+Trail+Schneeschuhe&tag=prepalp-21"
         }
       ]
     },
@@ -285,6 +295,11 @@
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=TSL+Symbioz+Access+Schneeschuhe",
+          "affiliateUrl": "https://www.amazon.de/s?k=TSL+Symbioz+Access+Schneeschuhe&tag=prepalp-21"
         }
       ]
     },
@@ -354,6 +369,11 @@
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=MSR+Lightning+Ascent+Schneeschuhe",
+          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Lightning+Ascent+Schneeschuhe&tag=prepalp-21"
         }
       ]
     },
@@ -633,6 +653,205 @@
           "merchant": "Amazon",
           "url": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio",
           "affiliateUrl": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "anker-powercore-10000",
+      "brand": "Anker",
+      "model": "PowerCore 10000",
+      "category": "powerbank",
+      "price": {
+        "min": 20,
+        "max": 28
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "capacity": "10000 mAh",
+        "ports": "USB-A, USB-C",
+        "weight": "~210 g",
+        "phoneCharges": "~2"
+      },
+      "bestFor": {
+        "de": "Leicht, für Tasche und Alltag",
+        "fr": "Léger, pour le sac et le quotidien",
+        "it": "Leggero, per borsa e quotidiano"
+      },
+      "keyPoints": {
+        "de": "10000 mAh, kompakt, lädt ein Handy rund 2×",
+        "fr": "10000 mAh, compacte, recharge un téléphone ~2×",
+        "it": "10000 mAh, compatta, ricarica un telefono ~2×"
+      },
+      "pros": {
+        "de": [
+          "Sehr leicht und kompakt",
+          "Reicht für 1–2 Handyladungen",
+          "Günstig und zuverlässig (Marke)"
+        ],
+        "fr": [
+          "Très légère et compacte",
+          "Suffit pour 1–2 charges de téléphone",
+          "Abordable et fiable (marque)"
+        ],
+        "it": [
+          "Molto leggera e compatta",
+          "Basta per 1–2 ricariche del telefono",
+          "Economica e affidabile (marca)"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Zu klein für mehrere Geräte oder mehrere Tage",
+          "Kein besonders schnelles Laden"
+        ],
+        "fr": [
+          "Trop petite pour plusieurs appareils ou plusieurs jours",
+          "Charge pas spécialement rapide"
+        ],
+        "it": [
+          "Troppo piccola per più dispositivi o più giorni",
+          "Ricarica non particolarmente veloce"
+        ]
+      },
+      "consSource": "Spec comparison, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Anker+PowerCore+10000",
+          "affiliateUrl": "https://www.amazon.de/s?k=Anker+PowerCore+10000&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "anker-335-powerbank-20000",
+      "brand": "Anker",
+      "model": "335 Power Bank (20000 mAh)",
+      "category": "powerbank",
+      "price": {
+        "min": 35,
+        "max": 50
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "capacity": "20000 mAh",
+        "ports": "2× USB-A, USB-C PD",
+        "weight": "~340 g",
+        "phoneCharges": "~4"
+      },
+      "bestFor": {
+        "de": "Vielseitig, für die ganze Familie",
+        "fr": "Polyvalente, pour toute la famille",
+        "it": "Versatile, per tutta la famiglia"
+      },
+      "keyPoints": {
+        "de": "20000 mAh, USB-C PD, lädt ein Handy rund 4×",
+        "fr": "20000 mAh, USB-C PD, recharge un téléphone ~4×",
+        "it": "20000 mAh, USB-C PD, ricarica un telefono ~4×"
+      },
+      "pros": {
+        "de": [
+          "Lädt mehrere Geräte und mehrere Tage",
+          "USB-C mit Power Delivery (schneller)",
+          "Bestes Preis-Leistungs-Verhältnis für den Notfall"
+        ],
+        "fr": [
+          "Recharge plusieurs appareils sur plusieurs jours",
+          "USB-C Power Delivery (plus rapide)",
+          "Meilleur rapport qualité-prix pour l'urgence"
+        ],
+        "it": [
+          "Ricarica più dispositivi per più giorni",
+          "USB-C Power Delivery (più veloce)",
+          "Miglior rapporto qualità-prezzo per l'emergenza"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Grösser und schwerer als ein 10000er",
+          "Lädt selbst langsamer wieder auf"
+        ],
+        "fr": [
+          "Plus grosse et lourde qu'une 10000",
+          "Se recharge elle-même plus lentement"
+        ],
+        "it": [
+          "Più grande e pesante di una 10000",
+          "Si ricarica più lentamente"
+        ]
+      },
+      "consSource": "Spec comparison, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Anker+Powerbank+20000+USB-C+PD",
+          "affiliateUrl": "https://www.amazon.de/s?k=Anker+Powerbank+20000+USB-C+PD&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "anker-737-powerbank",
+      "brand": "Anker",
+      "model": "737 Power Bank (24000 mAh)",
+      "category": "powerbank",
+      "price": {
+        "min": 100,
+        "max": 140
+      },
+      "checked": "2026-12-19",
+      "specs": {
+        "capacity": "24000 mAh",
+        "ports": "2× USB-C (140 W), USB-A",
+        "weight": "~630 g",
+        "display": true,
+        "laptop": true
+      },
+      "bestFor": {
+        "de": "Grosser Blackout, lädt auch einen Laptop",
+        "fr": "Gros blackout, recharge aussi un ordinateur",
+        "it": "Grande blackout, ricarica anche un portatile"
+      },
+      "keyPoints": {
+        "de": "24000 mAh, 140 W, Display, lädt Laptop und mehrere Handys",
+        "fr": "24000 mAh, 140 W, écran, recharge laptop et plusieurs téléphones",
+        "it": "24000 mAh, 140 W, display, ricarica laptop e più telefoni"
+      },
+      "pros": {
+        "de": [
+          "Sehr grosse Kapazität für mehrere Tage",
+          "140 W: lädt sogar einen Laptop",
+          "Display zeigt die Restladung genau an"
+        ],
+        "fr": [
+          "Très grande capacité pour plusieurs jours",
+          "140 W : recharge même un ordinateur portable",
+          "Écran indiquant précisément la charge restante"
+        ],
+        "it": [
+          "Capacità molto grande per più giorni",
+          "140 W: ricarica anche un portatile",
+          "Display che indica con precisione la carica residua"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Teuer und schwer",
+          "Überdimensioniert, wenn du nur ein Handy laden willst"
+        ],
+        "fr": [
+          "Chère et lourde",
+          "Surdimensionnée si tu ne charges qu'un téléphone"
+        ],
+        "it": [
+          "Cara e pesante",
+          "Sovradimensionata se carichi solo un telefono"
+        ]
+      },
+      "consSource": "Spec comparison, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Anker+737+Power+Bank+24000+140W",
+          "affiliateUrl": "https://www.amazon.de/s?k=Anker+737+Power+Bank+24000+140W&tag=prepalp-21"
         }
       ]
     }
