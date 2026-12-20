@@ -8,6 +8,10 @@ updated: 2026-12-10
 
 Alcuni link di PrepAlp sono **link di affiliazione**. Se ci clicchi e acquisti dal rivenditore, questo versa una commissione a PrepAlp. **Per te il prezzo resta lo stesso.**
 
+## Amazon
+
+In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei. PrepAlp partecipa al Programma di affiliazione di Amazon EU, un programma che consente ai siti di percepire una commissione tramite i link ad Amazon.de.
+
 ## Come riconoscerli
 
 I pulsanti «Vedi il prezzo da …» sulle schede prodotto sono link di affiliazione, o lo diventeranno appena il programma del rivenditore ci avrà accettati. Ogni guida lo ricorda in cima alla pagina.

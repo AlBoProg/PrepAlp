@@ -8,6 +8,10 @@ updated: 2026-12-10
 
 Einige Links auf PrepAlp sind **Affiliate-Links**. Klickst du darauf und kaufst beim Händler ein, zahlt dieser PrepAlp eine Provision. **Für dich bleibt der Preis gleich.**
 
+## Amazon
+
+Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. PrepAlp ist Teilnehmer am Partnerprogramm von Amazon EU, das zur Bereitstellung eines Mediums für Websites konzipiert wurde, mittels dessen durch die Platzierung von Werbeanzeigen und Links zu Amazon.de Werbekostenerstattung verdient werden kann.
+
 ## So erkennst du sie
 
 Die Buttons «Preis bei … ansehen» auf den Produktkarten sind Affiliate-Links oder werden es, sobald uns das Partnerprogramm des Händlers aufgenommen hat. Jeder Ratgeber weist oben auf der Seite darauf hin.

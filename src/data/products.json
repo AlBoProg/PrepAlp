@@ -854,6 +854,1188 @@
           "affiliateUrl": "https://www.amazon.de/s?k=Anker+737+Power+Bank+24000+140W&tag=prepalp-21"
         }
       ]
+    },
+    {
+      "id": "salomon-x-ultra-360-low",
+      "brand": "Salomon",
+      "model": "X Ultra 360 GTX Low",
+      "category": "hiking-boots",
+      "price": {
+        "min": 130,
+        "max": 160
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "cut": "basse",
+        "membrane": "GTX",
+        "terrain": "sentiers"
+      },
+      "bestFor": {
+        "de": "Sentiers et randos faciles",
+        "fr": "Sentiers et randos faciles",
+        "it": "Sentieri e gite facili"
+      },
+      "keyPoints": {
+        "de": "Leicht, tief geschnitten, wasserdicht",
+        "fr": "Légère, tige basse, imperméable",
+        "it": "Leggera, taglio basso, impermeabile"
+      },
+      "pros": {
+        "de": [
+          "Leicht und direkt am Fuss",
+          "Gute Traktion auf Wegen",
+          "Wasserdicht (GTX)"
+        ],
+        "fr": [
+          "Légère et dynamique",
+          "Bonne accroche sur les sentiers",
+          "Imperméable (GTX)"
+        ],
+        "it": [
+          "Leggera e dinamica",
+          "Buona aderenza sui sentieri",
+          "Impermeabile (GTX)"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Wenig Knöchelhalt für schweres Gepäck",
+          "Nicht ideal für alpines Gelände"
+        ],
+        "fr": [
+          "Peu de maintien de cheville avec sac lourd",
+          "Pas idéale en terrain alpin"
+        ],
+        "it": [
+          "Poco sostegno alla caviglia con zaino pesante",
+          "Non ideale su terreno alpino"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Salomon+X+Ultra+360+GTX",
+          "affiliateUrl": "https://www.amazon.de/s?k=Salomon+X+Ultra+360+GTX&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-schuhe-trekking-wander-schuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-schuhe-trekking-wander-schuhe%2F"
+        }
+      ]
+    },
+    {
+      "id": "lowa-renegade-gtx-mid",
+      "brand": "Lowa",
+      "model": "Renegade GTX Mid",
+      "category": "hiking-boots",
+      "price": {
+        "min": 200,
+        "max": 250
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "cut": "mid",
+        "membrane": "GTX",
+        "terrain": "polyvalent"
+      },
+      "bestFor": {
+        "de": "Der Allrounder für die Berge",
+        "fr": "La polyvalente pour la montagne",
+        "it": "La tuttofare per la montagna"
+      },
+      "keyPoints": {
+        "de": "Mittelhoch, Leder, wasserdicht, sehr beliebt",
+        "fr": "Mid, cuir, imperméable, très populaire",
+        "it": "Mid, pelle, impermeabile, molto popolare"
+      },
+      "pros": {
+        "de": [
+          "Guter Knöchelhalt",
+          "Bequem ab dem ersten Tag",
+          "Langlebig und gut reparierbar"
+        ],
+        "fr": [
+          "Bon maintien de la cheville",
+          "Confortable dès le premier jour",
+          "Durable et réparable"
+        ],
+        "it": [
+          "Buon sostegno alla caviglia",
+          "Comoda dal primo giorno",
+          "Durevole e riparabile"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwerer als ein tiefer Schuh",
+          "Preislich im oberen Bereich"
+        ],
+        "fr": [
+          "Plus lourde qu'une chaussure basse",
+          "Prix dans le haut de gamme"
+        ],
+        "it": [
+          "Più pesante di una scarpa bassa",
+          "Prezzo nella fascia alta"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Lowa+Renegade+GTX+Mid",
+          "affiliateUrl": "https://www.amazon.de/s?k=Lowa+Renegade+GTX+Mid&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-schuhe-trekking-wander-schuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-schuhe-trekking-wander-schuhe%2F"
+        }
+      ]
+    },
+    {
+      "id": "meindl-island-mfs",
+      "brand": "Meindl",
+      "model": "Island MFS",
+      "category": "hiking-boots",
+      "price": {
+        "min": 280,
+        "max": 340
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "cut": "haute",
+        "membrane": "GTX",
+        "terrain": "exigeant"
+      },
+      "bestFor": {
+        "de": "Schweres Gelände und schwerer Rucksack",
+        "fr": "Terrain exigeant et sac lourd",
+        "it": "Terreno impegnativo e zaino pesante"
+      },
+      "keyPoints": {
+        "de": "Hoher, steifer Lederschuh für anspruchsvolle Touren",
+        "fr": "Chaussure haute et rigide pour les sorties engagées",
+        "it": "Scarpa alta e rigida per uscite impegnative"
+      },
+      "pros": {
+        "de": [
+          "Maximaler Halt und Schutz",
+          "Sehr robust, lange Lebensdauer",
+          "Für mehrtägige Touren mit Gepäck"
+        ],
+        "fr": [
+          "Maintien et protection maximum",
+          "Très robuste, longue durée de vie",
+          "Pour treks de plusieurs jours"
+        ],
+        "it": [
+          "Massimo sostegno e protezione",
+          "Molto robusta, lunga durata",
+          "Per trekking di più giorni"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwer und steif, braucht Einlaufzeit",
+          "Überdimensioniert für einfache Wege"
+        ],
+        "fr": [
+          "Lourde et rigide, à roder",
+          "Surdimensionnée pour les sentiers faciles"
+        ],
+        "it": [
+          "Pesante e rigida, da rodare",
+          "Sovradimensionata per sentieri facili"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Meindl+Island+MFS",
+          "affiliateUrl": "https://www.amazon.de/s?k=Meindl+Island+MFS&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-schuhe-trekking-wander-schuhe/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-schuhe-trekking-wander-schuhe%2F"
+        }
+      ]
+    },
+    {
+      "id": "osprey-talon-22",
+      "brand": "Osprey",
+      "model": "Talon 22",
+      "category": "hiking-backpack",
+      "price": {
+        "min": 110,
+        "max": 140
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "volume": "22 L",
+        "usage": "journée"
+      },
+      "bestFor": {
+        "de": "Tagestouren, leicht unterwegs",
+        "fr": "Sorties à la journée",
+        "it": "Uscite in giornata"
+      },
+      "keyPoints": {
+        "de": "Kleiner, eng anliegender Daypack",
+        "fr": "Petit sac près du dos",
+        "it": "Zaino piccolo e aderente"
+      },
+      "pros": {
+        "de": [
+          "Leicht und sehr beweglich",
+          "Guter Sitz am Rücken",
+          "Ideal für Halbtages- bis Tagestouren"
+        ],
+        "fr": [
+          "Léger et très mobile",
+          "Bon maintien au dos",
+          "Idéal demi-journée à journée"
+        ],
+        "it": [
+          "Leggero e molto mobile",
+          "Buona tenuta sulla schiena",
+          "Ideale mezza giornata-giornata"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Zu klein für Übernachtung",
+          "Begrenztes Volumen im Winter"
+        ],
+        "fr": [
+          "Trop petit pour une nuit dehors",
+          "Volume limité en hiver"
+        ],
+        "it": [
+          "Troppo piccolo per una notte fuori",
+          "Volume limitato in inverno"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Osprey+Talon+22",
+          "affiliateUrl": "https://www.amazon.de/s?k=Osprey+Talon+22&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-rucksaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-rucksaecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "deuter-futura-32",
+      "brand": "Deuter",
+      "model": "Futura 32",
+      "category": "hiking-backpack",
+      "price": {
+        "min": 150,
+        "max": 180
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "volume": "32 L",
+        "usage": "journée+"
+      },
+      "bestFor": {
+        "de": "Lange Tagestouren",
+        "fr": "Grandes journées de rando",
+        "it": "Lunghe giornate di escursione"
+      },
+      "keyPoints": {
+        "de": "Belüftetes Netzrücken-System, 30+ Liter",
+        "fr": "Dos filet ventilé, 30+ litres",
+        "it": "Schienale a rete ventilato, 30+ litri"
+      },
+      "pros": {
+        "de": [
+          "Sehr gute Rückenbelüftung",
+          "Genug Platz für einen vollen Tag",
+          "Stabiler Tragekomfort"
+        ],
+        "fr": [
+          "Très bonne ventilation du dos",
+          "Assez de place pour une journée complète",
+          "Portage stable et confortable"
+        ],
+        "it": [
+          "Ottima ventilazione della schiena",
+          "Spazio per una giornata intera",
+          "Trasporto stabile e comodo"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Netzrücken trägt leicht auf",
+          "Zu klein für mehrtägige Trekkings"
+        ],
+        "fr": [
+          "Le dos filet éloigne un peu la charge",
+          "Trop petit pour un trek de plusieurs jours"
+        ],
+        "it": [
+          "Lo schienale a rete allontana il carico",
+          "Troppo piccolo per trekking di più giorni"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Deuter+Futura+32",
+          "affiliateUrl": "https://www.amazon.de/s?k=Deuter+Futura+32&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-rucksaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-rucksaecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "osprey-atmos-ag-65",
+      "brand": "Osprey",
+      "model": "Atmos AG 65",
+      "category": "hiking-backpack",
+      "price": {
+        "min": 270,
+        "max": 320
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "volume": "65 L",
+        "usage": "trek"
+      },
+      "bestFor": {
+        "de": "Mehrtägige Trekkings",
+        "fr": "Treks de plusieurs jours",
+        "it": "Trekking di più giorni"
+      },
+      "keyPoints": {
+        "de": "Grosser Trekkingrucksack mit Anti-Gravity-Tragesystem",
+        "fr": "Grand sac de trek, portage Anti-Gravity",
+        "it": "Grande zaino da trek, trasporto Anti-Gravity"
+      },
+      "pros": {
+        "de": [
+          "Trägt schwere Lasten sehr bequem",
+          "Viel Volumen für mehrere Tage",
+          "Gute Lastübertragung auf die Hüfte"
+        ],
+        "fr": [
+          "Porte de lourdes charges confortablement",
+          "Grand volume pour plusieurs jours",
+          "Bon report du poids sur les hanches"
+        ],
+        "it": [
+          "Porta carichi pesanti comodamente",
+          "Grande volume per più giorni",
+          "Buon trasferimento del peso sui fianchi"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Zu gross für Tagestouren",
+          "Höheres Eigengewicht"
+        ],
+        "fr": [
+          "Trop grand pour une journée",
+          "Poids à vide élevé"
+        ],
+        "it": [
+          "Troppo grande per una giornata",
+          "Peso a vuoto elevato"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Osprey+Atmos+AG+65",
+          "affiliateUrl": "https://www.amazon.de/s?k=Osprey+Atmos+AG+65&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-rucksaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-rucksaecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "black-diamond-trail",
+      "brand": "Black Diamond",
+      "model": "Trail",
+      "category": "trekking-poles",
+      "price": {
+        "min": 90,
+        "max": 120
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "material": "aluminium",
+        "type": "télescopique"
+      },
+      "bestFor": {
+        "de": "Der robuste Alltags-Stock",
+        "fr": "Le bâton robuste du quotidien",
+        "it": "Il bastoncino robusto di tutti i giorni"
+      },
+      "keyPoints": {
+        "de": "Aluminium, Teleskop, gutes Preis-Leistungs-Verhältnis",
+        "fr": "Aluminium, télescopique, bon rapport qualité-prix",
+        "it": "Alluminio, telescopico, buon rapporto qualità-prezzo"
+      },
+      "pros": {
+        "de": [
+          "Robust und günstig",
+          "Einfache Höhenverstellung",
+          "Verzeiht Stösse besser als Carbon"
+        ],
+        "fr": [
+          "Robuste et abordable",
+          "Réglage en hauteur simple",
+          "Encaisse mieux les chocs que le carbone"
+        ],
+        "it": [
+          "Robusto ed economico",
+          "Regolazione dell'altezza semplice",
+          "Assorbe meglio gli urti del carbonio"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwerer als Carbon",
+          "Nicht faltbar, längeres Packmass"
+        ],
+        "fr": [
+          "Plus lourd que le carbone",
+          "Non pliant, encombrement plus long"
+        ],
+        "it": [
+          "Più pesante del carbonio",
+          "Non pieghevole, ingombro maggiore"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Black+Diamond+Trail+trekking+poles",
+          "affiliateUrl": "https://www.amazon.de/s?k=Black+Diamond+Trail+trekking+poles&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "leki-makalu-fx-carbon",
+      "brand": "Leki",
+      "model": "Makalu FX Carbon",
+      "category": "trekking-poles",
+      "price": {
+        "min": 150,
+        "max": 190
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "material": "carbone",
+        "type": "pliable"
+      },
+      "bestFor": {
+        "de": "Leicht und klein verstaubar",
+        "fr": "Léger et compact à ranger",
+        "it": "Leggero e compatto da riporre"
+      },
+      "keyPoints": {
+        "de": "Carbon, faltbar, sehr leicht",
+        "fr": "Carbone, pliable, très léger",
+        "it": "Carbonio, pieghevole, molto leggero"
+      },
+      "pros": {
+        "de": [
+          "Sehr leicht",
+          "Faltet klein zusammen (an den Rucksack)",
+          "Hochwertige Verarbeitung"
+        ],
+        "fr": [
+          "Très léger",
+          "Se plie petit (sur le sac)",
+          "Finition haut de gamme"
+        ],
+        "it": [
+          "Molto leggero",
+          "Si piega in piccolo (sullo zaino)",
+          "Finitura di alta gamma"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Teurer",
+          "Carbon ist empfindlicher gegen Verklemmen"
+        ],
+        "fr": [
+          "Plus cher",
+          "Le carbone est plus sensible aux coincements"
+        ],
+        "it": [
+          "Più caro",
+          "Il carbonio è più sensibile agli incastri"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Leki+Makalu+FX+Carbon",
+          "affiliateUrl": "https://www.amazon.de/s?k=Leki+Makalu+FX+Carbon&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "msr-hubba-hubba-2",
+      "brand": "MSR",
+      "model": "Hubba Hubba 2",
+      "category": "camping-tent",
+      "price": {
+        "min": 480,
+        "max": 560
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "places": "2",
+        "saisons": "3",
+        "poids": "~1.7 kg"
+      },
+      "bestFor": {
+        "de": "Die Referenz für zwei Personen",
+        "fr": "La référence deux places",
+        "it": "Il riferimento due posti"
+      },
+      "keyPoints": {
+        "de": "Leichtes 2-Personen-3-Jahreszeiten-Zelt",
+        "fr": "Tente 2 places 3 saisons légère",
+        "it": "Tenda 2 posti 3 stagioni leggera"
+      },
+      "pros": {
+        "de": [
+          "Sehr gutes Verhältnis Gewicht/Platz",
+          "Schneller Aufbau",
+          "Zuverlässig bei Wind und Regen"
+        ],
+        "fr": [
+          "Très bon rapport poids/espace",
+          "Montage rapide",
+          "Fiable sous vent et pluie"
+        ],
+        "it": [
+          "Ottimo rapporto peso/spazio",
+          "Montaggio rapido",
+          "Affidabile con vento e pioggia"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Hoher Preis",
+          "Nicht für Hochwinter gedacht"
+        ],
+        "fr": [
+          "Prix élevé",
+          "Pas conçue pour le plein hiver"
+        ],
+        "it": [
+          "Prezzo elevato",
+          "Non pensata per pieno inverno"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=MSR+Hubba+Hubba+2",
+          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Hubba+Hubba+2&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
+        }
+      ]
+    },
+    {
+      "id": "naturehike-cloud-up-2",
+      "brand": "Naturehike",
+      "model": "Cloud Up 2",
+      "category": "camping-tent",
+      "price": {
+        "min": 90,
+        "max": 140
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "places": "2",
+        "saisons": "3",
+        "poids": "~1.8 kg"
+      },
+      "bestFor": {
+        "de": "Der günstige Einstieg",
+        "fr": "L'entrée de gamme abordable",
+        "it": "L'entrata di gamma economica"
+      },
+      "keyPoints": {
+        "de": "Leichtes 2-Personen-Zelt zum kleinen Preis",
+        "fr": "Tente 2 places légère à petit prix",
+        "it": "Tenda 2 posti leggera a basso prezzo"
+      },
+      "pros": {
+        "de": [
+          "Sehr günstig",
+          "Leicht und kompakt",
+          "Guter Einstieg ins Trekking"
+        ],
+        "fr": [
+          "Très abordable",
+          "Légère et compacte",
+          "Bonne entrée dans le trek"
+        ],
+        "it": [
+          "Molto economica",
+          "Leggera e compatta",
+          "Buon inizio nel trekking"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Weniger robust als Marken-Zelte",
+          "Enger Innenraum für zwei"
+        ],
+        "fr": [
+          "Moins robuste que les tentes de marque",
+          "Intérieur juste pour deux"
+        ],
+        "it": [
+          "Meno robusta delle tende di marca",
+          "Interno giusto per due"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Naturehike+Cloud+Up+2",
+          "affiliateUrl": "https://www.amazon.de/s?k=Naturehike+Cloud+Up+2&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
+        }
+      ]
+    },
+    {
+      "id": "vaude-space-seamless-3p",
+      "brand": "Vaude",
+      "model": "Space Seamless 3P",
+      "category": "camping-tent",
+      "price": {
+        "min": 400,
+        "max": 500
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "places": "3",
+        "saisons": "3",
+        "poids": "~3 kg"
+      },
+      "bestFor": {
+        "de": "Mehr Platz, für Familie oder Komfort",
+        "fr": "Plus d'espace, famille ou confort",
+        "it": "Più spazio, famiglia o comfort"
+      },
+      "keyPoints": {
+        "de": "Geräumiges 3-Personen-Zelt, nachhaltig produziert",
+        "fr": "Tente 3 places spacieuse, éco-conçue",
+        "it": "Tenda 3 posti spaziosa, eco-progettata"
+      },
+      "pros": {
+        "de": [
+          "Viel Platz und zwei Apsiden",
+          "Umweltfreundlicher hergestellt",
+          "Komfort für Familie oder Paar mit Gepäck"
+        ],
+        "fr": [
+          "Beaucoup d'espace et deux absides",
+          "Fabrication plus écologique",
+          "Confort famille ou couple chargé"
+        ],
+        "it": [
+          "Molto spazio e due absidi",
+          "Produzione più ecologica",
+          "Comfort famiglia o coppia carica"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwerer, eher Auto-Camping",
+          "Grösseres Packmass"
+        ],
+        "fr": [
+          "Plus lourde, plutôt camping en voiture",
+          "Encombrement plus grand"
+        ],
+        "it": [
+          "Più pesante, più da campeggio in auto",
+          "Ingombro maggiore"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Vaude+Space+3P+Zelt",
+          "affiliateUrl": "https://www.amazon.de/s?k=Vaude+Space+3P+Zelt&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
+        }
+      ]
+    },
+    {
+      "id": "msr-pocketrocket-2",
+      "brand": "MSR",
+      "model": "PocketRocket 2",
+      "category": "camping-stove",
+      "price": {
+        "min": 45,
+        "max": 60
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "type": "gaz",
+        "poids": "~73 g"
+      },
+      "bestFor": {
+        "de": "Leicht, einfach, zuverlässig",
+        "fr": "Léger, simple, fiable",
+        "it": "Leggero, semplice, affidabile"
+      },
+      "keyPoints": {
+        "de": "Winziger Gaskocher, schraubt auf die Kartusche",
+        "fr": "Minuscule réchaud à gaz, se visse sur la cartouche",
+        "it": "Minuscolo fornello a gas, si avvita sulla cartuccia"
+      },
+      "pros": {
+        "de": [
+          "Extrem leicht und klein",
+          "Günstig und unkompliziert",
+          "Schnell einsatzbereit"
+        ],
+        "fr": [
+          "Extrêmement léger et petit",
+          "Abordable et simple",
+          "Prêt à l'emploi rapidement"
+        ],
+        "it": [
+          "Estremamente leggero e piccolo",
+          "Economico e semplice",
+          "Pronto all'uso velocemente"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Windempfindlich ohne Schutz",
+          "Weniger effizient bei Kälte"
+        ],
+        "fr": [
+          "Sensible au vent sans pare-vent",
+          "Moins efficace par grand froid"
+        ],
+        "it": [
+          "Sensibile al vento senza paravento",
+          "Meno efficiente al freddo"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=MSR+PocketRocket+2",
+          "affiliateUrl": "https://www.amazon.de/s?k=MSR+PocketRocket+2&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+        }
+      ]
+    },
+    {
+      "id": "jetboil-flash",
+      "brand": "Jetboil",
+      "model": "Flash",
+      "category": "camping-stove",
+      "price": {
+        "min": 110,
+        "max": 140
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "type": "gaz intégré",
+        "poids": "~370 g"
+      },
+      "bestFor": {
+        "de": "Am schnellsten Wasser kochen",
+        "fr": "Faire bouillir l'eau le plus vite",
+        "it": "Bollire l'acqua il più in fretta"
+      },
+      "keyPoints": {
+        "de": "Integriertes System: Brenner und Topf in einem",
+        "fr": "Système intégré : brûleur et pot en un",
+        "it": "Sistema integrato: bruciatore e pentola in uno"
+      },
+      "pros": {
+        "de": [
+          "Kocht sehr schnell und sparsam",
+          "Windstabiler als offene Kocher",
+          "Alles in einem, gut verstaut"
+        ],
+        "fr": [
+          "Chauffe très vite et économe",
+          "Plus stable au vent qu'un réchaud ouvert",
+          "Tout-en-un, bien rangé"
+        ],
+        "it": [
+          "Scalda molto in fretta e consuma poco",
+          "Più stabile al vento di un fornello aperto",
+          "Tutto in uno, ben riposto"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Vor allem zum Wasserkochen, weniger zum Kochen",
+          "Schwerer und teurer"
+        ],
+        "fr": [
+          "Surtout pour faire bouillir, moins pour cuisiner",
+          "Plus lourd et plus cher"
+        ],
+        "it": [
+          "Soprattutto per bollire, meno per cucinare",
+          "Più pesante e più caro"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Jetboil+Flash",
+          "affiliateUrl": "https://www.amazon.de/s?k=Jetboil+Flash&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+        }
+      ]
+    },
+    {
+      "id": "trangia-25",
+      "brand": "Trangia",
+      "model": "25 Sturmkocher",
+      "category": "camping-stove",
+      "price": {
+        "min": 80,
+        "max": 110
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "type": "alcool",
+        "poids": "~740 g"
+      },
+      "bestFor": {
+        "de": "Ohne Gas, windunabhängig",
+        "fr": "Sans gaz, insensible au vent",
+        "it": "Senza gas, insensibile al vento"
+      },
+      "keyPoints": {
+        "de": "Spiritus-Sturmkocher, komplettes Kochset",
+        "fr": "Réchaud à alcool anti-tempête, kit complet",
+        "it": "Fornello ad alcol anti-tempesta, kit completo"
+      },
+      "pros": {
+        "de": [
+          "Funktioniert bei Wind sehr gut",
+          "Kein Gaskartuschen-Problem (Brennstoff überall)",
+          "Robust und wartungsarm"
+        ],
+        "fr": [
+          "Fonctionne très bien au vent",
+          "Pas de problème de cartouche (alcool partout)",
+          "Robuste et sans entretien"
+        ],
+        "it": [
+          "Funziona molto bene al vento",
+          "Nessun problema di cartuccia (alcol ovunque)",
+          "Robusto e senza manutenzione"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Kocht langsamer als Gas",
+          "Schwerer und grösser"
+        ],
+        "fr": [
+          "Chauffe plus lentement que le gaz",
+          "Plus lourd et plus encombrant"
+        ],
+        "it": [
+          "Scalda più lentamente del gas",
+          "Più pesante e ingombrante"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Trangia+25+Sturmkocher",
+          "affiliateUrl": "https://www.amazon.de/s?k=Trangia+25+Sturmkocher&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+        }
+      ]
+    },
+    {
+      "id": "deuter-orbit-5",
+      "brand": "Deuter",
+      "model": "Orbit +5",
+      "category": "sleeping-bag",
+      "price": {
+        "min": 70,
+        "max": 90
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "saison": "été",
+        "confort": "~+8 °C",
+        "fuellung": "Kunstfaser"
+      },
+      "bestFor": {
+        "de": "Sommer und milde Nächte",
+        "fr": "Été et nuits douces",
+        "it": "Estate e notti miti"
+      },
+      "keyPoints": {
+        "de": "Leichter Kunstfaser-Sommerschlafsack",
+        "fr": "Sac d'été léger en synthétique",
+        "it": "Sacco estivo leggero in sintetico"
+      },
+      "pros": {
+        "de": [
+          "Günstig und pflegeleicht",
+          "Reicht für Sommer-Camping",
+          "Trocknet schnell"
+        ],
+        "fr": [
+          "Abordable et facile d'entretien",
+          "Suffit pour le camping d'été",
+          "Sèche vite"
+        ],
+        "it": [
+          "Economico e facile da curare",
+          "Basta per il campeggio estivo",
+          "Asciuga in fretta"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Zu kühl für Frühling/Herbst",
+          "Grösseres Packmass als Daune"
+        ],
+        "fr": [
+          "Trop frais au printemps/automne",
+          "Encombrement plus grand que le duvet"
+        ],
+        "it": [
+          "Troppo fresco in primavera/autunno",
+          "Ingombro maggiore della piuma"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Deuter+Orbit+%2B5",
+          "affiliateUrl": "https://www.amazon.de/s?k=Deuter+Orbit+%2B5&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "mammut-relax-fiber-3season",
+      "brand": "Mammut",
+      "model": "Relax Fiber Bag",
+      "category": "sleeping-bag",
+      "price": {
+        "min": 120,
+        "max": 160
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "saison": "3 saisons",
+        "confort": "~0 °C",
+        "fuellung": "Kunstfaser"
+      },
+      "bestFor": {
+        "de": "Der Allrounder für drei Jahreszeiten",
+        "fr": "La polyvalente trois saisons",
+        "it": "Il tuttofare tre stagioni"
+      },
+      "keyPoints": {
+        "de": "Kunstfaser-Schlafsack mit Komfort um 0 °C",
+        "fr": "Sac synthétique, confort autour de 0 °C",
+        "it": "Sacco sintetico, comfort intorno a 0 °C"
+      },
+      "pros": {
+        "de": [
+          "Deckt Frühling bis Herbst ab",
+          "Kunstfaser verzeiht Feuchtigkeit",
+          "Gutes Preis-Leistungs-Verhältnis"
+        ],
+        "fr": [
+          "Couvre du printemps à l'automne",
+          "Le synthétique tolère l'humidité",
+          "Bon rapport qualité-prix"
+        ],
+        "it": [
+          "Copre dalla primavera all'autunno",
+          "Il sintetico tollera l'umidità",
+          "Buon rapporto qualità-prezzo"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwerer als ein Daunenmodell",
+          "Für tiefen Winter zu kühl"
+        ],
+        "fr": [
+          "Plus lourd qu'un modèle en duvet",
+          "Trop frais pour l'hiver profond"
+        ],
+        "it": [
+          "Più pesante di un modello in piuma",
+          "Troppo fresco per l'inverno profondo"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Mammut+Relax+Fiber+Bag",
+          "affiliateUrl": "https://www.amazon.de/s?k=Mammut+Relax+Fiber+Bag&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
+        }
+      ]
+    },
+    {
+      "id": "mountain-equipment-helium",
+      "brand": "Mountain Equipment",
+      "model": "Helium",
+      "category": "sleeping-bag",
+      "price": {
+        "min": 350,
+        "max": 450
+      },
+      "checked": "2026-12-20",
+      "specs": {
+        "saison": "froid",
+        "confort": "~ -10 °C",
+        "fuellung": "Daune"
+      },
+      "bestFor": {
+        "de": "Kalte Nächte und Höhe",
+        "fr": "Nuits froides et altitude",
+        "it": "Notti fredde e quota"
+      },
+      "keyPoints": {
+        "de": "Daunenschlafsack für tiefe Temperaturen",
+        "fr": "Sac en duvet pour températures basses",
+        "it": "Sacco in piuma per basse temperature"
+      },
+      "pros": {
+        "de": [
+          "Sehr warm bei geringem Gewicht",
+          "Kleines Packmass (Daune)",
+          "Für Winter und Höhe geeignet"
+        ],
+        "fr": [
+          "Très chaud pour un poids réduit",
+          "Petit encombrement (duvet)",
+          "Adapté hiver et altitude"
+        ],
+        "it": [
+          "Molto caldo con peso ridotto",
+          "Ingombro piccolo (piuma)",
+          "Adatto a inverno e quota"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Teuer",
+          "Daune mag keine Nässe"
+        ],
+        "fr": [
+          "Cher",
+          "Le duvet n'aime pas l'humidité"
+        ],
+        "it": [
+          "Caro",
+          "La piuma non ama l'umidità"
+        ]
+      },
+      "consSource": "Spec comparison + press, Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag",
+          "affiliateUrl": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag&tag=prepalp-21"
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
+        }
+      ]
     }
   ]
 }
