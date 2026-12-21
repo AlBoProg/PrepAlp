@@ -32,3 +32,10 @@ export const getProducts = (ids: string[]) => ids.map(getProduct);
 export const productName = (p: Product) => `${p.brand} ${p.model}`;
 export const productAnchor = (p: Product) => `produit-${p.id}`;
 export const offerHref = (o: Offer) => o.affiliateUrl || o.url;
+
+/** True when the offer URL opens the product's own page (not a search or a category). */
+export const isProductPage = (url: string) =>
+  !/[?&](k|q|query)=|\/search|\/shop-sportart|\/s\?/.test(url);
+
+/** The single merchant shown in the summary table: the first offer that opens the right product page. */
+export const primaryOffer = (p: Product): Offer | undefined => p.offers.find((o) => isProductPage(o.url));

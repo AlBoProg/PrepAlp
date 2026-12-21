@@ -1,6 +1,7 @@
 ---
 /** Direct answer (2–3 lines) + comparison table, shown first on every guide. */
-import { getProducts, productName, productAnchor } from '../lib/products';
+import { getProducts, productName, productAnchor, primaryOffer, offerHref } from '../lib/products';
+import { fixedPageUrl } from '../data/site.mjs';
 import { t, swissDate, type Lang } from '../data/ui';
 
 interface Props { lang: Lang; answer: string; products: string[] }
@@ -12,6 +13,11 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
 <section class="quick-answer" aria-labelledby="quick-answer-h">
   <h2 id="quick-answer-h">{s.quickAnswer}</h2>
   <p class="answer">{answer}</p>
+  {items.length > 0 && (
+    <p class="affiliate-note">
+      {s.affiliateShort} <a href={fixedPageUrl(lang, 'affiliate')}>{s.affiliateMore}</a>
+    </p>
+  )}
   {items.length > 0 && (
     <div class="table-wrap">
       <table>
@@ -25,14 +31,24 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
           </tr>
         </thead>
         <tbody>
-          {items.map((p) => (
+          {items.map((p) => {
+            const o = primaryOffer(p);
+            return (
             <tr>
-              <th scope="row"><a href={`#${productAnchor(p)}`}>{productName(p)}</a></th>
+              <th scope="row">
+                <a href={`#${productAnchor(p)}`}>{productName(p)}</a>
+                {o && (
+                  <a class="btn btn-sm" href={offerHref(o)} rel="nofollow sponsored noopener" target="_blank"
+                    data-umami-event="clic-marchand" data-umami-event-marchand={o.merchant}
+                    data-umami-event-produit={productName(p)} data-umami-event-emplacement="tableau">{s.seeAt(o.merchant)}</a>
+                )}
+              </th>
               <td>{p.bestFor[lang]}</td>
               <td>{p.keyPoints[lang]}</td>
               <td class="nowrap">{s.priceRange(p.price.min, p.price.max)}</td>
             </tr>
-          ))}
+            );
+          })}
         </tbody>
       </table>
       {checked && <p class="table-note muted">{s.priceNote} {s.checked(swissDate(checked))}.</p>}

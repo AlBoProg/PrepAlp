@@ -16,12 +16,15 @@ export const ui = {
     pros: 'Stärken',
     cons: 'Schwächen',
     seePrice: (m: string) => `Preis bei ${m} ansehen`,
+    seeAt: (m: string) => `Bei ${m} ansehen`,
     checked: (d: string) => `Geprüft am ${d}`,
     priceRange: (min: number, max: number) => `CHF ${min}–${max}`,
     priceNote: 'Richtpreise in CHF, Stand am angegebenen Datum. Der aktuelle Preis gilt beim Händler.',
     affiliateShort:
       'Diese Seite enthält Affiliate-Links: Kaufst du über diese Links, erhält PrepAlp eine Provision. Für dich ändert sich der Preis nicht.',
     affiliateMore: 'Mehr dazu',
+    affiliateFooter:
+      'Einige Seiten enthalten Affiliate-Links: Kaufst du über diese Links, erhält PrepAlp eine Provision. Für dich ändert sich der Preis nicht.',
     updated: 'Aktualisiert am',
     published: 'Veröffentlicht am',
     by: 'Von der PrepAlp-Redaktion',
@@ -52,12 +55,15 @@ export const ui = {
     pros: 'Points forts',
     cons: 'Points faibles',
     seePrice: (m: string) => `Voir le prix chez ${m}`,
+    seeAt: (m: string) => `Voir chez ${m}`,
     checked: (d: string) => `Vérifié le ${d}`,
     priceRange: (min: number, max: number) => `${min} à ${max} CHF`,
     priceNote: 'Prix indicatifs en CHF, relevés à la date indiquée. Le prix qui fait foi est celui du marchand.',
     affiliateShort:
       'Cette page contient des liens d’affiliation : si vous achetez par ces liens, PrepAlp touche une commission, sans coût pour vous.',
     affiliateMore: 'En savoir plus',
+    affiliateFooter:
+      'Certaines pages contiennent des liens d’affiliation : si vous achetez par ces liens, PrepAlp touche une commission, sans coût pour vous.',
     updated: 'Mis à jour le',
     published: 'Publié le',
     by: 'Par la rédaction PrepAlp',
@@ -88,12 +94,15 @@ export const ui = {
     pros: 'Punti di forza',
     cons: 'Punti deboli',
     seePrice: (m: string) => `Vedi il prezzo da ${m}`,
+    seeAt: (m: string) => `Vedi da ${m}`,
     checked: (d: string) => `Verificato il ${d}`,
     priceRange: (min: number, max: number) => `CHF ${min}–${max}`,
     priceNote: 'Prezzi indicativi in CHF, rilevati alla data indicata. Fa fede il prezzo del rivenditore.',
     affiliateShort:
       'Questa pagina contiene link di affiliazione: se acquisti tramite questi link, PrepAlp riceve una commissione, senza costi per te.',
     affiliateMore: 'Maggiori informazioni',
+    affiliateFooter:
+      'Alcune pagine contengono link di affiliazione: se acquisti tramite questi link, PrepAlp riceve una commissione, senza costi per te.',
     updated: 'Aggiornato il',
     published: 'Pubblicato il',
     by: 'Dalla redazione PrepAlp',

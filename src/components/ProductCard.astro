@@ -33,7 +33,9 @@ const s = t(lang);
     </p>
     <div class="offers">
       {p.offers.map((o) => (
-        <a class="btn" href={offerHref(o)} rel="nofollow sponsored noopener" target="_blank">{s.seePrice(o.merchant)}</a>
+        <a class="btn" href={offerHref(o)} rel="nofollow sponsored noopener" target="_blank"
+          data-umami-event="clic-marchand" data-umami-event-marchand={o.merchant}
+          data-umami-event-produit={productName(p)} data-umami-event-emplacement="fiche">{s.seePrice(o.merchant)}</a>
       ))}
     </div>
   </footer>

@@ -1,13 +1,9 @@
 ---
 import ProductCard from './ProductCard.astro';
-import { t, type Lang } from '../data/ui';
-import { fixedPageUrl } from '../data/site.mjs';
+import type { Lang } from '../data/ui';
 interface Props { ids: string[]; lang: Lang }
 const { ids, lang } = Astro.props;
 ---
-<p class="affiliate-note">
-  {t(lang).affiliateShort} <a href={fixedPageUrl(lang, 'affiliate')}>{t(lang).affiliateMore}</a>
-</p>
 <div class="product-list">
   {ids.map((id, i) => <ProductCard id={id} lang={lang} rank={i + 1} />)}
 </div>

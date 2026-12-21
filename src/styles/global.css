@@ -170,3 +170,5 @@ table { border-collapse: collapse; width: 100%; }
   .quick-answer { padding: 16px; }
 }
 .affiliate-note { max-width: var(--prose); }
+.quick-answer .affiliate-note { font-size: 0.85rem; margin: 0 0 10px; }
+.quick-answer th .btn-sm { display: block; width: max-content; margin-top: 7px; padding: 6px 12px; font-size: 0.82rem; }
