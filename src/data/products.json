@@ -2237,6 +2237,208 @@
           "affiliateUrl": "https://www.amazon.de/s?k=Grayl+GeoPress+Wasserfilter&tag=prepalp-21"
         }
       ]
+    },
+    {
+      "id": "petzl-actik-core",
+      "brand": "Petzl",
+      "model": "Actik Core",
+      "category": "light",
+      "price": {
+        "min": 65,
+        "max": 85
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "type": "Stirnlampe",
+        "lumen": "625 lm",
+        "power": "CORE-Akku 1250 mAh + 3x AAA (Hybrid)",
+        "weight": "ca. 88 g",
+        "water": "IPX4",
+        "extra": "Rotlicht, Blinklicht SOS"
+      },
+      "bestFor": {
+        "de": "Beste Stirnlampe (Hände frei)",
+        "fr": "Meilleure frontale (mains libres)",
+        "it": "Migliore frontale (mani libere)"
+      },
+      "keyPoints": {
+        "de": "625 lm, Akku ODER AAA-Batterien, Rotlicht, leicht",
+        "fr": "625 lm, batterie OU piles AAA, lumière rouge, légère",
+        "it": "625 lm, batteria O pile AAA, luce rossa, leggera"
+      },
+      "pros": {
+        "de": [
+          "Hybrid: Akku oder AAA-Batterien – perfekt für den Notfall",
+          "Rotlicht schont die Nachtsicht und blendet nicht",
+          "Leicht, bewährte Marke (Petzl)"
+        ],
+        "fr": [
+          "Hybride : batterie ou piles AAA – parfait en cas d'urgence",
+          "Lumière rouge préserve la vision nocturne et n'éblouit pas",
+          "Légère, marque éprouvée (Petzl)"
+        ],
+        "it": [
+          "Ibrida: batteria o pile AAA – perfetta in emergenza",
+          "Luce rossa preserva la visione notturna e non abbaglia",
+          "Leggera, marca collaudata (Petzl)"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Max-Modus hält nur rund 2 Stunden",
+          "Kein fokussierbarer Spot wie eine Taschenlampe"
+        ],
+        "fr": [
+          "Le mode max ne tient qu'environ 2 heures",
+          "Pas de faisceau focalisable comme une torche"
+        ],
+        "it": [
+          "La modalità max dura solo circa 2 ore",
+          "Nessun fascio focalizzabile come una torcia"
+        ]
+      },
+      "consSource": "Spec comparison + press coverage (Bergzeit, Petzl, t-online), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Petzl+Actik+Core+Stirnlampe",
+          "affiliateUrl": "https://www.amazon.de/s?k=Petzl+Actik+Core+Stirnlampe&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "ledlenser-p7r-core",
+      "brand": "Ledlenser",
+      "model": "P7R Core",
+      "category": "light",
+      "price": {
+        "min": 100,
+        "max": 135
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "type": "Taschenlampe",
+        "lumen": "bis 1400 lm",
+        "power": "Akku (USB aufladbar)",
+        "weight": "ca. 180 g",
+        "extra": "Fokussierbarer Lichtkegel, Aluminium"
+      },
+      "bestFor": {
+        "de": "Beste Taschenlampe (starker, fokussierter Strahl)",
+        "fr": "Meilleure torche (faisceau puissant, focalisable)",
+        "it": "Migliore torcia (fascio potente, focalizzabile)"
+      },
+      "keyPoints": {
+        "de": "Bis 1400 lm, fokussierbar, robust, USB-aufladbar",
+        "fr": "Jusqu'à 1400 lm, focalisable, robuste, rechargeable USB",
+        "it": "Fino a 1400 lm, focalizzabile, robusta, ricaricabile USB"
+      },
+      "pros": {
+        "de": [
+          "Sehr hell und weit, Lichtkegel stufenlos fokussierbar",
+          "Robustes Aluminiumgehäuse, deutsche Marke",
+          "Wiederaufladbar"
+        ],
+        "fr": [
+          "Très lumineuse et portée, faisceau focalisable en continu",
+          "Boîtier aluminium robuste, marque allemande",
+          "Rechargeable"
+        ],
+        "it": [
+          "Molto luminosa e a lunga gittata, fascio focalizzabile",
+          "Scocca in alluminio robusta, marca tedesca",
+          "Ricaricabile"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Nur per Akku – ohne Strom nicht nachladbar (Reservebatterie-Alternative fehlt)",
+          "Teurer und schwerer als eine Stirnlampe"
+        ],
+        "fr": [
+          "Seulement sur batterie – non rechargeable sans courant",
+          "Plus chère et plus lourde qu'une frontale"
+        ],
+        "it": [
+          "Solo a batteria – non ricaricabile senza corrente",
+          "Più cara e pesante di una frontale"
+        ]
+      },
+      "consSource": "Spec comparison + retailer listings (Ledlenser, outdoortrends), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Ledlenser+P7R+Core+Taschenlampe",
+          "affiliateUrl": "https://www.amazon.de/s?k=Ledlenser+P7R+Core+Taschenlampe&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "goalzero-lighthouse-600",
+      "brand": "Goal Zero",
+      "model": "Lighthouse 600",
+      "category": "light",
+      "price": {
+        "min": 70,
+        "max": 95
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "type": "Laterne",
+        "lumen": "600 lm (360°)",
+        "power": "Akku + Handkurbel + USB",
+        "weight": "ca. 440 g",
+        "extra": "Powerbank-Funktion (lädt Handy), dimmbar"
+      },
+      "bestFor": {
+        "de": "Beste Laterne für den Blackout (Kurbel + Powerbank)",
+        "fr": "Meilleure lanterne pour le black-out (manivelle + powerbank)",
+        "it": "Migliore lanterna per il blackout (manovella + powerbank)"
+      },
+      "keyPoints": {
+        "de": "360°-Laterne, Handkurbel, lädt per USB auch das Handy",
+        "fr": "Lanterne 360°, manivelle, recharge aussi le téléphone par USB",
+        "it": "Lanterna 360°, manovella, ricarica anche il telefono via USB"
+      },
+      "pros": {
+        "de": [
+          "Beleuchtet einen ganzen Raum (360°), dimmbar",
+          "Handkurbel als Notfall-Reserve, unabhängig vom Netz",
+          "Powerbank-Funktion: lädt das Smartphone"
+        ],
+        "fr": [
+          "Éclaire toute une pièce (360°), dimmable",
+          "Manivelle en réserve d'urgence, indépendante du réseau",
+          "Fonction powerbank : recharge le smartphone"
+        ],
+        "it": [
+          "Illumina un'intera stanza (360°), regolabile",
+          "Manovella come riserva d'emergenza, indipendente dalla rete",
+          "Funzione powerbank: ricarica lo smartphone"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwerer, nicht für die Hosentasche",
+          "Kurbeln lädt nur langsam (als Reserve gedacht)"
+        ],
+        "fr": [
+          "Plus lourde, pas pour la poche",
+          "La manivelle recharge lentement (prévue comme réserve)"
+        ],
+        "it": [
+          "Più pesante, non da tasca",
+          "La manovella ricarica lentamente (pensata come riserva)"
+        ]
+      },
+      "consSource": "Spec comparison + retailer listings (Goal Zero), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Goal+Zero+Lighthouse+600+Laterne",
+          "affiliateUrl": "https://www.amazon.de/s?k=Goal+Zero+Lighthouse+600+Laterne&tag=prepalp-21"
+        }
+      ]
     }
   ]
 }
