@@ -85,7 +85,7 @@ if (props.kind === 'hub') {
   const og = await getImage({ src: g.data.hero, width: 1200, height: 630, format: 'jpg', fit: 'cover' });
   view = {
     kind: 'guide',
-    title: `${g.data.title} | PrepAlp`,
+    title: g.data.seoTitle ?? `${g.data.title} | PrepAlp`,
     description: g.data.description,
     path: urlOf(g),
     alternates: guideAlternates(g, guides),

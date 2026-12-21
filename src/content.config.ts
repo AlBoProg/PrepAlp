@@ -11,7 +11,8 @@ const guides = defineCollection({
       lang: z.enum(['de', 'fr', 'it']),
       theme: z.enum(['winter', 'hiking', 'camping', 'prep', 'destinations']),
       slug: z.string(),
-      title: z.string(),
+      title: z.string(), // H1 on the page
+      seoTitle: z.string().max(61).optional(), // full <title> for Google, brand included
       description: z.string().max(170),
       answer: z.string(), // QuickAnswer: 2-3 lines shown first
       products: z.array(z.string()).default([]),

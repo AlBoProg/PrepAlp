@@ -170,5 +170,10 @@ table { border-collapse: collapse; width: 100%; }
   .quick-answer { padding: 16px; }
 }
 .affiliate-note { max-width: var(--prose); }
+.prose .checklist { list-style: none; padding: 14px 18px; background: var(--bg-soft); border-radius: var(--radius); }
+.prose .checklist li { margin: 6px 0; }
+.prose .checklist label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.prose .checklist input { margin-top: 0.3em; width: 1.1em; height: 1.1em; flex: none; accent-color: var(--dark); }
+@media print { .prose .checklist { background: none; } }
 .quick-answer .affiliate-note { font-size: 0.85rem; margin: 0 0 10px; }
 .quick-answer th .btn-sm { display: block; width: max-content; margin-top: 7px; padding: 6px 12px; font-size: 0.82rem; }
