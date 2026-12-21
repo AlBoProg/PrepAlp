@@ -383,10 +383,10 @@
       "model": "MMR-99 DAB",
       "category": "radio",
       "price": {
-        "min": 90,
-        "max": 120
+        "min": 142,
+        "max": 160
       },
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "specs": {
         "dab": true,
         "fm": true,
@@ -394,7 +394,7 @@
         "solar": true,
         "powerbank": true,
         "bluetooth": true,
-        "battery": "18650 (austauschbar)",
+        "battery": "2600 mAh Li-Ion (fest verbaut)",
         "ip": "IP55"
       },
       "bestFor": {
@@ -403,42 +403,42 @@
         "it": "Qualità e durata"
       },
       "keyPoints": {
-        "de": "DAB+/UKW, Solar, Kurbel, Bluetooth, wechselbarer Akku, IP55",
-        "fr": "DAB+/FM, solaire, manivelle, Bluetooth, batterie remplaçable, IP55",
-        "it": "DAB+/FM, solare, manovella, Bluetooth, batteria sostituibile, IP55"
+        "de": "DAB+/UKW, Solar, Kurbel, Bluetooth, Akku 2600 mAh, IP55",
+        "fr": "DAB+/FM, solaire, manivelle, Bluetooth, batterie 2600 mAh, IP55",
+        "it": "DAB+/FM, solare, manovella, Bluetooth, batteria 2600 mAh, IP55"
       },
       "pros": {
         "de": [
-          "Markenqualität, spritzwassergeschützt (IP55)",
-          "Wechselbarer 18650-Akku – entscheidend für ein Notgerät",
-          "DAB+ und UKW, dazu Solar, Kurbel und USB"
+          "Markenqualität, geschützt gegen Strahlwasser und Staub (IP55)",
+          "Taschenlampe mit SOS-Modus und Powerbank-Ausgang (USB-A)",
+          "DAB+ und UKW, dazu Solar, Kurbel und USB-C"
         ],
         "fr": [
-          "Qualité de marque, résistant aux projections (IP55)",
-          "Batterie 18650 remplaçable – décisif pour un appareil de secours",
-          "DAB+ et FM, plus solaire, manivelle et USB"
+          "Qualité de marque, protégée contre les projections d’eau et la poussière (IP55)",
+          "Lampe torche avec mode SOS et sortie powerbank (USB-A)",
+          "DAB+ et FM, plus solaire, manivelle et USB-C"
         ],
         "it": [
-          "Qualità di marca, resistente agli spruzzi (IP55)",
-          "Batteria 18650 sostituibile – decisiva per un dispositivo di emergenza",
-          "DAB+ e FM, più solare, manovella e USB"
+          "Qualità di marca, protetta da getti d’acqua e polvere (IP55)",
+          "Torcia con modalità SOS e uscita powerbank (USB-A)",
+          "DAB+ e FM, più solare, manovella e USB-C"
         ]
       },
       "cons": {
         "de": [
           "Teuerstes Modell unserer Auswahl",
-          "Kleinerer Akku als die China-Modelle (keine grosse Powerbank)"
+          "Akku fest verbaut (2600 mAh), kleiner als bei den China-Modellen"
         ],
         "fr": [
           "Le modèle le plus cher de notre sélection",
-          "Batterie plus petite que les modèles chinois (powerbank limitée)"
+          "Batterie intégrée (2600 mAh), plus petite que celle des modèles chinois"
         ],
         "it": [
           "Il modello più caro della nostra selezione",
-          "Batteria più piccola dei modelli cinesi (powerbank limitata)"
+          "Batteria integrata (2600 mAh), più piccola dei modelli cinesi"
         ]
       },
-      "consSource": "Spec comparison + press reviews (igorslab, drohnen.de), Dec 2026",
+      "consSource": "Notice Sangean MMR-99 DAB (batterie intégrée 2600 mAh, IP55) ; prix Galaxus + MediaMarkt CH relevés le 21.12.2026",
       "offers": [
         {
           "merchant": "Amazon",
