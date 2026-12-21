@@ -442,8 +442,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Sangean+MMR-99+DAB",
-          "affiliateUrl": "https://www.amazon.de/s?k=Sangean+MMR-99+DAB&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09SZ9XSQS",
+          "affiliateUrl": "https://www.amazon.de/dp/B09SZ9XSQS?tag=prepalp-21"
         }
       ]
     },
@@ -512,78 +512,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=ROCAM+CR1030+DAB+Kurbelradio",
-          "affiliateUrl": "https://www.amazon.de/s?k=ROCAM+CR1030+DAB+Kurbelradio&tag=prepalp-21"
-        }
-      ]
-    },
-    {
-      "id": "albrecht-dr-114-dab",
-      "brand": "Albrecht",
-      "model": "DR 114 DAB+",
-      "category": "radio",
-      "price": {
-        "min": 60,
-        "max": 80
-      },
-      "checked": "2026-12-21",
-      "specs": {
-        "dab": true,
-        "fm": true,
-        "crank": true,
-        "solar": true,
-        "powerbank": true,
-        "bluetooth": true,
-        "battery": "4000 mAh",
-        "display": "LCD beleuchtet"
-      },
-      "bestFor": {
-        "de": "Bestes Preis-Leistungs-Verhältnis",
-        "fr": "Meilleur rapport qualité-prix",
-        "it": "Miglior rapporto qualità-prezzo"
-      },
-      "keyPoints": {
-        "de": "4000 mAh, DAB+/UKW, Solar, Kurbel, Lese- + Taschenlampe, SOS",
-        "fr": "4000 mAh, DAB+/FM, solaire, manivelle, lampe de lecture + torche, SOS",
-        "it": "4000 mAh, DAB+/FM, solare, manovella, luce di lettura + torcia, SOS"
-      },
-      "pros": {
-        "de": [
-          "Grosser 4000-mAh-Akku, lädt auch das Smartphone",
-          "Lese- und Taschenlampe plus Thermometer",
-          "Sehr gutes Preis-Leistungs-Verhältnis"
-        ],
-        "fr": [
-          "Grosse batterie 4000 mAh, recharge aussi le smartphone",
-          "Lampe de lecture et torche plus thermomètre",
-          "Très bon rapport qualité-prix"
-        ],
-        "it": [
-          "Batteria grande 4000 mAh, ricarica anche lo smartphone",
-          "Luce di lettura e torcia più termometro",
-          "Ottimo rapporto qualità-prezzo"
-        ]
-      },
-      "cons": {
-        "de": [
-          "Kunststoffgehäuse, weniger wetterfest als das Sangean",
-          "Display bei direkter Sonne etwas klein"
-        ],
-        "fr": [
-          "Boîtier plastique, moins résistant aux intempéries que le Sangean",
-          "Écran un peu petit en plein soleil"
-        ],
-        "it": [
-          "Scocca in plastica, meno resistente alle intemperie del Sangean",
-          "Display un po' piccolo in pieno sole"
-        ]
-      },
-      "consSource": "Spec comparison + press/retailer coverage (netzwelt, testbericht.de, Stiftung Warentest), Dec 2026",
-      "offers": [
-        {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Albrecht+DR+114+DAB+Kurbelradio",
-          "affiliateUrl": "https://www.amazon.de/s?k=Albrecht+DR+114+DAB+Kurbelradio&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0FLQ4H2VW",
+          "affiliateUrl": "https://www.amazon.de/dp/B0FLQ4H2VW?tag=prepalp-21"
         }
       ]
     },
