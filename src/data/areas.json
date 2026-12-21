@@ -471,20 +471,23 @@
      "fr": "Aletsch Arena (Bettmeralp, Riederalp, Fiescheralp)",
      "it": "Aletsch Arena (Bettmeralp, Riederalp, Fiescheralp)"
     },
-    "start": "Bettmeralp",
-    "routes": 1,
-    "selection": true,
-    "km": null,
+    "start": "Bettmeralp / Fiesch",
+    "routes": 3,
+    "selection": false,
+    "km": 14,
     "length": [
-     4,
-     4
+     3.8,
+     5.9
     ],
     "time": [
-     125,
-     125
+     150,
+     250
     ],
     "sources": [
-     "https://www.myswitzerland.com/en/experiences/route/bettmeralpriederalp-trail/"
+     "https://www.brig-simplon.ch/en/tour/bettmeralp-riederalp-trail",
+     "https://www.brig-simplon.ch/en/tour/fiesch-fiescheralp-trail",
+     "https://brig-simplon.ch/en/tour/fiesch-bellwald-trail",
+     "https://www.aletscharena.ch/aktivitaeten/schneeschuhlaufen"
     ]
    },
    {
@@ -493,25 +496,26 @@
      "fr": "Zermatt",
      "it": "Zermatt"
     },
-    "start": "Riffelalp / Gornergrat",
-    "routes": 2,
-    "selection": true,
-    "km": 20,
+    "start": "Gornergrat / Schwarzsee / Riffelalp",
+    "routes": 6,
+    "selection": false,
+    "km": 22.4,
     "length": [
      1.8,
      6.4
     ],
     "time": [
-     null,
+     60,
      140
     ],
     "sources": [
-     "https://zermatt.swiss/winterwandern/Schneeschuhtrails",
+     "https://zermatt.swiss/p/challenge-trail-nr-141-01tVj000005Ett7IAC",
+     "https://zermatt.swiss/p/panorama-trail-nr-142-01tVj000005EwvkIAC",
+     "https://zermatt.swiss/p/white-magic-trail-nr-143-01tVj000005EwqtIAC",
+     "https://zermatt.swiss/p/nordwand-trail-nr-144-01tVj000005Ew1HIAS",
+     "https://zermatt.swiss/p/discovery-trail-nr-145-01tVj000005Ew1GIAS",
      "https://zermatt.swiss/p/winter-wonder-trail-nr-146-01tVj000005EufGIAS"
-    ],
-    "network": {
-     "kmPlus": true
-    }
+    ]
    },
    {
     "name": {
@@ -520,16 +524,16 @@
      "it": "Saas-Fee e la Saastal"
     },
     "start": "Saas-Fee / Saas-Grund / Saas-Almagell",
-    "routes": 9,
-    "selection": true,
-    "km": null,
+    "routes": 13,
+    "selection": false,
+    "km": 58.9,
     "length": [
-     1.9,
+     1.5,
      9.6
     ],
     "time": [
-     60,
-     180
+     45,
+     240
     ],
     "sources": [
      "https://www.saas-fee.ch/fileadmin/user_upload/documents/Events/Bilder/Schneeschuhwandern_25.26.pdf"
@@ -541,20 +545,21 @@
      "fr": "Val d'Anniviers (Grimentz, St-Luc, Chandolin)",
      "it": "Val d'Anniviers (Grimentz, St-Luc, Chandolin)"
     },
-    "start": "Grimentz",
-    "routes": 1,
+    "start": "Grimentz / Chandolin",
+    "routes": 2,
     "selection": true,
     "km": null,
     "length": [
-     9,
-     9
+     4.7,
+     9.4
     ],
     "time": [
-     275,
-     275
+     115,
+     235
     ],
     "sources": [
-     "https://www.myswitzerland.com/en-ie/experiences/route/parcours-de-la-montagnetta/"
+     "https://www.valais.ch/en/explore/activities/winter-hiking/snowshoeing/1-chandolin-chandolin-alp-route",
+     "https://www.valais.ch/en/explore/activities/winter-hiking/snowshoeing/1-grimentz-montagnetta-route"
     ]
    },
    {
@@ -563,21 +568,24 @@
      "fr": "Région Dents du Midi (Champéry, Morgins, Val-d'Illiez)",
      "it": "Regione Dents du Midi (Champéry, Morgins, Val-d'Illiez)"
     },
-    "start": "Morgins",
-    "routes": 2,
+    "start": "Champoussin / Morgins",
+    "routes": 4,
     "selection": true,
     "km": 150,
     "length": [
-     7,
+     6,
      8
     ],
     "time": [
-     190,
-     190
+     150,
+     195
     ],
     "sources": [
      "https://www.regiondentsdumidi.ch/files/rddm_dossier-presse_fr.pdf",
-     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-du-savolaire/"
+     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-champoussinfrachette/",
+     "https://www.myswitzerland.com/en/experiences/route/chemin-de-laiguille/",
+     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-du-savolaire/",
+     "https://en.portesdusoleil.com/offers/23-morgins-telesiege-le-corbeau-portes-de-culet-pointe-de-bellevue-morgins-en-3862374/"
     ]
    },
    {
@@ -586,20 +594,21 @@
      "fr": "Ovronnaz et Anzère (Valais central)",
      "it": "Ovronnaz e Anzère (Vallese centrale)"
     },
-    "start": "Ovronnaz",
-    "routes": 1,
+    "start": "Ovronnaz / Anzère",
+    "routes": 2,
     "selection": true,
     "km": null,
     "length": [
      4,
-     4
+     6.5
     ],
     "time": [
      120,
-     120
+     195
     ],
     "sources": [
-     "https://www.valais.ch/fr/explorer/activites/randonnees-hivernales/raquettes/jorasse"
+     "https://www.valais.ch/fr/explorer/activites/randonnees-hivernales/raquettes/jorasse",
+     "https://www.valais.ch/en/explore/activities/winter-hiking/snowshoeing/sentier-des-mayens"
     ]
    }
   ],
@@ -611,7 +620,7 @@
      "it": "Davos Klosters"
     },
     "start": "Davos / Klosters",
-    "routes": 3,
+    "routes": 9,
     "selection": true,
     "km": null,
     "length": [
@@ -623,7 +632,12 @@
      165
     ],
     "sources": [
+     "https://davos.ch/en/activities/snowsports/snowshoeing",
+     "https://www.graubuenden.ch/de/touren/jakobshorn-gipfelroute",
+     "https://www.graubuenden.ch/de/touren/wolfgang-trail",
+     "https://www.graubuenden.ch/de/touren/tinzenblick-trail",
      "https://www.graubuenden.ch/de/touren/landwasser-trail",
+     "https://www.graubuenden.ch/de/touren/pischa-route-berg-arvenwald-tal",
      "https://graubuenden.ch/en/tours/three-villages-trail"
     ]
    },
@@ -634,20 +648,21 @@
      "it": "Arosa"
     },
     "start": "Maran",
-    "routes": 3,
+    "routes": 2,
     "selection": true,
     "km": null,
     "length": [
      2,
-     7.6
+     4
     ],
     "time": [
      60,
-     200
+     105
     ],
     "sources": [
+     "https://www.myswitzerland.com/en-us/experiences/winter/snowshoe-and-winter-hiking/snowshoe-trails-search/-/arosa/",
      "https://www.myswitzerland.com/en-ch/experiences/route/praetschalp-schneeschuhtrail-1/",
-     "https://www.graubuenden.ch/de/touren/maran-easy-trapper-schneeschuhtrail"
+     "https://www.myswitzerland.com/en-il/experiences/route/maran-easy-trapper-schneeschuhtrail-1"
     ]
    },
    {
@@ -657,21 +672,22 @@
      "it": "Engadina e Pontresina"
     },
     "start": "Pontresina / Morteratsch",
-    "routes": 3,
+    "routes": 4,
     "selection": true,
     "km": null,
     "length": [
      2.9,
-     4
+     4.3
     ],
     "time": [
-     90,
+     60,
      95
     ],
     "sources": [
      "https://www.myswitzerland.com/en-ch/experiences/route/celerina-pontresina-schneeschuhtrail-1/",
      "https://www.myswitzerland.com/en-se/experiences/route/muottas-muragl-schneeschuhtrail-1/",
-     "https://www.app.graubuenden.ch/en/snowshoe-trail-morteratsch"
+     "https://www.app.graubuenden.ch/en/snowshoe-trail-morteratsch",
+     "https://graubuenden.ch/en/tours/snowshoe-trail-plauns"
     ]
    },
    {
@@ -683,7 +699,7 @@
     "start": "Lenzerheide",
     "routes": 4,
     "selection": true,
-    "km": 21,
+    "km": 20,
     "length": [
      2.2,
      5.6
@@ -726,21 +742,20 @@
      "fr": "Val Müstair",
      "it": "Val Müstair"
     },
-    "start": "Fuldera / Lü",
-    "routes": 2,
+    "start": "Fuldera",
+    "routes": 1,
     "selection": true,
     "km": null,
     "length": [
      11,
-     12.4
+     11
     ],
     "time": [
      260,
-     270
+     260
     ],
     "sources": [
-     "https://www.myswitzerland.com/en-gb/experiences/route/senda-da-luors/",
-     "https://www.graubuenden.ch/fr/sentiers-itineraires/schneeschuhtour-lu-zum-ofenpass"
+     "https://www.myswitzerland.com/en-gb/experiences/route/senda-da-luors/"
     ]
    }
   ]
