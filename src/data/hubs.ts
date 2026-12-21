@@ -40,7 +40,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Rund 65 000 Kilometer markierte Wanderwege: Die Schweiz ist ein Wanderland. In diesem Bereich findest du Packlisten und Kaufberatung für Tages- und Bergwanderungen.',
       ],
-      planned: ['Packliste Bergwanderung Schweiz', 'Stirnlampe für Berg und Stromausfall'],
+      planned: ['Packliste Bergwanderung Schweiz'],
     },
     fr: {
       h1: 'Randonnée en Suisse : équipement et listes de sac',
@@ -48,7 +48,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Environ 65 000 kilomètres de sentiers balisés : la Suisse est un pays de randonnée. Vous trouverez ici des listes de sac et des guides d’achat pour la randonnée à la journée et en montagne.',
       ],
-      planned: ['Que mettre dans son sac pour une rando en montagne', 'Lampe frontale pour la montagne et les pannes'],
+      planned: ['Que mettre dans son sac pour une rando en montagne'],
     },
     it: {
       h1: 'Escursionismo in Svizzera: attrezzatura e liste per lo zaino',
@@ -56,7 +56,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Circa 65 000 chilometri di sentieri segnalati: la Svizzera è un paese di escursionisti. Qui trovi liste per lo zaino e guide all’acquisto per escursioni di un giorno e in montagna.',
       ],
-      planned: ['Cosa mettere nello zaino per un’escursione in montagna', 'Lampada frontale per la montagna e i blackout'],
+      planned: ['Cosa mettere nello zaino per un’escursione in montagna'],
     },
   },
   camping: {
@@ -66,7 +66,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Wildcampen ist in der Schweiz nicht grundsätzlich verboten, die Regeln unterscheiden sich aber je nach Kanton und Gemeinde. Hier findest du die Regeln und die passende Ausrüstung.',
       ],
-      planned: ['Wildcampen und Biwakieren in der Schweiz: Regeln nach Kanton'],
+      planned: [],
     },
     fr: {
       h1: 'Camping et bivouac en Suisse',
@@ -74,7 +74,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Le camping sauvage n’est pas interdit par principe en Suisse, mais les règles changent selon le canton et la commune. Vous trouverez ici les règles et l’équipement adapté.',
       ],
-      planned: ['Bivouac et camping sauvage en Suisse : les règles canton par canton'],
+      planned: [],
     },
     it: {
       h1: 'Campeggio e bivacco in Svizzera',
@@ -82,7 +82,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'In Svizzera il campeggio libero non è vietato in linea di principio, ma le regole cambiano da un cantone e da un comune all’altro. Qui trovi le regole e l’attrezzatura adatta.',
       ],
-      planned: ['Bivacco e campeggio libero in Svizzera: le regole cantone per cantone'],
+      planned: [],
     },
   },
   prep: {
@@ -92,7 +92,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'Das Bundesamt für wirtschaftliche Landesversorgung (BWL) empfiehlt jedem Haushalt einen Notvorrat für rund eine Woche. Hier findest du, was dazugehört, und die Geräte, die bei einem Stromausfall wirklich helfen.',
       ],
-      planned: ['Notvorrat Schweiz: die komplette Liste', 'Bestes Notfallradio für die Schweiz (DAB+ und UKW)', 'Notfallset fürs Auto im Winter'],
+      planned: [],
     },
     fr: {
       h1: 'Préparation et sécurité : provisions, radio d’urgence, panne de courant',
@@ -100,7 +100,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'L’Office fédéral pour l’approvisionnement économique du pays (OFAE) recommande à chaque ménage des provisions pour environ une semaine. Vous trouverez ici ce qu’elles doivent contenir et le matériel vraiment utile en cas de panne de courant.',
       ],
-      planned: ['Provisions d’urgence en Suisse : la liste complète', 'Meilleure radio d’urgence pour la Suisse (DAB+ et FM)', 'Kit d’urgence voiture pour l’hiver'],
+      planned: [],
     },
     it: {
       h1: 'Preparazione e sicurezza: scorte, radio d’emergenza, blackout',
@@ -108,7 +108,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       intro: [
         'L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) raccomanda a ogni economia domestica scorte per circa una settimana. Qui trovi cosa devono contenere e il materiale davvero utile in caso di blackout.',
       ],
-      planned: ['Scorte d’emergenza in Svizzera: la lista completa', 'La migliore radio d’emergenza per la Svizzera (DAB+ e FM)', 'Kit d’emergenza per l’auto in inverno'],
+      planned: [],
     },
   },
   destinations: {
