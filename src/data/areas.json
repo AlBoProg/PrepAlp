@@ -1,0 +1,748 @@
+{
+ "checked": "2026-12-21",
+ "cantons": {
+  "snowshoe-fribourg": [
+   {
+    "name": {
+     "de": "La Berra",
+     "fr": "La Berra",
+     "it": "La Berra"
+    },
+    "start": "Le Brand",
+    "routes": 5,
+    "selection": false,
+    "km": 24.6,
+    "length": [
+     3.3,
+     7.3
+    ],
+    "time": [
+     75,
+     240
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/la-gruyere/activites-en-plein-air/raquettes-a-neige-a-la-berra/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Charmey und Vounetz",
+     "fr": "Charmey et Vounetz",
+     "it": "Charmey e Vounetz"
+    },
+    "start": "Charmey",
+    "routes": 7,
+    "selection": false,
+    "km": 37,
+    "length": [
+     3,
+     9
+    ],
+    "time": [
+     100,
+     210
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/GV71/raquettes-a-neige-a-charmey/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Les Paccots und die Veveyse",
+     "fr": "Les Paccots et la Veveyse",
+     "it": "Les Paccots e la Veveyse"
+    },
+    "start": "Les Paccots",
+    "routes": 4,
+    "selection": false,
+    "km": 29,
+    "length": [
+     7,
+     8
+    ],
+    "time": [
+     180,
+     255
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/les-paccots/hiver-experience/raquettes-a-neige/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Schwarzsee",
+     "fr": "Schwarzsee (Lac Noir)",
+     "it": "Schwarzsee"
+    },
+    "start": "Schwarzsee",
+    "routes": 3,
+    "selection": false,
+    "km": 21,
+    "length": [
+     5,
+     9
+    ],
+    "time": [
+     140,
+     300
+    ],
+    "sources": [
+     "https://fribourg.ch/wp-content/uploads/2024/12/Winterprospekt.pdf"
+    ]
+   },
+   {
+    "name": {
+     "de": "Jaun",
+     "fr": "Jaun",
+     "it": "Jaun"
+    },
+    "start": "Jaun",
+    "routes": 4,
+    "selection": false,
+    "km": 24.8,
+    "length": [
+     3,
+     9
+    ],
+    "time": [
+     90,
+     345
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/la-gruyere/activites-en-plein-air/raquettes-a-neige-a-jaun/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Gibloux",
+     "fr": "Gibloux",
+     "it": "Gibloux"
+    },
+    "start": "Chalet Neuf / Monts de Riaz",
+    "routes": 5,
+    "selection": false,
+    "km": 19.4,
+    "length": [
+     2.1,
+     5.6
+    ],
+    "time": [
+     30,
+     90
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/la-gruyere/activites-en-plein-air/raquettes-a-neige-au-gibloux/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Moléson und La Chia",
+     "fr": "Moléson et La Chia",
+     "it": "Moléson e La Chia"
+    },
+    "start": "La Chia / Moléson",
+    "routes": 5,
+    "selection": false,
+    "km": 20.6,
+    "length": [
+     2,
+     7.5
+    ],
+    "time": [
+     60,
+     210
+    ],
+    "sources": [
+     "https://fribourg.ch/fr/la-gruyere/activites-en-plein-air/raquettes-a-neige-a-bulle-la-chia/"
+    ]
+   }
+  ],
+  "snowshoe-vaud": [
+   {
+    "name": {
+     "fr": "Saint-Cergue et La Givrine",
+     "de": "Saint-Cergue und La Givrine",
+     "it": "Saint-Cergue e La Givrine"
+    },
+    "start": "La Givrine",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     3.8,
+     7
+    ],
+    "time": [
+     120,
+     165
+    ],
+    "sources": [
+     "https://www.lacote-tourisme.ch/en/V1157",
+     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-la-givrinela-cure-1/"
+    ]
+   },
+   {
+    "name": {
+     "fr": "Vallée de Joux et Col du Marchairuz",
+     "de": "Vallée de Joux und Col du Marchairuz",
+     "it": "Vallée de Joux e Col du Marchairuz"
+    },
+    "start": "Col du Marchairuz",
+    "routes": 8,
+    "selection": false,
+    "km": 45,
+    "length": [
+     7.4,
+     7.4
+    ],
+    "time": [
+     190,
+     190
+    ],
+    "sources": [
+     "https://myvalleedejoux.ch/en/Z14959"
+    ],
+    "network": {
+     "partialDetail": true
+    }
+   },
+   {
+    "name": {
+     "fr": "Sainte-Croix et Les Rasses",
+     "de": "Sainte-Croix und Les Rasses",
+     "it": "Sainte-Croix e Les Rasses"
+    },
+    "start": "Les Rasses",
+    "routes": 11,
+    "selection": false,
+    "km": 65,
+    "length": [
+     11,
+     11
+    ],
+    "time": [
+     300,
+     300
+    ],
+    "sources": [
+     "https://j3l.ch/en/P4240",
+     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-du-chasseron-1/"
+    ],
+    "network": {
+     "partialDetail": true,
+     "kmPlus": true
+    }
+   },
+   {
+    "name": {
+     "fr": "Col des Mosses et La Lécherette",
+     "de": "Col des Mosses und La Lécherette",
+     "it": "Col des Mosses e La Lécherette"
+    },
+    "start": "Les Mosses",
+    "routes": 2,
+    "selection": true,
+    "km": null,
+    "length": [
+     6,
+     9
+    ],
+    "time": [
+     180,
+     240
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-sg/experiences/route/parcours-des-fers-1/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Leysin",
+     "fr": "Leysin",
+     "it": "Leysin"
+    },
+    "start": "Leysin",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     5,
+     5
+    ],
+    "time": [
+     160,
+     160
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-us/experiences/route/parcours-de-solacyre-1/"
+    ]
+   },
+   {
+    "name": {
+     "fr": "Villars-sur-Ollon, Gryon et Solalex",
+     "de": "Villars-sur-Ollon, Gryon und Solalex",
+     "it": "Villars-sur-Ollon, Gryon e Solalex"
+    },
+    "start": "Villars / Bretaye",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     5,
+     10
+    ],
+    "time": [
+     140,
+     230
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-us/experiences/winter/snowshoe-and-winter-hiking/snowshoe-trails-search/-/canton-of-vaud/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Les Diablerets",
+     "fr": "Les Diablerets",
+     "it": "Les Diablerets"
+    },
+    "start": "Les Diablerets",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     5,
+     5
+    ],
+    "time": [
+     125,
+     125
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-id/experiences/route/parcours-du-rard-1/"
+    ]
+   }
+  ],
+  "snowshoe-bern": [
+   {
+    "name": {
+     "de": "Kandersteg und der Oeschinensee",
+     "fr": "Kandersteg et l'Oeschinensee",
+     "it": "Kandersteg e l'Oeschinensee"
+    },
+    "start": "Kandersteg",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     2,
+     5.8
+    ],
+    "time": [
+     90,
+     125
+    ],
+    "sources": [
+     "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/kandersteg-schneeschuhtrail",
+     "https://www.myswitzerland.com/en-my/experiences/route/spittelmatte-trail/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Das Kiental",
+     "fr": "Le Kiental",
+     "it": "La Kiental"
+    },
+    "start": "Ramslauenen",
+    "routes": 3,
+    "selection": true,
+    "km": 30,
+    "length": [
+     4.1,
+     11.4
+    ],
+    "time": [
+     110,
+     220
+    ],
+    "sources": [
+     "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/schneeschuhwandern-kiental"
+    ],
+    "network": {
+     "approx": true
+    }
+   },
+   {
+    "name": {
+     "de": "Das Stockhorn",
+     "fr": "Le Stockhorn",
+     "it": "Lo Stockhorn"
+    },
+    "start": "Chrindi",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     3,
+     6.7
+    ],
+    "time": [
+     120,
+     220
+    ],
+    "sources": [
+     "https://www.interlaken.swiss/erlebnisse/tour/chummli-trail-stockhorn-signalisiert",
+     "https://www.interlaken.ch/en/experiences/tour/around-the-cheibehorn-on-the-stockhorn"
+    ]
+   },
+   {
+    "name": {
+     "de": "Gstaad und das Saanenland",
+     "fr": "Gstaad et le Saanenland",
+     "it": "Gstaad e il Saanenland"
+    },
+    "start": "Sparenmoos / Wispile",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     3.4,
+     8
+    ],
+    "time": [
+     75,
+     260
+    ],
+    "sources": [
+     "https://gstaad.ch/en/winter/experience-enjoy/winter-hiking/snowshoeing",
+     "https://www.myswitzerland.com/en-se/experiences/route/grubenberg-trail-1/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Adelboden und die Lenk",
+     "fr": "Adelboden et la Lenk",
+     "it": "Adelboden e la Lenk"
+    },
+    "start": "Adelboden / Lenk",
+    "routes": 4,
+    "selection": true,
+    "km": null,
+    "length": [
+     2.1,
+     11
+    ],
+    "time": [
+     90,
+     285
+    ],
+    "sources": [
+     "https://adelboden-lenk-kandersteg.ch/en/activities/tour/detail/engstligenalp-trail-adelboden",
+     "https://www.myswitzerland.com/en/experiences/route/iffigfall-trail-1/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Der Naturpark Gantrisch",
+     "fr": "Le parc naturel du Gantrisch",
+     "it": "Il parco naturale del Gantrisch"
+    },
+    "start": "Gurnigel",
+    "routes": 2,
+    "selection": true,
+    "km": null,
+    "length": [
+     4,
+     7
+    ],
+    "time": [
+     110,
+     165
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-au/experiences/route/selibuehl-panoramatrail-1/",
+     "https://www.myswitzerland.com/en/experiences/route/obergurnigel-trail/"
+    ]
+   }
+  ],
+  "snowshoe-valais": [
+   {
+    "name": {
+     "de": "Aletsch Arena (Bettmeralp, Riederalp, Fiescheralp)",
+     "fr": "Aletsch Arena (Bettmeralp, Riederalp, Fiescheralp)",
+     "it": "Aletsch Arena (Bettmeralp, Riederalp, Fiescheralp)"
+    },
+    "start": "Bettmeralp",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     4,
+     4
+    ],
+    "time": [
+     125,
+     125
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en/experiences/route/bettmeralpriederalp-trail/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Zermatt",
+     "fr": "Zermatt",
+     "it": "Zermatt"
+    },
+    "start": "Riffelalp / Gornergrat",
+    "routes": 2,
+    "selection": true,
+    "km": 20,
+    "length": [
+     1.8,
+     6.4
+    ],
+    "time": [
+     null,
+     140
+    ],
+    "sources": [
+     "https://zermatt.swiss/winterwandern/Schneeschuhtrails",
+     "https://zermatt.swiss/p/winter-wonder-trail-nr-146-01tVj000005EufGIAS"
+    ],
+    "network": {
+     "kmPlus": true
+    }
+   },
+   {
+    "name": {
+     "de": "Saas-Fee und das Saastal",
+     "fr": "Saas-Fee et le Saastal",
+     "it": "Saas-Fee e la Saastal"
+    },
+    "start": "Saas-Fee / Saas-Grund / Saas-Almagell",
+    "routes": 9,
+    "selection": true,
+    "km": null,
+    "length": [
+     1.9,
+     9.6
+    ],
+    "time": [
+     60,
+     180
+    ],
+    "sources": [
+     "https://www.saas-fee.ch/fileadmin/user_upload/documents/Events/Bilder/Schneeschuhwandern_25.26.pdf"
+    ]
+   },
+   {
+    "name": {
+     "de": "Val d'Anniviers (Grimentz, St-Luc, Chandolin)",
+     "fr": "Val d'Anniviers (Grimentz, St-Luc, Chandolin)",
+     "it": "Val d'Anniviers (Grimentz, St-Luc, Chandolin)"
+    },
+    "start": "Grimentz",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     9,
+     9
+    ],
+    "time": [
+     275,
+     275
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-ie/experiences/route/parcours-de-la-montagnetta/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Region Dents du Midi (Champéry, Morgins, Val-d'Illiez)",
+     "fr": "Région Dents du Midi (Champéry, Morgins, Val-d'Illiez)",
+     "it": "Regione Dents du Midi (Champéry, Morgins, Val-d'Illiez)"
+    },
+    "start": "Morgins",
+    "routes": 2,
+    "selection": true,
+    "km": 150,
+    "length": [
+     7,
+     8
+    ],
+    "time": [
+     190,
+     190
+    ],
+    "sources": [
+     "https://www.regiondentsdumidi.ch/files/rddm_dossier-presse_fr.pdf",
+     "https://www.myswitzerland.com/en-ch/experiences/route/parcours-du-savolaire/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Ovronnaz und Anzère (Mittelwallis)",
+     "fr": "Ovronnaz et Anzère (Valais central)",
+     "it": "Ovronnaz e Anzère (Vallese centrale)"
+    },
+    "start": "Ovronnaz",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     4,
+     4
+    ],
+    "time": [
+     120,
+     120
+    ],
+    "sources": [
+     "https://www.valais.ch/fr/explorer/activites/randonnees-hivernales/raquettes/jorasse"
+    ]
+   }
+  ],
+  "snowshoe-graubunden": [
+   {
+    "name": {
+     "de": "Davos Klosters",
+     "fr": "Davos Klosters",
+     "it": "Davos Klosters"
+    },
+    "start": "Davos / Klosters",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     2.2,
+     8.1
+    ],
+    "time": [
+     60,
+     165
+    ],
+    "sources": [
+     "https://www.graubuenden.ch/de/touren/landwasser-trail",
+     "https://graubuenden.ch/en/tours/three-villages-trail"
+    ]
+   },
+   {
+    "name": {
+     "de": "Arosa",
+     "fr": "Arosa",
+     "it": "Arosa"
+    },
+    "start": "Maran",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     2,
+     7.6
+    ],
+    "time": [
+     60,
+     200
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-ch/experiences/route/praetschalp-schneeschuhtrail-1/",
+     "https://www.graubuenden.ch/de/touren/maran-easy-trapper-schneeschuhtrail"
+    ]
+   },
+   {
+    "name": {
+     "de": "Engadin und Pontresina",
+     "fr": "Engadine et Pontresina",
+     "it": "Engadina e Pontresina"
+    },
+    "start": "Pontresina / Morteratsch",
+    "routes": 3,
+    "selection": true,
+    "km": null,
+    "length": [
+     2.9,
+     4
+    ],
+    "time": [
+     90,
+     95
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-ch/experiences/route/celerina-pontresina-schneeschuhtrail-1/",
+     "https://www.myswitzerland.com/en-se/experiences/route/muottas-muragl-schneeschuhtrail-1/",
+     "https://www.app.graubuenden.ch/en/snowshoe-trail-morteratsch"
+    ]
+   },
+   {
+    "name": {
+     "de": "Lenzerheide",
+     "fr": "Lenzerheide",
+     "it": "Lenzerheide"
+    },
+    "start": "Lenzerheide",
+    "routes": 4,
+    "selection": true,
+    "km": 21,
+    "length": [
+     2.2,
+     5.6
+    ],
+    "time": [
+     65,
+     135
+    ],
+    "sources": [
+     "https://arosalenzerheide.swiss/en/Lenzerheide/Winter/Winter-hiking",
+     "https://www.myswitzerland.com/en/experiences/route/val-sporz-schneeschuhtrail-1/"
+    ]
+   },
+   {
+    "name": {
+     "de": "Flims-Laax-Falera",
+     "fr": "Flims-Laax-Falera",
+     "it": "Flims-Laax-Falera"
+    },
+    "start": "Flims / Falera",
+    "routes": 5,
+    "selection": true,
+    "km": null,
+    "length": [
+     2.3,
+     5.8
+    ],
+    "time": [
+     60,
+     150
+    ],
+    "sources": [
+     "https://www.graubuenden.ch/en/tours/snowshoe-trail-curnius-falera",
+     "https://www.app.graubuenden.ch/en/snowshoe-trail-no-545-grauberg"
+    ]
+   },
+   {
+    "name": {
+     "de": "Val Müstair",
+     "fr": "Val Müstair",
+     "it": "Val Müstair"
+    },
+    "start": "Fuldera / Lü",
+    "routes": 2,
+    "selection": true,
+    "km": null,
+    "length": [
+     11,
+     12.4
+    ],
+    "time": [
+     260,
+     270
+    ],
+    "sources": [
+     "https://www.myswitzerland.com/en-gb/experiences/route/senda-da-luors/",
+     "https://www.graubuenden.ch/fr/sentiers-itineraires/schneeschuhtour-lu-zum-ofenpass"
+    ]
+   }
+  ]
+ }
+}

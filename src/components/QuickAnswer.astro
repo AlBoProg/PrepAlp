@@ -4,8 +4,23 @@ import { getProducts, productName, productAnchor, primaryOffer, offerHref } from
 import { fixedPageUrl } from '../data/site.mjs';
 import { t, swissDate, type Lang } from '../data/ui';
 
-interface Props { lang: Lang; answer: string; products: string[] }
-const { lang, answer, products } = Astro.props;
+interface Area {
+  name: Record<Lang, string>; start: string; routes: number; selection: boolean; km: number | null;
+  length: [number, number]; time: [number | null, number]; network?: { partialDetail?: boolean; kmPlus?: boolean; approx?: boolean };
+}
+interface Props { lang: Lang; answer: string; products: string[]; areas?: Area[]; headings?: { slug: string; text: string }[] }
+const { lang, answer, products, areas, headings = [] } = Astro.props;
+import areasData from '../data/areas.json';
+const num = (n: number) => (lang === 'de' ? String(n) : String(n).replace('.', ','));
+const range = (a: number, b: number, f: (x: number) => string) => (a === b ? f(a) : `${f(a)}–${f(b)}`);
+const km = (n: number) => `${num(n)} km`;
+const dur = (m: number) => {
+  const h = Math.floor(m / 60), mm = m % 60;
+  if (!h) return `${mm} min`;
+  return mm ? `${h} h ${String(mm).padStart(2, '0')}` : `${h} h`;
+};
+const norm = (x: string) => x.replace(/[’‘`]/g, "'").trim();
+const anchor = (name: string) => headings.find((h) => norm(h.text) === norm(name))?.slug;
 const s = t(lang);
 const items = getProducts(products);
 const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null;
@@ -13,12 +28,54 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
 <section class="quick-answer" aria-labelledby="quick-answer-h">
   <h2 id="quick-answer-h">{s.quickAnswer}</h2>
   <p class="answer">{answer}</p>
-  {items.length > 0 && (
+  {items.length > 0 && !areas && (
     <p class="affiliate-note">
       {s.affiliateShort} <a href={fixedPageUrl(lang, 'affiliate')}>{s.affiliateMore}</a>
     </p>
   )}
-  {items.length > 0 && (
+  {areas && areas.length > 0 && (
+    <div class="table-wrap">
+      <table class="areas-table">
+        <caption>{s.areasTitle}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{s.colArea}</th>
+            <th scope="col">{s.colRoutes}</th>
+            <th scope="col">{s.colTotal}</th>
+            <th scope="col">{s.colLength}</th>
+            <th scope="col">{s.colTime}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {areas.map((a) => {
+            const nm = a.name[lang];
+            const id = anchor(nm);
+            const total = a.km == null ? '—' : `${a.network?.kmPlus ? '> ' : a.network?.approx ? '≈ ' : ''}${km(a.km)}`;
+            const routes = a.selection ? s.areaSelection(a.routes) : a.network?.partialDetail ? `${a.routes} (${s.areaSelection(1)})` : String(a.routes);
+            return (
+              <tr>
+                <th scope="row">
+                  {id ? <a href={`#${id}`}>{nm}</a> : nm}
+                  <span class="area-start muted">{s.areaStart}{lang === 'fr' ? ' : ' : ': '}{a.start}</span>
+                </th>
+                <td class="nowrap">{routes}</td>
+                <td class="nowrap">{total}</td>
+                <td class="nowrap">{range(a.length[0], a.length[1], num)} km</td>
+                <td class="nowrap">{a.time[0] == null ? dur(a.time[1]) : range(a.time[0], a.time[1], dur)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p class="table-note muted">{s.areasNote} {swissDate(areasData.checked)}.</p>
+    </div>
+  )}
+  {areas && items.length > 0 && (
+    <p class="affiliate-note">
+      {s.gearBelow} {s.affiliateShort} <a href={fixedPageUrl(lang, 'affiliate')}>{s.affiliateMore}</a>
+    </p>
+  )}
+  {items.length > 0 && !areas && (
     <div class="table-wrap">
       <table>
         <caption>{s.compareTitle}</caption>

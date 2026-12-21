@@ -10,6 +10,7 @@ import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import QuickAnswer from '../../components/QuickAnswer.astro';
+import areasData from '../../data/areas.json';
 import {
   LOCALES, THEMES, FIXED_PAGES, themeByKey, themeUrl, fixedPageUrl, homeUrl, absolute, alternatesFor,
 } from '../../data/site.mjs';
@@ -101,6 +102,18 @@ if (props.kind === 'hub') {
     faq: extractFaq(g.body ?? ''),
     related: relatedGuides(g, guides),
     ogImage: absolute(og.src),
+    sources: (() => {
+      const list = [...g.data.sources];
+      const seen = new Set(list.map((x: any) => x.url));
+      for (const a of ((areasData.cantons as any)[g.data.key] ?? [])) {
+        for (const url of a.sources) {
+          if (seen.has(url)) continue;
+          seen.add(url);
+          list.push({ label: `${a.name[lang]} – ${new URL(url).hostname.replace(/^www\./, '')}`, url });
+        }
+      }
+      return list;
+    })(),
   };
 }
 ---
@@ -182,7 +195,7 @@ if (props.kind === 'hub') {
           {view.g.data.heroCaption && <figcaption class="hero-caption muted">{view.g.data.heroCaption}</figcaption>}
         </figure>
 
-        <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} />
+        <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} areas={(areasData.cantons as any)[view.g.data.key]} headings={view.toc} />
 
         {view.toc.length > 2 && (
           <nav class="toc" aria-label={s.toc}>
@@ -195,10 +208,10 @@ if (props.kind === 'hub') {
           <view.Content />
         </div>
 
-        {view.g.data.sources.length > 0 && (
+        {view.sources.length > 0 && (
           <section class="sources" aria-labelledby="sources-h">
             <h2 id="sources-h">{s.sources}</h2>
-            <ul>{view.g.data.sources.map((src: any) => <li><a href={src.url} rel="noopener" target="_blank">{src.label}</a></li>)}</ul>
+            <ul>{view.sources.map((src: any) => <li><a href={src.url} rel="noopener" target="_blank">{src.label}</a></li>)}</ul>
           </section>
         )}
 
