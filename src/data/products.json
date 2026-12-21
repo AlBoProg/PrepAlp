@@ -2036,6 +2036,207 @@
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
         }
       ]
+    },
+    {
+      "id": "katadyn-befree-1l",
+      "brand": "Katadyn",
+      "model": "BeFree 1.0L",
+      "category": "water-filter",
+      "price": {
+        "min": 45,
+        "max": 60
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "tech": "Hohlfasermembran 0,1 µm",
+        "removes": "Bakterien + Protozoen",
+        "flow": "bis 2 l/min",
+        "weight": "ca. 59 g",
+        "origin": "Schweizer Marke (Kemptthal)"
+      },
+      "bestFor": {
+        "de": "Bester Allrounder (Schweizer Marke)",
+        "fr": "Meilleur polyvalent (marque suisse)",
+        "it": "Miglior tuttofare (marca svizzera)"
+      },
+      "keyPoints": {
+        "de": "Ultraleicht, direkt trinkbar, Bakterien + Protozoen, Schweizer Marke",
+        "fr": "Ultraléger, boire direct, bactéries + protozoaires, marque suisse",
+        "it": "Ultraleggero, bere diretto, batteri + protozoi, marca svizzera"
+      },
+      "pros": {
+        "de": [
+          "Sehr leicht und schnell, direkt aus der Quelle trinkbar",
+          "Schweizer Marke (Katadyn), bewährte Qualität",
+          "Faltbar, passt in jede Tasche"
+        ],
+        "fr": [
+          "Très léger et rapide, on boit direct à la source",
+          "Marque suisse (Katadyn), qualité éprouvée",
+          "Pliable, tient dans n'importe quelle poche"
+        ],
+        "it": [
+          "Molto leggero e veloce, si beve diretto alla fonte",
+          "Marca svizzera (Katadyn), qualità collaudata",
+          "Pieghevole, sta in ogni tasca"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Filter nicht rückspülbar, Lebensdauer begrenzter",
+          "Keine Viren, keine Chemie"
+        ],
+        "fr": [
+          "Filtre non rétro-lavable, durée de vie plus limitée",
+          "Ni virus, ni produits chimiques"
+        ],
+        "it": [
+          "Filtro non retrolavabile, durata più limitata",
+          "Né virus, né sostanze chimiche"
+        ]
+      },
+      "consSource": "Spec comparison + press/retailer coverage (Bergzeit, Katadyn, outdoorlife), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Katadyn+BeFree+1.0L+Wasserfilter",
+          "affiliateUrl": "https://www.amazon.de/s?k=Katadyn+BeFree+1.0L+Wasserfilter&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "sawyer-squeeze",
+      "brand": "Sawyer",
+      "model": "Squeeze",
+      "category": "water-filter",
+      "price": {
+        "min": 35,
+        "max": 45
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "tech": "Hohlfasermembran 0,1 µm",
+        "removes": "Bakterien + Protozoen",
+        "flow": "ca. 1,7 l/min",
+        "weight": "ca. 85 g",
+        "origin": "USA"
+      },
+      "bestFor": {
+        "de": "Bestes Preis-Leistungs-Verhältnis",
+        "fr": "Meilleur rapport qualité-prix",
+        "it": "Miglior rapporto qualità-prezzo"
+      },
+      "keyPoints": {
+        "de": "Günstig, robust, rückspülbar, sehr langlebig",
+        "fr": "Abordable, robuste, rétro-lavable, très durable",
+        "it": "Economico, robusto, retrolavabile, molto durevole"
+      },
+      "pros": {
+        "de": [
+          "Rückspülbar, dadurch sehr lange Lebensdauer",
+          "Vielseitig: Beutel, Flasche oder Trinkschlauch",
+          "Top Preis-Leistung"
+        ],
+        "fr": [
+          "Rétro-lavable, donc très longue durée de vie",
+          "Polyvalent : poche, gourde ou tube",
+          "Excellent rapport qualité-prix"
+        ],
+        "it": [
+          "Retrolavabile, quindi durata molto lunga",
+          "Versatile: sacca, borraccia o tubo",
+          "Ottimo rapporto qualità-prezzo"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Mitgelieferte Beutel können reissen (Reserve einplanen)",
+          "Keine Viren, keine Chemie"
+        ],
+        "fr": [
+          "Les poches fournies peuvent se percer (prévoir une réserve)",
+          "Ni virus, ni produits chimiques"
+        ],
+        "it": [
+          "Le sacche in dotazione possono rompersi (prevedere una riserva)",
+          "Né virus, né sostanze chimiche"
+        ]
+      },
+      "consSource": "Spec comparison + press coverage (vergleich.org, outdoorlife), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Sawyer+Squeeze+Wasserfilter",
+          "affiliateUrl": "https://www.amazon.de/s?k=Sawyer+Squeeze+Wasserfilter&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "grayl-geopress",
+      "brand": "Grayl",
+      "model": "GeoPress",
+      "category": "water-filter",
+      "price": {
+        "min": 90,
+        "max": 110
+      },
+      "checked": "2026-12-21",
+      "specs": {
+        "tech": "Press-Purifier + Aktivkohle",
+        "removes": "Bakterien, Protozoen, Viren, Chemie/Geschmack",
+        "flow": "710 ml in ca. 8 s",
+        "weight": "ca. 450 g",
+        "capacity": "710 ml"
+      },
+      "bestFor": {
+        "de": "Beste Wahl gegen Viren (Notfall & Reise)",
+        "fr": "Meilleur contre les virus (urgence & voyage)",
+        "it": "Migliore contro i virus (emergenza & viaggio)"
+      },
+      "keyPoints": {
+        "de": "Entfernt auch Viren und Chemie, Press-System, Notfall & Reise",
+        "fr": "Enlève aussi virus et chimie, système à presser, urgence & voyage",
+        "it": "Rimuove anche virus e sostanze chimiche, sistema a pressione, emergenza & viaggio"
+      },
+      "pros": {
+        "de": [
+          "Entfernt als eines der wenigen auch Viren und Schadstoffe",
+          "Ein Press-Vorgang (ca. 8 s) ergibt 710 ml",
+          "Ideal für Notfall zu Hause und Reisen in Risikogebiete"
+        ],
+        "fr": [
+          "Un des rares à enlever aussi virus et polluants",
+          "Une pression (env. 8 s) donne 710 ml",
+          "Idéal pour l'urgence à la maison et les voyages à risque"
+        ],
+        "it": [
+          "Uno dei pochi a rimuovere anche virus e inquinanti",
+          "Una pressione (circa 8 s) dà 710 ml",
+          "Ideale per l'emergenza a casa e viaggi a rischio"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Schwer und sperrig im Vergleich zu Squeeze-Filtern",
+          "Teurer, kleineres Volumen pro Vorgang"
+        ],
+        "fr": [
+          "Lourd et encombrant face aux filtres à presser",
+          "Plus cher, volume plus petit par cycle"
+        ],
+        "it": [
+          "Pesante e ingombrante rispetto ai filtri a spremere",
+          "Più caro, volume minore per ciclo"
+        ]
+      },
+      "consSource": "Spec comparison + press coverage (Bergzeit, Grayl), Dec 2026",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Grayl+GeoPress+Wasserfilter",
+          "affiliateUrl": "https://www.amazon.de/s?k=Grayl+GeoPress+Wasserfilter&tag=prepalp-21"
+        }
+      ]
     }
   ]
 }
