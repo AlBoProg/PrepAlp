@@ -2,70 +2,73 @@
   "_readme": "One entry per product. Prices are indicative ranges in CHF, checked on `checked`. `affiliateUrl` replaces `url` once the affiliate programme is approved. `consSource` says where each weakness comes from: update it after reading customer reviews.",
   "products": [
     {
-      "id": "quechua-sh500-mountain",
+      "id": "quechua-sh100-easy",
       "brand": "Quechua",
-      "model": "SH500 Mountain",
+      "model": "Easy SH100",
       "category": "snowshoes",
       "price": {
-        "min": 105,
-        "max": 120
+        "min": 80,
+        "max": 80
       },
-      "checked": "2026-12-10",
+      "checked": "2026-12-22",
       "specs": {
-        "frame": "plastic",
-        "heelLift": true
+        "frame": "flexible EVA deck",
+        "heelLift": false,
+        "weightGramsPairL": 1555,
+        "maxLoadKg": {
+          "M": 75,
+          "L": 90
+        }
       },
       "bestFor": {
-        "de": "Erste Touren mit kleinem Budget",
-        "fr": "Premières sorties à petit budget",
-        "it": "Prime uscite con un budget ridotto"
+        "de": "Kurze Spaziergänge im flachen Gelände",
+        "fr": "Courtes balades sur terrain plat",
+        "it": "Brevi passeggiate su terreno pianeggiante"
       },
       "keyPoints": {
-        "de": "Mittelgrosse Fläche, Steighilfe",
-        "fr": "Tamis moyen, cale de montée",
-        "it": "Superficie media, alzatacco"
+        "de": "Weiche EVA-Fläche, Klettverschluss, keine Steighilfe",
+        "fr": "Tamis souple en EVA, serrage à scratch, sans cale de montée",
+        "it": "Superficie morbida in EVA, chiusura a strappo, senza alzatacco"
       },
       "pros": {
         "de": [
-          "Tiefster Preis unserer Auswahl",
-          "Steighilfe für die Aufstiege",
-          "Ersatzteile und Reparatur in den Decathlon-Werkstätten"
+          "Günstigstes Modell unserer Auswahl",
+          "Leicht (1,555 kg das Paar in Grösse L) und schnell angezogen",
+          "4,7/5 bei 242 Bewertungen auf decathlon.ch"
         ],
         "fr": [
-          "Le prix le plus bas de notre sélection",
-          "Cale de montée pour les montées",
-          "Pièces et réparation dans les ateliers Decathlon"
+          "Le modèle le moins cher de notre sélection",
+          "Légère (1,555 kg la paire en taille L) et vite chaussée",
+          "4,7/5 sur 242 avis sur decathlon.ch"
         ],
         "it": [
-          "Il prezzo più basso della nostra selezione",
-          "Alzatacco per le salite",
-          "Ricambi e riparazione nei laboratori Decathlon"
+          "Il modello più economico della nostra selezione",
+          "Leggera (1,555 kg al paio in taglia L) e veloce da calzare",
+          "4,7/5 su 242 recensioni su decathlon.ch"
         ]
       },
       "cons": {
         "de": [
-          "Weniger steif und griffig als die Modelle der Oberklasse auf hartem Schnee",
-          "Fast nur bei Decathlon erhältlich"
+          "Keine Steighilfe: für längere Aufstiege ungeeignet",
+          "Höchstens 90 kg inkl. Rucksack (Grösse L)",
+          "Nur bei Decathlon erhältlich"
         ],
         "fr": [
-          "Moins rigide et moins accrocheuse que le haut de gamme sur neige dure",
-          "Vendue presque uniquement chez Decathlon"
+          "Pas de cale de montée : peu adaptée aux longues montées",
+          "90 kg maximum sac compris (taille L)",
+          "Vendue uniquement chez Decathlon"
         ],
         "it": [
-          "Meno rigida e meno aggrappante dei modelli di fascia alta sulla neve dura",
-          "In vendita quasi solo da Decathlon"
+          "Senza alzatacco: poco adatta alle salite lunghe",
+          "Massimo 90 kg zaino compreso (taglia L)",
+          "In vendita solo da Decathlon"
         ]
       },
-      "consSource": "Spec comparison; only 11 reviews on decathlon.fr at check date — to confirm with reviews",
+      "consSource": "Decathlon product page (specs, weight limits), checked 2026-12-22",
       "offers": [
         {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
-        },
-        {
           "merchant": "Decathlon",
-          "url": "https://www.decathlon.ch/fr/search?Ntt=raquettes+sh500+mountain",
+          "url": "https://www.decathlon.ch/fr/p/raquettes-a-neige-grands-tamis-easy-sh100-taille-40-au-48-poids-60-a-90kg/307353/c158c383c259m961899",
           "affiliateUrl": null
         }
       ]
