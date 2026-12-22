@@ -29,7 +29,7 @@ export function scanGuides() {
       const fm = frontMatter(path.join(dir, f));
       if (fm.draft === 'true') continue;
       const slug = fm.slug || f.replace(/\.mdx?$/, '');
-      out.push({ key: fm.key, lang, theme: fm.theme, slug, url: guideUrl(lang, fm.theme, slug) });
+      out.push({ key: fm.key, lang, theme: fm.theme, slug, url: guideUrl(lang, fm.theme, slug), updated: fm.updated || fm.published });
     }
   }
   return out;
@@ -58,4 +58,32 @@ export function emptyHubPaths() {
     for (const l of LOCALES)
       if (!guides.some((g) => g.theme === t.key && g.lang === l)) out.push(themeUrl(l, t.key));
   return out;
+}
+
+/** Map of path -> last modification date (YYYY-MM-DD), for <lastmod> in the sitemap.
+ *  Guides use their own `updated`; hubs and home pages take the newest guide they list. */
+export function lastmodMap() {
+  const map = new Map();
+  const guides = scanGuides();
+  const newest = (list) => list.map((g) => g.updated).filter(Boolean).sort().pop();
+  for (const g of guides) if (g.updated) map.set(g.url, g.updated);
+  for (const l of LOCALES) {
+    const inLang = guides.filter((g) => g.lang === l);
+    const home = newest(inLang);
+    if (home) map.set(homeUrl(l), home);
+    for (const t of THEMES) {
+      const d = newest(inLang.filter((g) => g.theme === t.key));
+      if (d) map.set(themeUrl(l, t.key), d);
+    }
+  }
+  const PAGES_DIR = path.resolve('src/content/pages');
+  for (const l of LOCALES) {
+    const dir = path.join(PAGES_DIR, l);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir)) {
+      const fm = frontMatter(path.join(dir, f));
+      if (fm.key && fm.updated) map.set(fixedPageUrl(l, fm.key), fm.updated);
+    }
+  }
+  return map;
 }

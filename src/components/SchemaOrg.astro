@@ -3,7 +3,7 @@
  * JSON-LD for every page, as one @graph:
  * Organization + WebSite always; WebPage or Article; BreadcrumbList; FAQPage when questions exist.
  */
-import { SITE_URL, SITE_NAME, HREFLANG } from '../data/site.mjs';
+import { SITE_URL, SITE_NAME, HREFLANG, fixedPageUrl } from '../data/site.mjs';
 import type { Lang } from '../data/ui';
 
 export interface Crumb { name: string; url: string }
@@ -68,8 +68,14 @@ if (type === 'article') {
     description,
     inLanguage: HREFLANG[lang],
     mainEntityOfPage: { '@id': `${url}#webpage` },
-    author: { '@id': orgId },
+    author: {
+      '@type': 'Organization',
+      name: { de: 'PrepAlp-Redaktion', fr: 'Rédaction PrepAlp', it: 'Redazione PrepAlp' }[lang],
+      url: SITE_URL + fixedPageUrl(lang, 'about'),
+      parentOrganization: { '@id': orgId },
+    },
     publisher: { '@id': orgId },
+    publishingPrinciples: SITE_URL + fixedPageUrl(lang, 'about'),
     ...(image ? { image: [image] } : {}),
     ...(datePublished ? { datePublished: datePublished.toISOString() } : {}),
     ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),

@@ -59,14 +59,14 @@
       "consSource": "Spec comparison; only 11 reviews on decathlon.fr at check date — to confirm with reviews",
       "offers": [
         {
-          "merchant": "Decathlon",
-          "url": "https://decathlon.ch/en/p/raquettes-a-neige-moyens-tamis-quechua-sh500-mountain/_/R-p-335958",
-          "affiliateUrl": null
-        },
-        {
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+        },
+        {
+          "merchant": "Decathlon",
+          "url": "https://www.decathlon.ch/fr/search?Ntt=raquettes+sh500+mountain",
+          "affiliateUrl": null
         }
       ]
     },
@@ -128,9 +128,9 @@
       "consSource": "Spec comparison — to confirm with customer reviews",
       "offers": [
         {
-          "merchant": "Manor",
-          "url": "https://www.manor.ch/fr/p/10001306669",
-          "affiliateUrl": null
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0BH2NNY7P",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BH2NNY7P?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -138,9 +138,9 @@
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         },
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=TSL+325+Original+Schneeschuhe",
-          "affiliateUrl": "https://www.amazon.de/s?k=TSL+325+Original+Schneeschuhe&tag=prepalp-21"
+          "merchant": "Manor",
+          "url": "https://www.manor.ch/fr/p/10001306669",
+          "affiliateUrl": null
         }
       ]
     },
@@ -202,9 +202,9 @@
       "consSource": "Specs Bergzeit (Steighilfe vorhanden, max. 80 kg) — mit Kundenmeinungen zu bestätigen",
       "offers": [
         {
-          "merchant": "Galaxus",
-          "url": "https://www.galaxus.ch/en/s3/product/msr-evo-trail-22-snowshoes-21628355",
-          "affiliateUrl": null
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0BHW7RWLG",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BHW7RWLG?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -212,9 +212,9 @@
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         },
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=MSR+Evo+Trail+Schneeschuhe",
-          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Evo+Trail+Schneeschuhe&tag=prepalp-21"
+          "merchant": "Galaxus",
+          "url": "https://www.galaxus.ch/en/s3/product/msr-evo-trail-22-snowshoes-21628355",
+          "affiliateUrl": null
         }
       ]
     },
@@ -282,14 +282,9 @@
       "consSource": "Bergfreunde.ch: 2 reviews (5/5), one mentions limited flotation in deep untracked snow",
       "offers": [
         {
-          "merchant": "Bergfreunde",
-          "url": "https://www.berg-freunde.ch/tsl-symbioz-access-schneeschuhe/",
-          "affiliateUrl": null
-        },
-        {
-          "merchant": "Galaxus",
-          "url": "https://www.galaxus.ch/en/s3/product/tsl-hyperflex-2067-snowshoes-12204405",
-          "affiliateUrl": null
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B07DPF9NRS",
+          "affiliateUrl": "https://www.amazon.de/dp/B07DPF9NRS?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -297,9 +292,9 @@
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         },
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=TSL+Symbioz+Access+Schneeschuhe",
-          "affiliateUrl": "https://www.amazon.de/s?k=TSL+Symbioz+Access+Schneeschuhe&tag=prepalp-21"
+          "merchant": "Bergfreunde",
+          "url": "https://www.berg-freunde.ch/tsl-symbioz-access-schneeschuhe/",
+          "affiliateUrl": null
         }
       ]
     },
@@ -361,9 +356,9 @@
       "consSource": "Spec comparison — to confirm with customer reviews",
       "offers": [
         {
-          "merchant": "Galaxus",
-          "url": "https://www.galaxus.ch/en/s3/product/msr-lightning-ascent-2205-snowshoes-11852228",
-          "affiliateUrl": null
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B07W4SBFB2",
+          "affiliateUrl": "https://www.amazon.de/dp/B07W4SBFB2?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -371,9 +366,9 @@
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
         },
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=MSR+Lightning+Ascent+Schneeschuhe",
-          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Lightning+Ascent+Schneeschuhe&tag=prepalp-21"
+          "merchant": "Galaxus",
+          "url": "https://www.galaxus.ch/en/s3/product/msr-lightning-ascent-2205-snowshoes-11852228",
+          "affiliateUrl": null
         }
       ]
     },
@@ -581,8 +576,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=TechniSat+Viola+Kurbelradio+Notfallradio",
-          "affiliateUrl": "https://www.amazon.de/s?k=TechniSat+Viola+Kurbelradio+Notfallradio&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0GL8K2Q9M",
+          "affiliateUrl": "https://www.amazon.de/dp/B0GL8K2Q9M?tag=prepalp-21"
         }
       ]
     },
@@ -651,8 +646,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio",
-          "affiliateUrl": "https://www.amazon.de/s?k=Sandberg+Survivor+All-in-1+4500+FM+DAB+Notfallradio&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0F2VNVGVH",
+          "affiliateUrl": "https://www.amazon.de/dp/B0F2VNVGVH?tag=prepalp-21"
         }
       ]
     },
@@ -717,8 +712,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Anker+PowerCore+10000",
-          "affiliateUrl": "https://www.amazon.de/s?k=Anker+PowerCore+10000&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0D4MDHB21",
+          "affiliateUrl": "https://www.amazon.de/dp/B0D4MDHB21?tag=prepalp-21"
         }
       ]
     },
@@ -783,8 +778,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Anker+Powerbank+20000+USB-C+PD",
-          "affiliateUrl": "https://www.amazon.de/s?k=Anker+Powerbank+20000+USB-C+PD&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09SFS9J2K",
+          "affiliateUrl": "https://www.amazon.de/dp/B09SFS9J2K?tag=prepalp-21"
         }
       ]
     },
@@ -850,8 +845,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Anker+737+Power+Bank+24000+140W",
-          "affiliateUrl": "https://www.amazon.de/s?k=Anker+737+Power+Bank+24000+140W&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09VPHVT2Z",
+          "affiliateUrl": "https://www.amazon.de/dp/B09VPHVT2Z?tag=prepalp-21"
         }
       ]
     },
@@ -914,14 +909,14 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Salomon+X+Ultra+360+GTX",
-          "affiliateUrl": "https://www.amazon.de/s?k=Salomon+X+Ultra+360+GTX&tag=prepalp-21"
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/salomon-herren-multifunktionsschuhe-x-ultra-360-gtx-grau-7757051.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fsalomon-herren-multifunktionsschuhe-x-ultra-360-gtx-grau-7757051.html"
         },
         {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-schuhe-trekking-wander-schuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-schuhe-trekking-wander-schuhe%2F"
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0FKMT359N",
+          "affiliateUrl": "https://www.amazon.de/dp/B0FKMT359N?tag=prepalp-21"
         }
       ]
     },
@@ -985,8 +980,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Lowa+Renegade+GTX+Mid",
-          "affiliateUrl": "https://www.amazon.de/s?k=Lowa+Renegade+GTX+Mid&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0DT1LXJFB",
+          "affiliateUrl": "https://www.amazon.de/dp/B0DT1LXJFB?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1055,8 +1050,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Meindl+Island+MFS",
-          "affiliateUrl": "https://www.amazon.de/s?k=Meindl+Island+MFS&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B005RWRT0A",
+          "affiliateUrl": "https://www.amazon.de/dp/B005RWRT0A?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1124,8 +1119,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Osprey+Talon+22",
-          "affiliateUrl": "https://www.amazon.de/s?k=Osprey+Talon+22&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0CDL2624Q",
+          "affiliateUrl": "https://www.amazon.de/dp/B0CDL2624Q?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1192,14 +1187,14 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Deuter+Futura+32",
-          "affiliateUrl": "https://www.amazon.de/s?k=Deuter+Futura+32&tag=prepalp-21"
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/deuter-wanderrucksack-futura-32-dunkelrot-7762054.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fdeuter-wanderrucksack-futura-32-dunkelrot-7762054.html"
         },
         {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-rucksaecke/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-rucksaecke%2F"
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0D7QBF29T",
+          "affiliateUrl": "https://www.amazon.de/dp/B0D7QBF29T?tag=prepalp-21"
         }
       ]
     },
@@ -1262,8 +1257,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Osprey+Atmos+AG+65",
-          "affiliateUrl": "https://www.amazon.de/s?k=Osprey+Atmos+AG+65&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B091K92PS7",
+          "affiliateUrl": "https://www.amazon.de/dp/B091K92PS7?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1331,8 +1326,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Black+Diamond+Trail+trekking+poles",
-          "affiliateUrl": "https://www.amazon.de/s?k=Black+Diamond+Trail+trekking+poles&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0F9XCXY6Z",
+          "affiliateUrl": "https://www.amazon.de/dp/B0F9XCXY6Z?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1400,8 +1395,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Leki+Makalu+FX+Carbon",
-          "affiliateUrl": "https://www.amazon.de/s?k=Leki+Makalu+FX+Carbon&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09SQ6572J",
+          "affiliateUrl": "https://www.amazon.de/dp/B09SQ6572J?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1470,8 +1465,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=MSR+Hubba+Hubba+2",
-          "affiliateUrl": "https://www.amazon.de/s?k=MSR+Hubba+Hubba+2&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B00R501DW2",
+          "affiliateUrl": "https://www.amazon.de/dp/B00R501DW2?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1540,8 +1535,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Naturehike+Cloud+Up+2",
-          "affiliateUrl": "https://www.amazon.de/s?k=Naturehike+Cloud+Up+2&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0BXLHK9RD",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BXLHK9RD?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1610,8 +1605,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Vaude+Space+3P+Zelt",
-          "affiliateUrl": "https://www.amazon.de/s?k=Vaude+Space+3P+Zelt&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B084KT91RD",
+          "affiliateUrl": "https://www.amazon.de/dp/B084KT91RD?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1679,8 +1674,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=MSR+PocketRocket+2",
-          "affiliateUrl": "https://www.amazon.de/s?k=MSR+PocketRocket+2&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B079V1YWHL",
+          "affiliateUrl": "https://www.amazon.de/dp/B079V1YWHL?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1748,8 +1743,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Jetboil+Flash",
-          "affiliateUrl": "https://www.amazon.de/s?k=Jetboil+Flash&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B07N1SNHJJ",
+          "affiliateUrl": "https://www.amazon.de/dp/B07N1SNHJJ?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1817,8 +1812,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Trangia+25+Sturmkocher",
-          "affiliateUrl": "https://www.amazon.de/s?k=Trangia+25+Sturmkocher&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0BDR94R3R",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BDR94R3R?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1887,8 +1882,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Deuter+Orbit+%2B5",
-          "affiliateUrl": "https://www.amazon.de/s?k=Deuter+Orbit+%2B5&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0BRXKPSGV",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BRXKPSGV?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -1957,8 +1952,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Mammut+Relax+Fiber+Bag",
-          "affiliateUrl": "https://www.amazon.de/s?k=Mammut+Relax+Fiber+Bag&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0842W9D4L",
+          "affiliateUrl": "https://www.amazon.de/dp/B0842W9D4L?tag=prepalp-21"
         },
         {
           "merchant": "Gigasport",
@@ -2026,14 +2021,14 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag",
-          "affiliateUrl": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag&tag=prepalp-21"
-        },
-        {
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag",
+          "affiliateUrl": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag&tag=prepalp-21"
         }
       ]
     },
@@ -2099,8 +2094,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Katadyn+BeFree+1.0L+Wasserfilter",
-          "affiliateUrl": "https://www.amazon.de/s?k=Katadyn+BeFree+1.0L+Wasserfilter&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B08S6X2GQD",
+          "affiliateUrl": "https://www.amazon.de/dp/B08S6X2GQD?tag=prepalp-21"
         }
       ]
     },
@@ -2233,8 +2228,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Grayl+GeoPress+Wasserfilter",
-          "affiliateUrl": "https://www.amazon.de/s?k=Grayl+GeoPress+Wasserfilter&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B07RNWTNDG",
+          "affiliateUrl": "https://www.amazon.de/dp/B07RNWTNDG?tag=prepalp-21"
         }
       ]
     },
@@ -2300,9 +2295,14 @@
       "consSource": "Spec comparison + press coverage (Bergzeit, Petzl, t-online), Dec 2026",
       "offers": [
         {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/petzl-stirnlampe-actik-core-schwarz-7763458.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fpetzl-stirnlampe-actik-core-schwarz-7763458.html"
+        },
+        {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Petzl+Actik+Core+Stirnlampe",
-          "affiliateUrl": "https://www.amazon.de/s?k=Petzl+Actik+Core+Stirnlampe&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09X9N1C6S",
+          "affiliateUrl": "https://www.amazon.de/dp/B09X9N1C6S?tag=prepalp-21"
         }
       ]
     },
@@ -2368,8 +2368,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Ledlenser+P7R+Core+Taschenlampe",
-          "affiliateUrl": "https://www.amazon.de/s?k=Ledlenser+P7R+Core+Taschenlampe&tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B08F2KRQYR",
+          "affiliateUrl": "https://www.amazon.de/dp/B08F2KRQYR?tag=prepalp-21"
         }
       ]
     },

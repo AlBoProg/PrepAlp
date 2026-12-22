@@ -3,12 +3,23 @@ key: about
 lang: de
 title: "Über uns & Methodik"
 description: "Wer PrepAlp schreibt, wie wir Produkte auswählen, woher die Preise in CHF stammen und wie wir unabhängig bleiben."
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 PrepAlp ist eine unabhängige Website mit Outdoor-Ratgebern für die Schweiz: Wandern, Camping und Biwak, Winter und Schnee, Vorsorge und Sicherheit. Sie erscheint auf Deutsch, Französisch und Italienisch.
 
 Herausgeberin von PrepAlp ist PrepAlp, eine einfache Gesellschaft mit Sitz in der Schweiz. Kontakt: [contact@prepalp.ch](mailto:contact@prepalp.ch).
+
+## Wer die Ratgeber schreibt
+
+Die Ratgeber schreibt die PrepAlp-Redaktion, das redaktionelle Team von PrepAlp. Wir zeichnen nicht mit persönlichen Namen: Die redaktionelle Verantwortung trägt die Herausgeberin PrepAlp, erreichbar unter [contact@prepalp.ch](mailto:contact@prepalp.ch).
+
+Wichtig ist, dass du jede Angabe überprüfen kannst. Dafür gilt:
+
+- **Primärquellen zuerst.** Gesetzestexte von Bund und Kantonen, Tourismusbüros und SchweizMobil für Routen, Bundesämter (BWL, BABS, BAKOM, SLF) für die Vorsorge, technische Datenblätter der Hersteller für die Ausrüstung.
+- **Quellen am Ende jedes Ratgebers**, mit direktem Link.
+- **Sichtbare Daten.** Jeder Ratgeber zeigt sein Aktualisierungsdatum, Preise und Tabellen ihr Erhebungsdatum.
+- **Was wir nicht geprüft haben, sagen wir.** Zum Beispiel, wenn ein Routennetz nur teilweise erfasst ist oder wir ein Produkt nicht selbst getestet haben.
 
 ## Wie wir Produkte auswählen
 

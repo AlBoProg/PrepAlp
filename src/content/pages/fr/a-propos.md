@@ -3,12 +3,23 @@ key: about
 lang: fr
 title: "À propos et méthodologie"
 description: "Qui écrit PrepAlp, comment nous choisissons les produits, d’où viennent les prix en CHF et comment nous restons indépendants."
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 PrepAlp est un site indépendant de guides outdoor pour la Suisse : randonnée, camping et bivouac, hiver et neige, préparation et sécurité. Il est publié en allemand, en français et en italien.
 
 PrepAlp est édité par PrepAlp, société simple établie en Suisse. Contact : [contact@prepalp.ch](mailto:contact@prepalp.ch).
+
+## Qui écrit les guides
+
+Les guides sont rédigés par la rédaction PrepAlp, l’équipe éditoriale de PrepAlp. Nous ne signons pas de nom personnel : la responsabilité éditoriale est celle de l’éditeur, PrepAlp, joignable à [contact@prepalp.ch](mailto:contact@prepalp.ch).
+
+Ce qui compte, c’est que vous puissiez vérifier chaque information. Pour cela :
+
+- **Sources primaires d’abord.** Textes de loi fédéraux et cantonaux, offices du tourisme et SuisseMobile pour les itinéraires, offices fédéraux (OFAE, OFPP, OFCOM, SLF) pour la préparation, fiches techniques des fabricants pour le matériel.
+- **Sources listées en bas de chaque guide**, avec un lien direct.
+- **Dates visibles.** Chaque guide indique sa date de mise à jour, et les prix et tableaux leur date de relevé.
+- **Ce que nous n’avons pas vérifié, nous le disons.** Par exemple quand un réseau d’itinéraires n’est que partiellement relevé ou qu’un produit n’a pas été testé par nous.
 
 ## Comment nous choisissons les produits
 

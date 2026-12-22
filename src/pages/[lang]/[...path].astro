@@ -177,7 +177,7 @@ if (props.kind === 'hub') {
         <header class="page-head">
           <h1>{view.g.data.title}</h1>
           <p class="meta muted">
-            {s.by} · {s.updated} <time datetime={view.g.data.updated.toISOString().slice(0, 10)}>{swissDate(view.g.data.updated)}</time>
+            <a href={fixedPageUrl(lang, 'about')}>{s.by}</a> · {s.updated} <time datetime={view.g.data.updated.toISOString().slice(0, 10)}>{swissDate(view.g.data.updated)}</time>
           </p>
         </header>
 

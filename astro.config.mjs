@@ -3,10 +3,11 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { SITE_URL, HREFLANG } from './src/data/site.mjs';
-import { buildAlternatesMap, emptyHubPaths } from './src/lib/scan-guides.mjs';
+import { buildAlternatesMap, emptyHubPaths, lastmodMap } from './src/lib/scan-guides.mjs';
 
 const alternates = buildAlternatesMap();
 const noindex = new Set(emptyHubPaths());
+const lastmod = lastmodMap();
 
 export default defineConfig({
   site: SITE_URL,
@@ -24,6 +25,8 @@ export default defineConfig({
       // including guides whose slugs differ between languages.
       serialize(item) {
         const path = new URL(item.url).pathname;
+        const mod = lastmod.get(path);
+        if (mod) item.lastmod = new Date(mod + 'T12:00:00Z').toISOString();
         const group = alternates.get(path);
         if (group) {
           item.links = [
