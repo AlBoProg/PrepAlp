@@ -4,15 +4,23 @@ lang: de
 theme: prep
 slug: notvorrat-schweiz-liste-bwl
 title: "Notvorrat in der Schweiz: die Liste und die Mengen pro Person"
-seoTitle: "Notvorrat Schweiz: Liste und Mengen pro Person | PrepAlp"
-description: "Was laut BWL in den Notvorrat gehört: Essen für eine Woche, 9 Liter Wasser pro Person (3 Tage), Apotheke, Radio und Bargeld. Mit Liste zum Abhaken."
+seoTitle: "Notvorrat Schweiz: Liste, Mengen für 1–4 Personen | PrepAlp"
+description: "Notvorrat für 1, 2 oder 4 Personen: Liste zum Abhaken, Mengen für 3, 7 und 14 Tage, Lebensmittel ohne Kochen, und was der Bund (BWL) wirklich empfiehlt."
 answer: "In der Schweiz empfiehlt das Bundesamt für wirtschaftliche Landesversorgung (BWL) jedem Haushalt einen Notvorrat für rund eine Woche Autonomie: 9 Liter Wasser pro Person für die ersten 3 Tage, haltbare Lebensmittel ohne Kochbedarf, eine Hausapotheke, eine Taschen- oder Stirnlampe, ein Batterie- oder Kurbelradio (DAB+) sowie etwas Bargeld in kleinen Noten."
 products: []
 related:
-  - snowshoes
+  - prepper-basics
+  - emergency-radio
+  - blackout-preparedness
+  - powerbank-emergency
+  - water-filter
 sources:
-  - label: "BWL – Notvorrat: offizielle Empfehlungen des Bundes"
-    url: "https://www.bwl.admin.ch/bwl/de/home/themen/notvorrat.html"
+  - label: "BWL – Kluger Rat, Notvorrat: Empfehlung des Bundes"
+    url: "https://www.bwl.admin.ch/de/kluger-rat-notvorrat"
+  - label: "BBK (Deutschland) – Vorratstabelle für 10 Tage, Checkliste (PDF)"
+    url: "https://ov-hagen.thw.de/fileadmin/user_upload/LVNW/GBOC/OHAG/Downloads/Notfallinformationen/ratgeber-notfallvosorge-checkliste.pdf"
+  - label: "Preispirat – SicherSatt Classic, 41 333 kcal, Normalpreis CHF 320"
+    url: "https://www.preispirat.ch/notvorrat-sichersatt-classic-30-tage-41333-kcal-1-person-bei-daydeal-in-aktion/"
   - label: "Offizieller Notvorrats-Rechner (BWL)"
     url: "https://www.notvorratsrechner.bwl.admin.ch/de"
   - label: "Schweizerisches Rotes Kreuz – Hausapotheke und Erste Hilfe"
@@ -20,8 +28,9 @@ sources:
 hero: "../../../assets/guides/provisions-urgence-hero.jpeg"
 heroAlt: "Aufgeräumtes Schweizer Kellerregal mit Wasservorrat, Konserven, Kerzen, Gaskocher und Notfallapotheke"
 published: 2026-12-15
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+import ProductCards from '../../../components/ProductCards.astro';
 import SafetyBox from '../../../components/SafetyBox.astro';
 
 Einen Notvorrat in der Schweiz anzulegen hat nichts mit amerikanischem Endzeit-Survival zu tun. Die Idee des Bundes (über das BWL) ist deutlich pragmatischer: **sieben Tage zu Hause überbrücken zu können**, ohne in den Supermarkt rennen zu müssen, wenn ein Wintersturm Strassen blockiert, das Trinkwasser vorübergehend verunreinigt ist oder der Strom länger ausfällt. Hier ist die konkrete Liste für deinen Haushalt – inklusive der klassischen Fehler, die man sonst erst im Ernstfall merkt.
@@ -44,11 +53,34 @@ Einen Notvorrat in der Schweiz anzulegen hat nichts mit amerikanischem Endzeit-S
 
 Details und Stolperfallen zu jedem Punkt folgen weiter unten.
 
+## Wie viel Notvorrat für 1, 2 oder 4 Personen?
+
+Beim **Wasser** rechnest du mit 3 Litern pro Person und Tag, zum Trinken und Kochen. Die 9 Liter des Bundes decken also drei Tage: Ab dem vierten Tag müssen die Wasserversorger wieder eine minimale Menge liefern. Wer länger unabhängig sein will, lagert mehr.
+
+| Wasser | 3 Tage (Empfehlung des Bundes) | 7 Tage | 14 Tage |
+| :--- | :--- | :--- | :--- |
+| 1 Person | 9 l | 21 l | 42 l |
+| 2 Personen | 18 l | 42 l | 84 l |
+| 4 Personen | 36 l | 84 l | 168 l |
+
+Beim **Essen** nennt der Bund nur die Dauer: rund eine Woche. Konkrete Kilo-Angaben liefert das deutsche Bundesamt BBK, für 10 Tage und 2200 kcal pro Tag. Auf 7 Tage umgerechnet ergibt das:
+
+| Lebensmittel für 7 Tage | 1 Person | 2 Personen | 4 Personen |
+| :--- | :--- | :--- | :--- |
+| Reis, Teigwaren, Brot, Haferflocken | 2,5 kg | 4,9 kg | 9,8 kg |
+| Gemüse und Hülsenfrüchte (Dosen, Gläser) | 2,8 kg | 5,6 kg | 11,2 kg |
+| Früchte und Nüsse | 1,8 kg | 3,5 kg | 7 kg |
+| Milch und Milchprodukte (UHT, Hartkäse) | 1,8 kg | 3,6 kg | 7,3 kg |
+| Fisch, Fleisch, Eipulver | 1,1 kg | 2,1 kg | 4,2 kg |
+| Öl und Fett | 0,25 kg | 0,5 kg | 1 kg |
+
+Für **14 Tage** verdoppelst du die Werte. Eine Liste genau für deinen Haushalt, mit Kindern und Haustieren, erstellt der [Notvorratsrechner des Bundes](https://www.notvorratsrechner.bwl.admin.ch/de).
+
 ## Wasser: die oberste Priorität (9 Liter pro Person)
 
 Ohne Essen hält man es mehrere Wochen aus, ohne Trinkwasser kaum drei Tage. Das BWL nennt als Richtwert **9 Liter Wasser pro Person** (ein handelsüblicher Sixpack à 1,5 Liter). Das deckt 3 Tage à 3 Liter. Für eine ganze Woche im gleichen Rhythmus rechne mit 21 Litern pro Person.
 
-Ein Tipp aus der Praxis: Vergiss riesige 20-Liter-Kanister, die man kaum heben und noch schlechter in ein Glas giessen kann. Besser sind 1,5-Liter-PET-Packs oder lebensmittelechte 5- bis 10-Liter-Kanister mit integriertem Hahn. Und wer nahe an einem Bach oder See wohnt, verschafft sich mit einem kompakten Wasserfilter (z. B. Sawyer oder Katadyn) für wenige Dutzend Franken eine praktisch unbegrenzte Reserve.
+Ein Tipp aus der Praxis: Vergiss riesige 20-Liter-Kanister, die man kaum heben und noch schlechter in ein Glas giessen kann. Besser sind 1,5-Liter-PET-Packs oder lebensmittelechte 5- bis 10-Liter-Kanister mit integriertem Hahn. Und wer nahe an einem Bach oder See wohnt, verschafft sich mit einem kompakten [Wasserfilter](/de/vorsorge/wasserfilter-wandern-notfall-schweiz/) (z. B. Sawyer oder Katadyn) für wenige Dutzend Franken eine praktisch unbegrenzte Reserve.
 
 ## Lebensmittel: auf «ohne Kochen» setzen
 
@@ -68,9 +100,9 @@ Ein Detail, das fast immer vergessen geht: Haben deine Konservendosen keinen Auf
 Fällt mitten im Januar der Strom aus, wird es schnell dunkel und still – und auch die Mobilfunkantennen sind nach wenigen Stunden auf Notstrom leer.
 
 * **Beleuchtung:** eine Stirnlampe pro Person (deutlich praktischer als eine Taschenlampe beim Kochen oder auf der Kellertreppe) samt Ersatzbatterien. Verzichte darauf, Dutzende Kerzen in der ganzen Wohnung anzuzünden – bei Müdigkeit ist die Brandgefahr real.
-* **Information:** ein **Notfallradio mit DAB+ und UKW** (Kurbel- oder Batteriebetrieb). Die SRG hat ihre Rückkehr auf UKW ab Mitte November 2026 angekündigt, ergänzend zu DAB+. Das Notfallradio IBBK des Bundes sendet weiterhin über UKW. Wähle ein DAB+/UKW-Gerät und behalte dein altes UKW-Radio als Reserve.
+* **Information:** ein **Notfallradio mit DAB+ und UKW** (Kurbel- oder Batteriebetrieb). Die SRG sendet seit Mitte November 2026 wieder auf UKW, ergänzend zu DAB+, und das Notfallradio des Bundes (IBBK) nutzt ebenfalls UKW. Welche Geräte beides können, steht in unserem [Notfallradio-Vergleich](/de/vorsorge/bestes-notfallradio-dab-ukw-schweiz/).
 * **Notkocher:** ein kleiner Camping-Gaskocher (Schraubkartusche EN 417, in der Schweiz überall erhältlich) oder Brennpastenkocher – **ausschliesslich** am offenen Fenster oder auf dem Balkon verwenden, um Kohlenmonoxidvergiftungen auszuschliessen.
-* **Powerbank:** ein Zusatzakku mit 10 000 bis 20 000 mAh, der geladen bereitliegt, um Smartphones für die Alertswiss-App nachzuladen.
+* **Powerbank:** ein Zusatzakku mit 10 000 bis 20 000 mAh ([welche Kapazität du brauchst](/de/vorsorge/powerbank-notfall/)), der geladen bereitliegt, um Smartphones für die Alertswiss-App nachzuladen.
 
 ## Apotheke, Hygiene und Bargeld
 
@@ -93,3 +125,28 @@ Nutze einfach das **Rotationsprinzip (FIFO: First In, First Out)**: Lagere nur L
 ## Braucht man auch in der Stadt einen Notvorrat?
 
 Ja – in der Stadt sogar noch eher als auf dem Land: Stadtwohnungen haben kaum natürliche Vorratsräume, und Supermärkte arbeiten just-in-time. Ihre Regale leeren sich innerhalb weniger Stunden, sobald eine Lieferstörung oder ein Gerücht aufkommt. Eine einzige stabile Kunststoffbox unter dem Bett oder oben auf dem Kleiderschrank reicht völlig aus, um das Wichtigste für einen Zweipersonenhaushalt unterzubringen.
+
+## Fertiges Notvorrat-Paket oder selber einkaufen?
+
+Ein fertiges Set ist bequem und lange haltbar. Achte aber auf die Kalorien, nicht auf die Anzahl Tage auf der Verpackung. Ein Beispiel: Das Paket «SicherSatt Classic» wird für 30 Tage verkauft, enthält 41 333 kcal und kostet normal rund CHF 320. Das sind knapp 1400 kcal pro Tag. Mit den 2200 kcal, mit denen das BBK rechnet, reicht es für etwa 19 Tage.
+
+Selber einkaufen ist meist günstiger, und du isst Dinge, die du magst. Dafür musst du den Vorrat drehen, also laufend verbrauchen und ersetzen. Sinnvoll ist eine Mischung: Alltagsvorrat aus dem Supermarkt für die erste Woche, ein Langzeitpaket nur, wenn du mehr als zwei Wochen abdecken willst.
+
+## Ist ein Notvorrat in der Schweiz Pflicht?
+
+Nein. Der Bund empfiehlt ihn, vorgeschrieben ist er nicht. «Kluger Rat – Notvorrat» ist eine Vorbereitung auf einen vorübergehenden Engpass von einigen Tagen, nicht auf eine monatelange Krise.
+
+## Was gehört in einen Notvorrat ohne Kochen?
+
+Alles, was du direkt aus der Packung essen kannst. Ein Tag könnte so aussehen:
+
+- **Morgen:** Haferflocken oder Müesli mit UHT-Milch, dazu Dörrfrüchte
+- **Mittag:** Knäckebrot mit Hartkäse oder Thon, Mais aus der Dose
+- **Abend:** Kichererbsen oder Linsen aus der Dose mit Öl und Salz, Apfelmus
+- **Zwischendurch:** Nüsse, Schokolade, Getreideriegel
+
+## Ausrüstung, die zum Vorrat gehört
+
+Essen und Wasser sind die halbe Miete. Diese drei Geräte decken Information, Licht und Strom ab. Die Links zu den Händlern sind [Affiliate-Links](/de/affiliate-hinweis/).
+
+<ProductCards lang="de" ids={['albrecht-dr-114', 'petzl-actik-core', 'anker-335-powerbank-20000']} />

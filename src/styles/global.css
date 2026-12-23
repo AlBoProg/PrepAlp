@@ -78,6 +78,8 @@ table { border-collapse: collapse; width: 100%; }
 .prose p, .prose li { max-width: var(--prose); }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose table { margin: 1em 0; font-size: 0.95rem; }
+/* Wide tables scroll inside their own box on phones instead of widening the page. */
+@media (max-width: 760px) { .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } }
 .prose th, .prose td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .prose thead th { background: var(--bg-soft); }
 

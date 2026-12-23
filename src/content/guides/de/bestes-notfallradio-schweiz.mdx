@@ -3,89 +3,112 @@ key: emergency-radio
 lang: de
 theme: prep
 slug: bestes-notfallradio-dab-ukw-schweiz
-title: "Notfallradio in der Schweiz: 4 Modelle mit DAB+ und UKW im Vergleich"
-seoTitle: "Notfallradio DAB+ und UKW: 4 Modelle im Vergleich | PrepAlp"
-description: "Welches Notfallradio für die Schweiz? 4 Kurbel- und Solarradios mit DAB+ und UKW im Vergleich, und warum du UKW behalten solltest."
-answer: "Für die Schweiz sollte ein Notfallradio zwingend DAB+ und UKW empfangen (wie das Sangean MMR-99 oder Albrecht DR 112). Im Krisenfall nutzt das BABS das Notradio-System IBBK. Bevorzuge Modelle mit Kurbel (Dynamo), Solarpanel, Taschenlampe und Powerbank-Funktion zum Laden von Smartphones."
-products: []
+title: "Notfallradio für die Schweiz: 4 Modelle mit DAB+ und UKW im Vergleich"
+seoTitle: "Notfallradio Schweiz 2026: 4 Modelle im Vergleich | PrepAlp"
+description: "Welches Notfallradio bei Stromausfall? 4 Kurbelradios mit DAB+ und UKW, Testergebnisse, Preise in CHF und was das Notfallradio des Bundes (IBBK) verlangt."
+answer: "Ein Notfallradio für die Schweiz muss ohne Steckdose laufen und DAB+ sowie UKW empfangen. Für die meisten Haushalte passt das Albrecht DR 114 (70–80 CHF, 5000-mAh-Akku, Kurbel, Solar): Es gewann den Vergleich von «Computer Bild» 4/2026. UKW bleibt wichtig, weil das Notfallradio des Bundes (IBBK) in den Schutzräumen über UKW sendet."
+products:
+  - albrecht-dr-114
+  - sangean-mmr-99-dab
+  - sangean-mmr-88-dab
+  - rocam-cr1030-dab
 related:
-  - fm-radio-switzerland
+  - crank-radio
+  - blackout-preparedness
   - emergency-supplies
+  - fm-radio-switzerland
 sources:
-  - label: "BABS – Information und Alarmierung der Bevölkerung in der Schweiz"
-    url: "https://www.babs.admin.ch/de"
-  - label: "Alertswiss – Informationskanäle und IBBK-Notradio"
-    url: "https://www.alert.swiss"
-  - label: "SRG SSR – UKW-Verbreitung und digitaler Wandel DAB+"
-    url: "https://www.srgssr.ch"
+  - label: "Bundesrat – Weiterbetrieb des Notfallradios IBBK über UKW (11.12.2026)"
+    url: "https://www.admin.ch/de/newnsb/d0Q6esnrdjNC"
+  - label: "BABS – Notfallplan: batteriebetriebenes Radio mit DAB+ und UKW (PDF)"
+    url: "https://www.babs.admin.ch/dam/de/sd-web/oJLzuJoq2T-3/Emergency%20plan_A4_DE.pdf"
+  - label: "SRF – SRG-Sender wieder auf UKW, rund 80 % der Bevölkerung (12.11.2026)"
+    url: "https://www.srf.ch/news/schweiz/nicht-nur-digitales-radio-srg-schaltet-ukw-wieder-auf"
+  - label: "SRF – Tunnel werden nicht wieder für UKW ausgerüstet"
+    url: "https://www.srf.ch/news/schweiz/radioempfang-im-auto-astra-ruestet-tunnel-nicht-wieder-fuer-ukw-aus"
+  - label: "Testsieger.de – Ergebnisse «Computer Bild» 4/2026, mobile DAB+-Radios"
+    url: "https://www.testsieger.de/radios/vergleichstest/1f117d22-a400-6392-b0ab-bc2411fe4266-testsieger-2026-gesucht-welches-ist-das-beste-mobile-dab-radio-laut-computer-bild.html"
+  - label: "Stiftung Warentest – Digitalradios im Test"
+    url: "https://www.test.de/Digitalradios-im-Test-4868028-0/"
+  - label: "Albrecht – Datenblatt DR 114 (PDF)"
+    url: "https://www.alan-electronics.de/alan/CustomUpload/374O357O340O370O356O369O350O320O363O352O365O/Infoblatt_DR114_27912_2.pdf"
 hero: "../../../assets/guides/radio-urgence-hero.jpeg"
 heroAlt: "Kurbel- und Solar-Notfallradio DAB+ auf einem Holztisch mit Notfallausrüstung in einem Schweizer Chalet"
 published: 2026-12-15
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+import ProductCards from '../../../components/ProductCards.astro';
 import SafetyBox from '../../../components/SafetyBox.astro';
 
-Im Krisenfall, bei schweren Unwettern oder einem langanhaltenden Stromausfall (Blackout) ist der Zugang zu verlässlichen Informationen lebenswichtig. In der Schweiz betont das Bundesamt für Bevölkerungsschutz (BABS), dass das Radio im Notfall das offizielle Informationsmedium Nummer eins bleibt, wenn Mobilfunk und Internet ausfallen.
+Fällt der Strom aus, sind Router und Fernseher sofort stumm, und auch das Handynetz hält nicht ewig. Ein Radio mit Akku, Batterien oder Kurbel läuft weiter. Im Notfallplan des Bundesamts für Bevölkerungsschutz (BABS) steht deshalb ein batteriebetriebenes Radio, das DAB+ und UKW empfängt. Diese vier Geräte können das.
 
-Doch durch die Schweizer Besonderheiten – den breiten Ausbau von DAB+ bei gleichzeitigem Teil-Weiterbetrieb von UKW durch die SRG für die Notfallversorgung – erfordert der Kauf des passenden Geräts Aufmerksamkeit. Hier ist unser Vergleich und die wichtigsten Kaufkriterien für Schweizer Haushalte.
+## Welches Radio bei Stromausfall?
 
-## Warum ein Notfallradio in der Schweiz DAB+ UND UKW braucht
+Eines, das ohne Steckdose läuft und beide Empfangsarten beherrscht. In der Schweiz hat jede ihren Grund:
 
-Früher reichte ein einfaches UKW-Radio für 15 Franken. Heute ist das in der Schweiz aus zwei Gründen anders:
+| Empfang | Warum du ihn im Notfall brauchst |
+| :--- | :--- |
+| **DAB+** | Alle SRG-Programme, flächendeckend. In den Autobahntunneln gibt es nur noch DAB+: Der Bund rüstet sie nicht wieder mit UKW aus. |
+| **UKW** | Das Notfallradio des Bundes sendet darüber in die Schutzräume. Die SRG ist seit Mitte November 2026 ebenfalls zurück auf UKW, für rund 80 % der Bevölkerung. |
 
-1. **Das IBBK-Notradiosystem des BABS:** Der Bund betreibt das System «Information der Bevölkerung in Schutzbauten durch Radio» (IBBK). Im Krisenfall werden amtliche Mitteilungen der SRG über Ultrakurzwelle (UKW) direkt in viele Zivilschutzbauten und Wohngebiete übertragen.
-2. **DAB+ für Bergtäler und Tunnel:** Auch wenn die SRG teilweise wieder über UKW sendet (rund 80 % Abdeckung), sind viele alpine Seitentäler und Strassentunnels nur noch über DAB+ versorgt.
+Ein reines UKW-Gerät ist also nur die halbe Lösung. Hast du noch ein altes, [behalte es als Reserve](/de/vorsorge/altes-ukw-radio-schweiz-behalten-srg-rueckkehr/).
 
-**Unsere Empfehlung:** Kaufe kein reines UKW- oder AM-Radio für den Notfall. Setze ausschliesslich auf ein **DAB+ / UKW-Kombigerät**.
+## Die 4 Notfallradios im Detail
 
-## Vergleich der besten Notfallradios in der Schweiz
+| Modell | Akku | Lädt über | Gut zu wissen |
+| :--- | :--- | :--- | :--- |
+| **Albrecht DR 114** | 5000 mAh | Kurbel, Solar, USB-C | 1 Minute kurbeln = rund 3 Minuten Radio (Herstellerangabe) |
+| **Sangean MMR-99 DAB** | 2600 mAh | Kurbel, Solar, USB-C | IP55: geschützt gegen Staub und Strahlwasser |
+| **Sangean MMR-88 DAB+** | 850 mAh | Kurbel, Solar, USB-C | Kleinstes Gerät, passt in jeden Rucksack |
+| **ROCAM CR1030** | 12 000 mAh | Kurbel, Solar, USB-C | Grösster Akku, dafür eine kaum bekannte Marke |
 
-Hier sind die 4 bewährten Modelle, erhältlich bei den grossen Schweizer Händlern (Galaxus, Manor, Fust, Brack):
+<ProductCards lang="de" ids={['albrecht-dr-114', 'sangean-mmr-99-dab', 'sangean-mmr-88-dab', 'rocam-cr1030-dab']} />
 
-| Modell | Empfang | Akku / Stromquellen | Stärken | Schwächen | Richtpreis |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Sangean MMR-99 DAB+**<br/>*Das Premium-Modell* | DAB+ / UKW / Bluetooth | 2600 mAh (fest verbaut)<br/>Kurbel, Solar, USB-C | IP55 (Strahlwasser, Staub), extrem robust, exzellenter Klang, starke Lampe | Teuer, Akku fest verbaut | 142–160 CHF<br/>*(Stand 21.12.2026)* |
-| **Albrecht DR 112 / DR 114**<br/>*Preis-Leistungs-Sieger* | DAB+ / UKW / Bluetooth | 4000 mAh (DR 114)<br/>Kurbel, Solar, USB-C | Grosser Akku, Leselampe, kompakt, SOS-Alarm | Display bei Sonne etwas klein | ~60 – 75 CHF |
-| **Sangean MMR-88 DAB+**<br/>*Kompakt & bewährt* | DAB+ / UKW | 850 mAh<br/>Kurbel, Solar, Micro-USB | Sehr kompakt, leicht, bewährte Qualität, klares Display | Kleiner Akku, Micro-USB statt USB-C | ~110 – 125 CHF |
-| **Nedis Notfallradio DAB+**<br/>*Günstige Budget-Option* | DAB+ / UKW / Bluetooth | 2000 mAh<br/>Kurbel, Solar, USB-C | Günstig, sehr einfach zu bedienen, Powerbank-Funktion | Einfacheres Plastik, mässiger Klang | ~55 – 65 CHF |
+Wir haben diese Geräte nicht selbst getestet. Stärken und Schwächen stammen aus Datenblättern und den genannten Tests, siehe [unsere Methodik](/de/ueber-uns/).
 
-Die Schwächen der genannten Modelle stammen aus den technischen Daten zum Prüfdatum. Wir haben diese Modelle noch nicht selbst getestet: siehe [unsere Methodik](/de/ueber-uns/).
+## Gibt es einen Testsieger bei den Notfallradios?
 
-## Die 3 Top-Modelle: Stärken und Schwächen
+Einen Schweizer Test nur für Notfallradios haben wir nicht gefunden (Stand 23.12.2026). Zwei deutsche Tests helfen weiter:
 
-### 1. Sangean MMR-99 DAB+: Der Panzer
-Die unangefochtene Referenz für Outdoor-Fans und Krisenvorsorge. IP55-zertifiziert (geschützt gegen Strahlwasser und Staub), bietet es satten Klang und hohe Stabilität.
-* **Vorteile:** Extrem robuste Verarbeitung, 4 Lichtmodi (inkl. SOS und Stroboskop), Leselampe, sehr solide Kurbelmechanik.
-* **Nachteile:** Schwerer (ca. 900 g) und teurer in der Anschaffung.
+- **«Computer Bild» 4/2026** hat vier mobile DAB+-Radios verglichen. Platz 1 ging an das **Albrecht DR 114** (gut, 2,2), Platz 2 an das **Sangean MMR-99** (befriedigend, 2,8). Gelobt wurden beim Albrecht Klang und Ladearten, bemängelt wenig Bass und kleine Tasten.
+- Die **Stiftung Warentest** hat 16 mobile Digitalradios geprüft, mit und ohne Kurbel. Im Schnitt brachte eine Minute Kurbeln etwa zwei Minuten Radio.
 
-### 2. Albrecht DR 112 / DR 114: Der Allrounder
-Die deutsche Marke Albrecht bietet hier den idealen Kompromiss für Schweizer Haushalte. Dank des grossen 4000-mAh-Akkus (beim DR 114) fungiert das Radio im Notfall als echte Powerbank für Smartphones.
-* **Vorteile:** Taschenlampe + Leselampe unter dem Solarpanel, integriertes Thermometer, sehr gutes Preis-Leistungs-Verhältnis.
-* **Nachteile:** Weniger wetterfest als das Sangean, Kunststoffgehäuse empfindlicher bei Stürzen.
+Wer das beste Verhältnis von Testnote und Preis sucht, landet beim DR 114. Das MMR-99 kostet rund das Doppelte und punktet vor allem mit dem robusteren Gehäuse.
 
-### 3. Nedis DAB+ / UKW: Die Budget-Lösung
-Eine günstige, aber solide Lösung für alle, die ein verlässliches Radio für die Notvorratsbox suchen, ohne viel auszugeben.
-* **Vorteile:** Sehr leicht, intuitive Bedienung, moderner USB-C-Anschluss.
-* **Nachteile:** Blecherner Klang bei hoher Lautstärke, kleines Solarpanel.
+## Kurbelradio oder Batterieradio?
 
-## Die 5 wichtigsten Kaufkriterien
+Beides funktioniert. Ein **Batterieradio** spielt mit einem Satz Batterien oft länger als ein Akkugerät: Die Stiftung Warentest mass bis zu 54 Stunden, bei Akkuradios 8 bis 34 Stunden. Dafür musst du Ersatzbatterien lagern und kontrollieren.
 
-Achte beim Vergleich auf Galaxus oder im Fachhandel auf diese 5 Punkte:
+Ein **Kurbelradio** braucht keinen Vorrat, solange du kurbeln magst. Für die Nachrichten zur vollen Stunde reicht das, für Dauerbetrieb nicht. Was Dynamo und Solarpanel wirklich leisten, steht in unserem [Kurbelradio-Ratgeber](/de/vorsorge/kurbelradio-dynamo-solar-schweiz/).
 
-1. **Redundante Stromquellen:** Mindestens 4 Wege: USB-C (für die Steckdose vorab), Kurbel (Dynamo für den Ernstfall), Solarpanel (Erhaltungsladung) und idealerweise ein Batteriefach oder wechselbarer Akku.
-2. **Akkukapazität (Powerbank):** Mindestens **2000 bis 4000 mAh**. Im Blackout-Fall ist es entscheidend, dem Handy genug Saft für die **Alertswiss-App** zu geben.
-3. **Qualität der Kurbel:** Billiggeräte unter 25 Franken haben oft fragile Plastikkurbeln, die bei der ersten echten Belastung brechen. Eine gute Kurbel hat eine verstärkte Achse.
-4. **Beleuchtung:** Ein gutes Notfallradio bietet sowohl gerichtetes Licht (Taschenlampe) als auch diffuses Licht (Leselampe für den Raum).
-5. **SOS-Taste:** Ein lauter Signalton (Sirene) und Blinklicht, um im Notfall Helfer oder Nachbarn aufmerksam zu machen.
+Wer sicher gehen will, kombiniert: Kurbelradio in der Notfallkiste, dazu ein Satz Batterien für das alte Gerät.
 
-<SafetyBox title="Verhalten im Notfall in der Schweiz">
-  <p>Bei Ertönen der Sirenen: Radio einschalten (SRF / RTS / RSI) und die Anweisungen der Behörden befolgen. Zudem die offizielle App <strong>Alertswiss</strong> konsultieren. Notrufnummern (117, 118, 144) nicht für Informationsfragen blockieren.</p>
+## Was ist das Notfallradio des Bundes (IBBK)?
+
+IBBK steht für «Information der Bevölkerung durch den Bund in Krisenlagen». Das System sendet amtliche Mitteilungen über UKW und erreicht damit rund 85 % der Bevölkerung in den Schutzräumen. Im November 2024 wollte der Bundesrat es abschalten. Am 11. Dezember 2026 wurde bekannt, dass es weiterläuft.
+
+Ein spezielles Gerät brauchst du dafür nicht. Jedes DAB+-Radio, das auch UKW kann, empfängt das Notfallradio: einfach auf FM umschalten.
+
+## Worauf du beim Kauf achten solltest
+
+1. **DAB+ und UKW.** Viele günstige Kurbelradios können nur UKW oder Mittelwelle. Lies das Datenblatt, nicht nur den Titel.
+2. **Mindestens zwei Ladewege neben USB.** Kurbel und Solar ergänzen sich: Die Sonne lädt nach, die Kurbel rettet dich nachts.
+3. **Akku ab 2000 mAh.** Darunter wird es knapp, wenn das Radio auch das Handy laden soll. Für Smartphones ist eine [Powerbank](/de/vorsorge/powerbank-notfall/) ohnehin die bessere Lösung.
+4. **Licht.** Eine eingebaute Lampe ist praktisch, ersetzt aber keine [Stirnlampe](/de/vorsorge/stirnlampe-taschenlampe-notfall-schweiz/).
+5. **Senderspeicher.** Speichere SRF 1 und deinen Regionalsender gleich nach dem Kauf, auf DAB+ und auf UKW.
+
+<SafetyBox title="Wenn die Sirenen heulen">
+  <p>Radio einschalten (SRF, RTS oder RSI), die Anweisungen der Behörden befolgen und die Nachbarn informieren. Zusätzlich die App <strong>Alertswiss</strong> prüfen. Die Notrufnummern 117, 118 und 144 sind nur für Notfälle da, nicht für Auskünfte.</p>
 </SafetyBox>
 
-## Pflegetipps: Damit das Radio im Ernstfall funktioniert
+## Wie oft sollte man das Notfallradio testen?
 
-Ein Notfallradio, das 5 Jahre unberührt im Keller liegt, funktioniert im Ernstfall oft nicht, da sich Lithium-Akkus langsam entladen:
+Zweimal im Jahr, am einfachsten bei der Zeitumstellung. Einschalten, DAB+ und UKW prüfen, kurz kurbeln und den Akku über USB nachladen. Akkus entladen sich auch im Schrank. Bewahre das Radio trocken und frostfrei auf, am besten direkt in der Notfallkiste, und zieh die Antenne im Keller ganz aus.
 
-* **Halbjährlicher Check:** Radio einschalten, DAB+- und UKW-Empfang prüfen, Kurbel kurz testen und Akku über USB auf ca. 80–100 % laden.
-* **Lagerung:** Trocken und frostgeschützt aufbewahren (am besten direkt in der Notvorratsbox).
-* **Antenne:** Teleskopantenne immer vollständig ausziehen, besonders in Kellern oder Schutzräumen.
+## Was neben dem Radio in die Notfallkiste gehört
+
+- [Notvorrat: Liste und Mengen pro Person](/de/vorsorge/notvorrat-schweiz-liste-bwl/)
+- [Prepper in der Schweiz: Liste, Ausrüstung und Kosten](/de/vorsorge/prepper-schweiz-vorsorge-ausruestung/)
+- [Blackout: Checkliste und 72-Stunden-Plan](/de/vorsorge/blackout-stromausfall-schweiz-vorsorge/)
+- [Powerbank: welche Kapazität bei Stromausfall](/de/vorsorge/powerbank-notfall/)
+- [Stirnlampe oder Taschenlampe für den Notfall](/de/vorsorge/stirnlampe-taschenlampe-notfall-schweiz/)

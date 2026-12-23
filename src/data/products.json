@@ -376,6 +376,147 @@
       ]
     },
     {
+      "id": "albrecht-dr-114",
+      "brand": "Albrecht",
+      "model": "DR 114",
+      "category": "radio",
+      "price": {
+        "min": 70,
+        "max": 80
+      },
+      "checked": "2026-12-23",
+      "specs": {
+        "dab": true,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": true,
+        "battery": "5000 mAh Li-Ion",
+        "ip": "IPX5",
+        "weightGrams": 810
+      },
+      "bestFor": {
+        "de": "Die meisten Haushalte",
+        "fr": "La plupart des foyers",
+        "it": "La maggior parte delle famiglie"
+      },
+      "keyPoints": {
+        "de": "DAB+/UKW, 5000 mAh, Kurbel, Solar, Lampe 80 Lumen, IPX5",
+        "fr": "DAB+/FM, 5000 mAh, manivelle, solaire, lampe 80 lumens, IPX5",
+        "it": "DAB+/FM, 5000 mAh, manovella, solare, lampada 80 lumen, IPX5"
+      },
+      "pros": {
+        "de": [
+          "Platz 1 von 4 mobilen DAB+-Radios bei «Computer Bild» 4/2026 (gut, 2,2)",
+          "Akku mit 5000 mAh, lädt das Handy über USB",
+          "Campinglampe, Taschenlampe und SOS-Alarm eingebaut"
+        ],
+        "fr": [
+          "1re sur 4 radios DAB+ portables dans le test « Computer Bild » 4/2026 (bien, 2,2)",
+          "Batterie de 5000 mAh, recharge le téléphone par USB",
+          "Lampe de camping, lampe torche et alarme SOS intégrées"
+        ],
+        "it": [
+          "1ª su 4 radio DAB+ portatili nel test «Computer Bild» 4/2026 (buono, 2,2)",
+          "Batteria da 5000 mAh, ricarica il telefono via USB",
+          "Lampada da campeggio, torcia e allarme SOS integrati"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Wenig Bass, kleine Tasten und kleines Display (laut Test)",
+          "Mit 810 g eher für die Notfallkiste als für den Rucksack"
+        ],
+        "fr": [
+          "Peu de basses, petites touches et petit écran (selon le test)",
+          "Avec 810 g, plutôt pour la caisse d’urgence que pour le sac à dos"
+        ],
+        "it": [
+          "Pochi bassi, tasti e display piccoli (secondo il test)",
+          "Con 810 g, più adatta alla cassa d’emergenza che allo zaino"
+        ]
+      },
+      "consSource": "Computer Bild 4/2026 (via testsieger.de); Albrecht data sheet 27912; price Digitec CHF 78.90 on 2026-12-23",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0BMLTMMP4",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BMLTMMP4?tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "sangean-mmr-88-dab",
+      "brand": "Sangean",
+      "model": "MMR-88 DAB+",
+      "category": "radio",
+      "price": {
+        "min": 115,
+        "max": 125
+      },
+      "checked": "2026-12-23",
+      "specs": {
+        "dab": true,
+        "fm": true,
+        "crank": true,
+        "solar": true,
+        "powerbank": true,
+        "bluetooth": false,
+        "battery": "850 mAh Li-Ion",
+        "usb": "USB-C (v2)"
+      },
+      "bestFor": {
+        "de": "Rucksack und kleine Notfallkiste",
+        "fr": "Sac à dos et petite caisse d’urgence",
+        "it": "Zaino e piccola cassa d’emergenza"
+      },
+      "keyPoints": {
+        "de": "DAB+/UKW, 850 mAh, Kurbel, Solar, USB-C, 15 cm breit",
+        "fr": "DAB+/FM, 850 mAh, manivelle, solaire, USB-C, 15 cm de large",
+        "it": "DAB+/FM, 850 mAh, manovella, solare, USB-C, larga 15 cm"
+      },
+      "pros": {
+        "de": [
+          "Das kleinste Gerät unserer Auswahl (15 × 7 × 8,5 cm)",
+          "Je 10 Speicherplätze für DAB+ und UKW",
+          "Taschenlampe mit SOS-Blinklicht"
+        ],
+        "fr": [
+          "Le plus petit appareil de notre sélection (15 × 7 × 8,5 cm)",
+          "10 stations mémorisées en DAB+ et 10 en FM",
+          "Lampe torche avec signal SOS"
+        ],
+        "it": [
+          "L’apparecchio più piccolo della nostra selezione (15 × 7 × 8,5 cm)",
+          "10 stazioni memorizzate in DAB+ e 10 in FM",
+          "Torcia con segnale SOS"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Kleiner Akku (850 mAh): reicht kaum, um ein Handy zu laden",
+          "Kein Bluetooth"
+        ],
+        "fr": [
+          "Petite batterie (850 mAh) : presque rien pour un téléphone",
+          "Pas de Bluetooth"
+        ],
+        "it": [
+          "Batteria piccola (850 mAh): quasi nulla per un telefono",
+          "Niente Bluetooth"
+        ]
+      },
+      "consSource": "Sangean MMR-88 DAB+ v2 product data (Amazon.de); price Digitec CHF 122 on 2026-12-23",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0H8PHLKW7",
+          "affiliateUrl": "https://www.amazon.de/dp/B0H8PHLKW7?tag=prepalp-21"
+        }
+      ]
+    },
+    {
       "id": "sangean-mmr-99-dab",
       "brand": "Sangean",
       "model": "MMR-99 DAB",
@@ -425,15 +566,18 @@
       "cons": {
         "de": [
           "Teuerstes Modell unserer Auswahl",
-          "Akku fest verbaut (2600 mAh), kleiner als bei den China-Modellen"
+          "Höhenlastiger Klang: Note 2,8 bei «Computer Bild» 4/2026",
+          "Kleinerer Akku (2600 mAh) als Albrecht und ROCAM"
         ],
         "fr": [
           "Le modèle le plus cher de notre sélection",
-          "Batterie intégrée (2600 mAh), plus petite que celle des modèles chinois"
+          "Son trop aigu : note 2,8 dans « Computer Bild » 4/2026",
+          "Batterie plus petite (2600 mAh) que l’Albrecht et la ROCAM"
         ],
         "it": [
           "Il modello più caro della nostra selezione",
-          "Batteria integrata (2600 mAh), più piccola dei modelli cinesi"
+          "Suono troppo acuto: voto 2,8 su «Computer Bild» 4/2026",
+          "Batteria più piccola (2600 mAh) di Albrecht e ROCAM"
         ]
       },
       "consSource": "Notice Sangean MMR-99 DAB (batterie intégrée 2600 mAh, IP55) ; prix Galaxus + MediaMarkt CH relevés le 21.12.2026",
@@ -466,9 +610,9 @@
         "display": "Farbdisplay"
       },
       "bestFor": {
-        "de": "Bestes Preis-Leistungs-Verhältnis",
-        "fr": "Meilleur rapport qualité-prix",
-        "it": "Miglior rapporto qualità-prezzo"
+        "de": "Grosser Akku zum kleinen Preis",
+        "fr": "Grosse batterie à petit prix",
+        "it": "Batteria grande a prezzo basso"
       },
       "keyPoints": {
         "de": "12000 mAh, DAB+/UKW, Solar, Kurbel, Powerbank, Farbdisplay",

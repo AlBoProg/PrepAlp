@@ -4,15 +4,23 @@ lang: it
 theme: prep
 slug: scorte-emergenza-svizzera-lista-ufae
 title: "Scorte d’emergenza in Svizzera: la lista e le quantità a persona"
-seoTitle: "Scorte d’emergenza in Svizzera: lista e quantità | PrepAlp"
-description: "Cosa tenere secondo l’UFAE: cibo per una settimana, 9 litri d’acqua a persona (3 giorni), farmacia, radio e contanti. Con la lista da spuntare."
+seoTitle: "Scorte d’emergenza Svizzera: lista, 1–4 persone | PrepAlp"
+description: "Scorte d’emergenza per 1, 2 o 4 persone: lista da spuntare, quantità per 3, 7 e 14 giorni, pasti senza cottura e cosa raccomanda davvero l’UFAE."
 answer: "In Svizzera, l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) raccomanda a ogni economia domestica una scorta per circa una settimana di autonomia: 9 litri d’acqua a persona per i primi 3 giorni, alimenti non deperibili consumabili senza cottura, una farmacia domestica, una torcia, una radio a pile o a manovella (DAB+) e un po’ di denaro contante."
 products: []
 related:
-  - snowshoes
+  - prepper-basics
+  - emergency-radio
+  - blackout-preparedness
+  - powerbank-emergency
+  - water-filter
 sources:
-  - label: "UFAE – Scorte domestiche: raccomandazioni ufficiali della Confederazione"
-    url: "https://www.bwl.admin.ch/bwl/it/home/themen/notvorrat.html"
+  - label: "UFAE – scorte d’emergenza: raccomandazione della Confederazione (in tedesco)"
+    url: "https://www.bwl.admin.ch/de/kluger-rat-notvorrat"
+  - label: "BBK (Germania) – tabella delle scorte per 10 giorni, checklist (PDF, in tedesco)"
+    url: "https://ov-hagen.thw.de/fileadmin/user_upload/LVNW/GBOC/OHAG/Downloads/Notfallinformationen/ratgeber-notfallvosorge-checkliste.pdf"
+  - label: "Preispirat – SicherSatt Classic, 41 333 kcal, prezzo normale 320 CHF (in tedesco)"
+    url: "https://www.preispirat.ch/notvorrat-sichersatt-classic-30-tage-41333-kcal-1-person-bei-daydeal-in-aktion/"
   - label: "Calcolatore ufficiale delle scorte d’emergenza (UFAE)"
     url: "https://www.notvorratsrechner.bwl.admin.ch/it"
   - label: "Croce Rossa Svizzera – Farmacia domestica e primo soccorso"
@@ -20,8 +28,9 @@ sources:
 hero: "../../../assets/guides/provisions-urgence-hero.jpeg"
 heroAlt: "Scaffale ordinato di una cantina svizzera con bottiglie d’acqua, conserve, candele, fornelletto e kit di pronto soccorso"
 published: 2026-12-15
-updated: 2026-12-22
+updated: 2026-12-23
 ---
+import ProductCards from '../../../components/ProductCards.astro';
 import SafetyBox from '../../../components/SafetyBox.astro';
 
 Preparare delle scorte d’emergenza in Svizzera non ha nulla a che vedere con il survivalismo da film americano. L’approccio della Confederazione (tramite l’UFAE) è molto più concreto: poter restare **sette giorni in casa in autonomia** senza dover correre al supermercato se una tempesta invernale blocca le strade, se l’acqua potabile è temporaneamente contaminata o in caso di blackout prolungato. Ecco la lista pratica da adattare alla propria famiglia, con gli errori classici da evitare.
@@ -44,11 +53,34 @@ Preparare delle scorte d’emergenza in Svizzera non ha nulla a che vedere con i
 
 I dettagli e le insidie di ogni voce seguono qui sotto.
 
+## Quante scorte per 1, 2 o 4 persone?
+
+Per l’**acqua** conta 3 litri a persona al giorno, per bere e cucinare. I 9 litri della Confederazione coprono quindi tre giorni: dal quarto giorno le aziende dell’acqua devono di nuovo fornire una quantità minima. Per essere autonomi più a lungo, serve più scorta.
+
+| Acqua | 3 giorni (raccomandazione ufficiale) | 7 giorni | 14 giorni |
+| :--- | :--- | :--- | :--- |
+| 1 persona | 9 l | 21 l | 42 l |
+| 2 persone | 18 l | 42 l | 84 l |
+| 4 persone | 36 l | 84 l | 168 l |
+
+Per il **cibo** la Confederazione indica solo la durata: circa una settimana. Le quantità in chili vengono dall’ufficio tedesco BBK, calcolate per 10 giorni e 2200 kcal al giorno. Riportate a 7 giorni:
+
+| Alimenti per 7 giorni | 1 persona | 2 persone | 4 persone |
+| :--- | :--- | :--- | :--- |
+| Riso, pasta, pane, fiocchi d’avena | 2,5 kg | 4,9 kg | 9,8 kg |
+| Verdura e legumi (scatole, vasetti) | 2,8 kg | 5,6 kg | 11,2 kg |
+| Frutta e noci | 1,8 kg | 3,5 kg | 7 kg |
+| Latte e latticini (UHT, formaggio duro) | 1,8 kg | 3,6 kg | 7,3 kg |
+| Pesce, carne, uova in polvere | 1,1 kg | 2,1 kg | 4,2 kg |
+| Olio e grassi | 0,25 kg | 0,5 kg | 1 kg |
+
+Per **14 giorni** raddoppia i valori. Per una lista su misura, con bambini e animali, usa il [calcolatore ufficiale](https://www.notvorratsrechner.bwl.admin.ch/it).
+
 ## L’acqua: la priorità assoluta (9 litri a persona)
 
 Senza cibo si resiste diverse settimane, ma senza acqua appena tre giorni. L’UFAE raccomanda **9 litri d’acqua a persona** (una confezione da 6 bottiglie da 1,5 litri). Questa quantità copre 3 giorni, a 3 litri al giorno. Per tenere una settimana allo stesso ritmo, conta 21 litri a persona.
 
-Un consiglio pratico: lascia perdere le enormi taniche da 20 litri impossibili da sollevare e scomode da versare in un bicchiere. Meglio le confezioni di bottiglie in PET da 1,5 L oppure taniche alimentari da 5 o 10 litri con rubinetto integrato. E se abiti vicino a un ruscello o a un lago, tenere nel cassetto un piccolo filtro portatile per l’acqua (tipo Sawyer o Katadyn) garantisce una riserva praticamente illimitata con poche decine di franchi.
+Un consiglio pratico: lascia perdere le enormi taniche da 20 litri impossibili da sollevare e scomode da versare in un bicchiere. Meglio le confezioni di bottiglie in PET da 1,5 L oppure taniche alimentari da 5 o 10 litri con rubinetto integrato. E se abiti vicino a un ruscello o a un lago, tenere nel cassetto un piccolo [filtro portatile per l’acqua](/it/preparazione/filtro-acqua-trekking-emergenza-svizzera/) (tipo Sawyer o Katadyn) garantisce una riserva praticamente illimitata con poche decine di franchi.
 
 ## Il cibo: puntare sugli alimenti «senza cottura»
 
@@ -68,9 +100,9 @@ Un dettaglio che si dimentica quasi sempre: se le scatole non hanno l’apertura
 Se la corrente salta in pieno gennaio, buio e silenzio arrivano in fretta, e anche le antenne della telefonia mobile si scaricano dopo poche ore di batteria.
 
 * **Illuminazione:** una lampada frontale a persona (molto più comoda di una torcia manuale quando si cucina o si scende in cantina) con pile di ricambio. Evita di accendere decine di candele in ogni stanza: il rischio di incendio quando si è stanchi è reale.
-* **Informazione:** una **radio d’emergenza DAB+ e FM** a manovella o a pile. La SSR ha annunciato il ritorno in FM da metà novembre 2026, in complemento al DAB+. La radio d’emergenza della Confederazione (IPCC), prevista per i rifugi, trasmette in FM e resta in servizio. Scegli un apparecchio DAB+ e FM e tieni la vecchia radio FM come riserva.
+* **Informazione:** una **radio d’emergenza DAB+ e FM** a manovella o a pile. La SSR trasmette di nuovo in FM da metà novembre 2026, in complemento al DAB+, e anche la radio d’emergenza della Confederazione (IBBK) usa l’FM. Gli apparecchi che ricevono entrambi sono nel nostro [confronto delle radio d’emergenza](/it/preparazione/migliore-radio-emergenza-dab-fm-svizzera/).
 * **Cottura d’emergenza:** un piccolo fornelletto da campeggio a gas (cartuccia a valvola EN 417, facile da trovare in Svizzera) o a pasta combustibile, da usare **esclusivamente** vicino a una finestra aperta o sul balcone per evitare il rischio di monossido di carbonio.
-* **Batteria esterna:** una powerbank da 10 000–20 000 mAh mantenuta carica per ricaricare i telefoni e consultare l’app Alertswiss finché la rete mobile regge.
+* **Batteria esterna:** una powerbank da 10 000–20 000 mAh ([quale capacità scegliere](/it/preparazione/powerbank-emergenza/)) mantenuta carica per ricaricare i telefoni e consultare l’app Alertswiss finché la rete mobile regge.
 
 ## Farmacia, igiene e denaro contante
 
@@ -93,3 +125,28 @@ Applica semplicemente la **regola della rotazione (FIFO: primo entrato, primo us
 ## Servono davvero le scorte anche se si abita in città?
 
 Sì, in città persino più che in campagna: gli appartamenti urbani hanno pochi spazi di stoccaggio e i supermercati lavorano a flusso teso, svuotandosi in poche ore appena si diffonde una voce di carenza o un blocco logistico. Un semplice contenitore in plastica sotto il letto o sopra l’armadio basta ampiamente per l’essenziale di una coppia.
+
+## Pacchetto pronto o spesa fai da te?
+
+Un pacchetto pronto è comodo e dura a lungo. Guarda però le calorie, non il numero di giorni scritto sulla confezione. Un esempio: il pacchetto «SicherSatt Classic» è venduto per 30 giorni, contiene 41 333 kcal e costa normalmente circa 320 CHF. Sono meno di 1400 kcal al giorno. Con le 2200 kcal considerate dal BBK basta per circa 19 giorni.
+
+Fare la spesa da soli di solito costa meno, e mangi quello che ti piace. In cambio devi far ruotare le scorte. Il giusto compromesso: scorte del supermercato per la prima settimana e un pacchetto a lunga conservazione solo se vuoi coprire più di due settimane.
+
+## Le scorte d’emergenza sono obbligatorie in Svizzera?
+
+No. La Confederazione le raccomanda, non le impone. Servono a superare una carenza temporanea di qualche giorno, non una crisi di mesi.
+
+## Cosa mangiare senza cucinare durante un blackout?
+
+Tutto ciò che si mangia direttamente dalla confezione. Una giornata tipo:
+
+- **Mattina:** fiocchi d’avena o müesli con latte UHT, frutta secca
+- **Mezzogiorno:** pane croccante con formaggio duro o tonno, mais in scatola
+- **Sera:** ceci o lenticchie in scatola con olio e sale, purea di mele
+- **Spuntini:** noci, cioccolato, barrette ai cereali
+
+## L’attrezzatura che completa le scorte
+
+Acqua e cibo non bastano. Questi tre apparecchi coprono informazione, luce e corrente. I link ai rivenditori sono [link di affiliazione](/it/link-affiliati/).
+
+<ProductCards lang="it" ids={['albrecht-dr-114', 'petzl-actik-core', 'anker-335-powerbank-20000']} />

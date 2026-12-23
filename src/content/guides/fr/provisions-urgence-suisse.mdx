@@ -4,24 +4,33 @@ lang: fr
 theme: prep
 slug: provisions-urgence-suisse-liste-ofae
 title: "Provisions d’urgence en Suisse : la liste et les quantités par personne"
-seoTitle: "Provisions d’urgence en Suisse : liste et quantités | PrepAlp"
-description: "Que stocker selon l’OFAE : nourriture pour une semaine, 9 litres d’eau par personne (3 jours), pharmacie, radio et argent liquide. La liste à cocher."
+seoTitle: "Provisions d’urgence Suisse : liste et quantités | PrepAlp"
+description: "Réserve d’urgence pour 1, 2 ou 4 personnes : liste à cocher, quantités pour 3, 7 et 14 jours, repas sans cuisson, et ce que recommande vraiment l’OFAE."
 answer: "En Suisse, l’Office fédéral pour l’approvisionnement économique du pays (OFAE) recommande à chaque ménage de constituer une réserve domestique permettant de tenir environ une semaine en autonomie : 9 litres d’eau par personne pour les 3 premiers jours, des aliments non périssables consommables sans cuisson, une pharmacie de base, une lampe de poche, une radio à piles ou manivelle (DAB+) et un peu d’argent liquide."
 products: []
 related:
-  - snowshoes
+  - prepper-basics
+  - emergency-radio
+  - blackout-preparedness
+  - powerbank-emergency
+  - water-filter
 sources:
-  - label: "OFAE – Réserve domestique : recommandations officielles de la Confédération"
-    url: "https://www.bwl.admin.ch/bwl/fr/home/themen/notvorrat.html"
+  - label: "OFAE – réserve d’urgence : recommandation de la Confédération (en allemand)"
+    url: "https://www.bwl.admin.ch/de/kluger-rat-notvorrat"
+  - label: "BBK (Allemagne) – tableau de réserve pour 10 jours, checklist (PDF, en allemand)"
+    url: "https://ov-hagen.thw.de/fileadmin/user_upload/LVNW/GBOC/OHAG/Downloads/Notfallinformationen/ratgeber-notfallvosorge-checkliste.pdf"
+  - label: "Preispirat – SicherSatt Classic, 41 333 kcal, prix normal 320 CHF (en allemand)"
+    url: "https://www.preispirat.ch/notvorrat-sichersatt-classic-30-tage-41333-kcal-1-person-bei-daydeal-in-aktion/"
   - label: "Calculateur officiel de provisions domestiques (OFAE)"
-    url: "https://www.calculateur-de-provisions-domestiques.bwl.admin.ch/fr"
+    url: "https://www.notvorratsrechner.bwl.admin.ch/fr"
   - label: "Croix-Rouge suisse – Pharmacies de ménage et premiers secours"
     url: "https://www.redcross.ch"
 hero: "../../../assets/guides/provisions-urgence-hero.jpeg"
 heroAlt: "Étagère de cave suisse organisée avec réserve d’eau, bocaux, conserves et matériel d’urgence"
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-23
 ---
+import ProductCards from '../../../components/ProductCards.astro';
 import SafetyBox from '../../../components/SafetyBox.astro';
 
 Constituer des provisions d’urgence en Suisse n’a rien à voir avec le survivalisme de film américain. L’idée de la Confédération (via l’OFAE) est beaucoup plus pragmatique : pouvoir tenir **sept jours chez soi** sans devoir courir au supermarché si une tempête hivernale coupe les axes routiers, si le réseau d’eau potable est momentanément contaminé ou en cas de panne de courant prolongée. Voici la liste concrète à adapter à votre foyer, avec les pièges classiques qu’on découvre toujours trop tard.
@@ -44,11 +53,34 @@ Constituer des provisions d’urgence en Suisse n’a rien à voir avec le survi
 
 Le détail et les pièges de chaque poste suivent ci-dessous.
 
+## Quelle réserve pour 1, 2 ou 4 personnes ?
+
+Pour l’**eau**, comptez 3 litres par personne et par jour, boisson et cuisine comprises. Les 9 litres de la Confédération couvrent donc trois jours : dès le quatrième, les distributeurs d’eau doivent de nouveau fournir une quantité minimale. Pour être autonome plus longtemps, stockez davantage.
+
+| Eau | 3 jours (recommandation officielle) | 7 jours | 14 jours |
+| :--- | :--- | :--- | :--- |
+| 1 personne | 9 l | 21 l | 42 l |
+| 2 personnes | 18 l | 42 l | 84 l |
+| 4 personnes | 36 l | 84 l | 168 l |
+
+Pour la **nourriture**, la Confédération indique seulement la durée : environ une semaine. Les quantités en kilos viennent de l’office allemand BBK, prévues pour 10 jours et 2200 kcal par jour. Ramenées à 7 jours, cela donne :
+
+| Aliments pour 7 jours | 1 personne | 2 personnes | 4 personnes |
+| :--- | :--- | :--- | :--- |
+| Riz, pâtes, pain, flocons d’avoine | 2,5 kg | 4,9 kg | 9,8 kg |
+| Légumes et légumineuses (conserves, bocaux) | 2,8 kg | 5,6 kg | 11,2 kg |
+| Fruits et noix | 1,8 kg | 3,5 kg | 7 kg |
+| Lait et produits laitiers (UHT, fromage dur) | 1,8 kg | 3,6 kg | 7,3 kg |
+| Poisson, viande, œufs en poudre | 1,1 kg | 2,1 kg | 4,2 kg |
+| Huile et matières grasses | 0,25 kg | 0,5 kg | 1 kg |
+
+Pour **14 jours**, doublez les valeurs ; pour **un mois**, multipliez-les par quatre environ. Pour une liste adaptée à votre ménage, avec enfants et animaux, utilisez le [calculateur officiel](https://www.notvorratsrechner.bwl.admin.ch/fr).
+
 ## L’eau : la priorité absolue (9 litres par personne)
 
 On peut tenir plusieurs semaines sans manger, mais à peine trois jours sans boire. L’OFAE recommande **9 litres d’eau par personne**, soit un pack de 6 bouteilles de 1,5 litre. Cette quantité couvre 3 jours, à raison de 3 litres par jour. Pour tenir une semaine au même rythme, comptez 21 litres par personne.
 
-Un conseil de terrain : oubliez les énormes bidons de 20 litres impossibles à soulever et pénibles à vider dans un verre. Privilégiez les packs de bouteilles en PET de 1,5 L ou des jerricans alimentaires de 5 à 10 litres avec robinet intégré. Et si vous vivez près d’un ruisseau ou d’un lac, glisser un petit filtre à eau portable (type Sawyer ou Katadyn) dans le tiroir vous offre une réserve quasi illimitée pour quelques dizaines de francs.
+Un conseil de terrain : oubliez les énormes bidons de 20 litres impossibles à soulever et pénibles à vider dans un verre. Privilégiez les packs de bouteilles en PET de 1,5 L ou des jerricans alimentaires de 5 à 10 litres avec robinet intégré. Et si vous vivez près d’un ruisseau ou d’un lac, glisser un petit [filtre à eau portable](/fr/preparation/filtre-a-eau-randonnee-urgence-suisse/) (type Sawyer ou Katadyn) dans le tiroir vous offre une réserve quasi illimitée pour quelques dizaines de francs.
 
 ## La nourriture : miser sur le « sans cuisson »
 
@@ -68,9 +100,9 @@ Petit détail qu’on oublie systématiquement : si vos boîtes de conserve n’
 Si le courant saute en plein mois de janvier, le silence et l’obscurité tombent vite, et les antennes relais téléphoniques finissent par se vider après quelques heures sur batterie.
 
 * **Éclairage :** une lampe frontale par personne (beaucoup plus pratique qu’une lampe de poche quand il faut cuisiner ou descendre à la cave) et des piles de rechange. Évitez d’allumer des dizaines de bougies dans toutes les pièces : le risque d’incendie est réel quand on est fatigué.
-* **Information :** une **radio d’urgence DAB+ et FM** à manivelle ou à piles. La SSR a annoncé son retour en FM dès la mi-novembre 2026, en complément du DAB+. La radio d’urgence de la Confédération (IPCC), prévue pour les abris, émet en FM et reste en service. Choisissez un appareil DAB+ et FM, et gardez votre vieille radio FM en réserve.
+* **Information :** une **radio d’urgence DAB+ et FM** à manivelle ou à piles. La SSR émet de nouveau en FM depuis la mi-novembre 2026, en complément du DAB+, et la radio d’urgence de la Confédération (IPCC) utilise aussi la FM. Les appareils qui captent les deux sont dans notre [comparatif des radios d’urgence](/fr/preparation/meilleure-radio-urgence-dab-fm-suisse/).
 * **Cuisson de secours :** un petit réchaud de camping à gaz (cartouche à valve EN 417, facile à trouver en Suisse) ou à pâte combustible, à utiliser **exclusivement** près d’une fenêtre ouverte ou sur le balcon pour éviter tout risque d’intoxication au monoxyde de carbone.
-* **Batterie externe :** une powerbank de 10 000 à 20 000 mAh maintenue chargée pour recharger les téléphones et consulter l’application Alertswiss tant que le réseau mobile tient.
+* **Batterie externe :** une powerbank de 10 000 à 20 000 mAh ([quelle capacité choisir](/fr/preparation/batterie-de-secours/)) maintenue chargée pour recharger les téléphones et consulter l’application Alertswiss tant que le réseau mobile tient.
 
 ## Pharmacie, hygiène et argent liquide
 
@@ -93,3 +125,28 @@ Appliquez simplement la **règle de la rotation (FIFO : premier entré, premier 
 ## Faut-il vraiment une réserve si l’on habite en ville ?
 
 Oui, et même davantage qu’à la campagne : en milieu urbain, les appartements ont peu de stockage naturel et les supermarchés fonctionnent en flux tendu — leurs rayons frais et secs se vident en quelques heures dès qu’une rumeur de pénurie ou une coupure logistique survient. Une simple caisse en plastique sous un lit ou en haut d’une armoire suffit largement pour loger l’essentiel d’un foyer de deux personnes.
+
+## Pack de survie tout prêt ou courses soi-même ?
+
+Un pack tout prêt est pratique et se garde longtemps. Regardez toutefois les calories, pas le nombre de jours écrit sur le carton. Exemple : le pack « SicherSatt Classic » est vendu pour 30 jours, contient 41 333 kcal et coûte normalement autour de 320 CHF. Cela fait à peine 1400 kcal par jour. Avec les 2200 kcal retenues par le BBK, il tient environ 19 jours.
+
+Faire ses courses soi-même revient en général moins cher, et vous mangez ce que vous aimez. Il faut en revanche faire tourner le stock. Le bon compromis : une réserve du supermarché pour la première semaine, et un pack longue conservation seulement si vous visez plus de deux semaines.
+
+## Une réserve d’urgence est-elle obligatoire en Suisse ?
+
+Non. La Confédération la recommande, elle ne l’impose pas. Elle sert à passer une pénurie temporaire de quelques jours, pas une crise de plusieurs mois.
+
+## Que manger sans cuisson en cas de panne ?
+
+Tout ce qui se mange directement à la sortie du paquet. Une journée type :
+
+- **Matin :** flocons d’avoine ou muesli avec du lait UHT, fruits secs
+- **Midi :** pain croustillant avec du fromage dur ou du thon, maïs en boîte
+- **Soir :** pois chiches ou lentilles en boîte avec de l’huile et du sel, compote de pommes
+- **En-cas :** noix, chocolat, barres de céréales
+
+## Le matériel qui complète la réserve
+
+L’eau et la nourriture ne font pas tout. Ces trois appareils couvrent l’information, la lumière et le courant. Les liens vers les marchands sont des [liens affiliés](/fr/liens-affilies/).
+
+<ProductCards lang="fr" ids={['albrecht-dr-114', 'petzl-actik-core', 'anker-335-powerbank-20000']} />

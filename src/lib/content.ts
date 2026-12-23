@@ -21,8 +21,8 @@ export function guideAlternates(g: Guide, guides: Guide[]): Partial<Record<Lang,
   return out;
 }
 
-/** Up to 2 related guides in the same language: listed `related` keys first, then same theme. */
-export function relatedGuides(g: Guide, guides: Guide[], max = 2): Guide[] {
+/** Up to 4 related guides in the same language: listed `related` keys first, then same theme. */
+export function relatedGuides(g: Guide, guides: Guide[], max = 4): Guide[] {
   const sameLang = guides.filter((x) => x.data.lang === g.data.lang && x.data.key !== g.data.key);
   const picked = g.data.related
     .map((k) => sameLang.find((x) => x.data.key === k))
