@@ -163,9 +163,6 @@ if (props.kind === 'hub') {
           ) : (
             <p class="muted">{s.hubEmpty}</p>
           )}
-          {view.text.planned.length > 0 && (
-            <ul class="planned">{view.text.planned.map((x: string) => <li>{x}</li>)}</ul>
-          )}
         </section>
         {view.cross.length > 0 && (
           <section aria-labelledby="cross-h">

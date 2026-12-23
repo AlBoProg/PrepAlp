@@ -443,6 +443,11 @@
           "merchant": "Amazon",
           "url": "https://www.amazon.de/dp/B0BMLTMMP4",
           "affiliateUrl": "https://www.amazon.de/dp/B0BMLTMMP4?tag=prepalp-21"
+        },
+        {
+          "merchant": "Digitec",
+          "url": "https://www.digitec.ch/de/s1/product/albrecht-dr-114-dab-fm-bluetooth-radio-23802090",
+          "affiliateUrl": null
         }
       ]
     },
@@ -464,7 +469,8 @@
         "powerbank": true,
         "bluetooth": false,
         "battery": "850 mAh Li-Ion",
-        "usb": "USB-C (v2)"
+        "usb": "USB-C (v2)",
+        "weightGrams": 377
       },
       "bestFor": {
         "de": "Rucksack und kleine Notfallkiste",
@@ -595,10 +601,10 @@
       "model": "CR1030 DAB",
       "category": "radio",
       "price": {
-        "min": 40,
-        "max": 55
+        "min": 65,
+        "max": 75
       },
-      "checked": "2026-12-19",
+      "checked": "2026-12-23",
       "specs": {
         "dab": true,
         "fm": true,
@@ -610,9 +616,9 @@
         "display": "Farbdisplay"
       },
       "bestFor": {
-        "de": "Grosser Akku zum kleinen Preis",
-        "fr": "Grosse batterie à petit prix",
-        "it": "Batteria grande a prezzo basso"
+        "de": "Handy mehrmals laden",
+        "fr": "Recharger plusieurs fois le téléphone",
+        "it": "Ricaricare più volte il telefono"
       },
       "keyPoints": {
         "de": "12000 mAh, DAB+/UKW, Solar, Kurbel, Powerbank, Farbdisplay",
@@ -622,17 +628,17 @@
       "pros": {
         "de": [
           "Sehr grosser 12000-mAh-Akku, lädt auch das Handy",
-          "DAB+ und UKW zum kleinen Preis",
+          "DAB+, UKW und Bluetooth in einem Gerät",
           "Solar, Kurbel und USB-C kombiniert"
         ],
         "fr": [
           "Très grosse batterie 12000 mAh, recharge aussi le téléphone",
-          "DAB+ et FM à petit prix",
+          "DAB+, FM et Bluetooth dans un seul appareil",
           "Solaire, manivelle et USB-C combinés"
         ],
         "it": [
           "Batteria molto grande 12000 mAh, ricarica anche il telefono",
-          "DAB+ e FM a basso prezzo",
+          "DAB+, FM e Bluetooth in un solo apparecchio",
           "Solare, manovella e USB-C combinati"
         ]
       },
@@ -650,7 +656,7 @@
           "Batteria integrata, non sostituibile"
         ]
       },
-      "consSource": "Spec comparison + press coverage (t-online, inside-digital, iphone-ticker), Dec 2026",
+      "consSource": "Spec comparison + press coverage (t-online, inside-digital, iphone-ticker), Dec 2026; price Amazon.de EUR 69.99 on 2026-12-23",
       "offers": [
         {
           "merchant": "Amazon",
@@ -807,11 +813,11 @@
         "min": 20,
         "max": 28
       },
-      "checked": "2026-12-19",
+      "checked": "2026-12-23",
       "specs": {
         "capacity": "10000 mAh",
         "ports": "USB-A, USB-C",
-        "weight": "~210 g",
+        "weight": "244 g",
         "phoneCharges": "~2"
       },
       "bestFor": {
@@ -981,7 +987,7 @@
         ],
         "fr": [
           "Chère et lourde",
-          "Surdimensionnée si tu ne charges qu'un téléphone"
+          "Surdimensionnée si vous ne chargez qu'un téléphone"
         ],
         "it": [
           "Cara e pesante",
@@ -1288,7 +1294,8 @@
       "checked": "2026-12-20",
       "specs": {
         "volume": "32 L",
-        "usage": "journée+"
+        "usage": "journée+",
+        "weight": "1350 g"
       },
       "bestFor": {
         "de": "Lange Tagestouren",
@@ -2584,6 +2591,138 @@
           "merchant": "Amazon",
           "url": "https://www.amazon.de/s?k=Goal+Zero+Lighthouse+600+Laterne",
           "affiliateUrl": "https://www.amazon.de/s?k=Goal+Zero+Lighthouse+600+Laterne&tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "deuter-first-aid-kit-pro",
+      "brand": "deuter",
+      "model": "First Aid Kit Pro",
+      "category": "first-aid",
+      "price": {
+        "min": 25,
+        "max": 55
+      },
+      "checked": "2026-12-23",
+      "specs": {
+        "weight": "370 g",
+        "size": "15 × 18 × 8 cm"
+      },
+      "bestFor": {
+        "de": "Verletzungen unterwegs",
+        "fr": "Les blessures en route",
+        "it": "Ferite lungo la strada"
+      },
+      "keyPoints": {
+        "de": "370 g, 15 × 18 × 8 cm, mit Schere, Handschuhen und Rettungsdecke",
+        "fr": "370 g, 15 × 18 × 8 cm, avec ciseaux, gants et couverture de survie",
+        "it": "370 g, 15 × 18 × 8 cm, con forbici, guanti e coperta di sopravvivenza"
+      },
+      "pros": {
+        "de": [
+          "Rettungsdecke, Pfeife und Kleiderschere sind schon drin",
+          "Klein genug, um das ganze Jahr im Rucksack zu bleiben",
+          "Auch auf Wanderungen und Reisen brauchbar"
+        ],
+        "fr": [
+          "Couverture de survie, sifflet et ciseaux à vêtements déjà dedans",
+          "Assez petite pour rester dans le sac toute l’année",
+          "Sert aussi en randonnée et en voyage"
+        ],
+        "it": [
+          "Coperta di sopravvivenza, fischietto e forbici già inclusi",
+          "Abbastanza piccolo da restare nello zaino tutto l’anno",
+          "Utile anche in escursione e in viaggio"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Medikamente sind nicht dabei",
+          "370 g: schwerer als ein einfaches Wander-Set"
+        ],
+        "fr": [
+          "Aucun médicament à l’intérieur",
+          "370 g : plus lourde qu’une petite trousse de rando"
+        ],
+        "it": [
+          "Nessun farmaco incluso",
+          "370 g: più pesante di un piccolo set da escursione"
+        ]
+      },
+      "consSource": "Gigasport.ch and Amazon.de product data, 2026-12-23 (Gigasport CHF 54.90, Amazon EUR 27.00)",
+      "offers": [
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/deuter-erste-hilfe-set-first-aid-kit-pro-orange-7762080.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fdeuter-erste-hilfe-set-first-aid-kit-pro-orange-7762080.html"
+        },
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B0DSW2171H",
+          "affiliateUrl": "https://www.amazon.de/dp/B0DSW2171H?tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "sol-emergency-bivvy",
+      "brand": "SOL",
+      "model": "Emergency Bivvy",
+      "category": "emergency-shelter",
+      "price": {
+        "min": 20,
+        "max": 30
+      },
+      "checked": "2026-12-23",
+      "specs": {
+        "weight": "127 g"
+      },
+      "bestFor": {
+        "de": "Eine Nacht ohne Heizung",
+        "fr": "Une nuit sans chauffage",
+        "it": "Una notte senza riscaldamento"
+      },
+      "keyPoints": {
+        "de": "Biwaksack, 127 g, mit Pfeife",
+        "fr": "Sac de survie, 127 g, sifflet inclus",
+        "it": "Sacco di sopravvivenza, 127 g, con fischietto"
+      },
+      "pros": {
+        "de": [
+          "Du liegst drin wie im Schlafsack, bei Wind verrutscht nichts",
+          "Reflektiert laut Hersteller 90 % der Körperwärme",
+          "Wiegt nur 127 g"
+        ],
+        "fr": [
+          "On se glisse dedans, il ne s’envole pas comme une couverture de survie",
+          "Renvoie 90 % de la chaleur du corps selon le fabricant",
+          "127 g seulement"
+        ],
+        "it": [
+          "Ci si infila dentro, non vola via come una coperta di sopravvivenza",
+          "Riflette il 90 % del calore corporeo secondo il produttore",
+          "Solo 127 g"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Ersetzt im Winter keinen Schlafsack",
+          "Innen kann sich Kondenswasser bilden"
+        ],
+        "fr": [
+          "Ne remplace pas un sac de couchage en hiver",
+          "De la condensation peut se former à l’intérieur"
+        ],
+        "it": [
+          "Non sostituisce un sacco a pelo in inverno",
+          "All’interno può formarsi condensa"
+        ]
+      },
+      "consSource": "Amazon.de product data, 2026-12-23 (EUR 23.09)",
+      "offers": [
+        {
+          "merchant": "Amazon",
+          "url": "https://www.amazon.de/dp/B08NC9BLQ5",
+          "affiliateUrl": "https://www.amazon.de/dp/B08NC9BLQ5?tag=prepalp-21"
         }
       ]
     }

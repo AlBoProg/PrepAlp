@@ -17,15 +17,24 @@ const stripMd = (s: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+/** Cuts a long answer after its last full sentence. */
+const shorten = (text: string, max: number) => {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const end = Math.max(...['. ', '! ', '? ', '» '].map((s) => cut.lastIndexOf(s)));
+  return end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s\S*$/, '') + ' …';
+};
+
 export function extractFaq(body: string, maxChars = 600): QA[] {
-  const lines = body.split('\n');
+  // A SafetyBox stands on its own: it is not part of the answer above it.
+  const lines = body.replace(/<SafetyBox[\s\S]*?<\/SafetyBox>/g, '').split('\n');
   const out: QA[] = [];
   let q: string | null = null;
   let buf: string[] = [];
   const flush = () => {
     if (q) {
       const text = stripMd(buf.filter((l) => !/^\s*(import|export)\s/.test(l)).join('\n'));
-      if (text) out.push({ q, a: text.length > maxChars ? text.slice(0, maxChars).replace(/\s\S*$/, '') + ' …' : text });
+      if (text) out.push({ q, a: shorten(text, maxChars) });
     }
     q = null;
     buf = [];

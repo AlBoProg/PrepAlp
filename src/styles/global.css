@@ -141,7 +141,6 @@ table { border-collapse: collapse; width: 100%; }
 .card img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
 .card h3 { margin: 12px 14px 4px; }
 .card p { margin: 0 14px 14px; color: var(--muted); font-size: 0.93rem; }
-.planned { color: var(--muted); }
 .safety-line { margin: 32px 0; padding: 14px 18px; background: var(--bg-soft); border-radius: var(--radius); }
 
 /* Root language picker */
