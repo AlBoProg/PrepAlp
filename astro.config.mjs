@@ -16,11 +16,8 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      // Language selector at the root and empty hubs stay out of the sitemap.
-      filter: (page) => {
-        const path = new URL(page).pathname;
-        return path !== '/' && !noindex.has(path);
-      },
+      // Empty hubs stay out of the sitemap.
+      filter: (page) => !noindex.has(new URL(page).pathname),
       // hreflang alternates (de-CH, fr-CH, it-CH + x-default) for every page,
       // including guides whose slugs differ between languages.
       serialize(item) {

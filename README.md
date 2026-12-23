@@ -50,7 +50,7 @@ npm run build    # builds the site into dist/
 
 ### URLs
 
-- `/` → language selector · `x-default` points to the German version
+- `/` → redirect (302) to `/de/`, `/fr/` or `/it/`: browser language, then canton, then German (`worker/index.js`) · `x-default` points to the German version
 - `/de/`, `/fr/`, `/it/` → home pages
 - `/fr/hiver/` → theme hub · `/fr/hiver/raquettes-a-neige/` → guide (3 clicks max from home)
 - A hub with no guide yet is `noindex` and left out of the sitemap, so Google never sees thin pages.
