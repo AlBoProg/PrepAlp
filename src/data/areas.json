@@ -378,20 +378,19 @@
      "it": "Lo Stockhorn"
     },
     "start": "Chrindi",
-    "routes": 3,
-    "selection": true,
-    "km": null,
+    "routes": 4,
+    "selection": false,
+    "km": 18.3,
     "length": [
      3,
      6.7
     ],
     "time": [
-     120,
-     220
+     75,
+     180
     ],
     "sources": [
-     "https://www.interlaken.swiss/erlebnisse/tour/chummli-trail-stockhorn-signalisiert",
-     "https://www.interlaken.ch/en/experiences/tour/around-the-cheibehorn-on-the-stockhorn"
+     "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/stockhorn-winterwandern-und-schneeschuhlaufen"
     ]
    },
    {
@@ -484,10 +483,9 @@
      250
     ],
     "sources": [
-     "https://www.brig-simplon.ch/en/tour/bettmeralp-riederalp-trail",
-     "https://www.brig-simplon.ch/en/tour/fiesch-fiescheralp-trail",
-     "https://brig-simplon.ch/en/tour/fiesch-bellwald-trail",
-     "https://www.aletscharena.ch/aktivitaeten/schneeschuhlaufen"
+     "https://www.valais.ch/de/erleben/aktivitaeten/winterwandern/schneeschuhwanderungen/bettmeralp-riederalp-trail",
+     "https://www.myswitzerland.com/en-ch/experiences/route/fieschfiescheralp-trail/",
+     "https://www.aletscharena.ch/planen-buchen/winter/schneeschuhwandern"
     ]
    },
    {
@@ -536,7 +534,7 @@
      240
     ],
     "sources": [
-     "https://www.saas-fee.ch/fileadmin/user_upload/documents/Events/Bilder/Schneeschuhwandern_25.26.pdf"
+     "https://www.saas-fee.ch/de/winteraktivitaeten/schneeschuhwandern"
     ]
    },
    {
@@ -559,7 +557,7 @@
     ],
     "sources": [
      "https://www.valais.ch/en/explore/activities/winter-hiking/snowshoeing/1-chandolin-chandolin-alp-route",
-     "https://www.valais.ch/en/explore/activities/winter-hiking/snowshoeing/1-grimentz-montagnetta-route"
+     "https://www.valais.ch/de/erleben/aktivitaeten/winterwandern/schneeschuhwanderungen/1-grimentz-parcours-de-la-montagnetta"
     ]
    },
    {
@@ -638,7 +636,7 @@
      "https://www.graubuenden.ch/de/touren/tinzenblick-trail",
      "https://www.graubuenden.ch/de/touren/landwasser-trail",
      "https://www.graubuenden.ch/de/touren/pischa-route-berg-arvenwald-tal",
-     "https://graubuenden.ch/en/tours/three-villages-trail"
+     "https://www.bergwelten.com/t/st/46315"
     ]
    },
    {

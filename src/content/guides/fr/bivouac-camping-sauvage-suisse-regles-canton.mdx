@@ -32,19 +32,19 @@ sources:
   - label: "Fribourg – Ordonnance concernant les zones de tranquillité (OZdT) du 24.06.2026"
     url: "https://www.fr.ch/document/600626"
   - label: "Berne – Zones de protection de la faune, annexe 2 de l’ordonnance BSG 922.63"
-    url: "https://www.belex.sites.be.ch/frontend/annex_document_dictionaries/63255"
-  - label: "Uri – Réponse du Conseil d’État à la motion Inderkum sur le camping sauvage (4.11.2025)"
-    url: "https://www.ur.ch/_doc/433504"
-  - label: "Appenzell Rh.-Int. – Standeskommission : sensibiliser les visiteurs de l’Alpstein (2020)"
-    url: "https://www.ai.ch/politik/standeskommission/mitteilungen/medienmitteilungen-2020/stk-mitteilungen-2020/mm-gaste-im-alpstein-fur-natur-und-landschaft.pdf/@@download/file/MM%20G%C3%A4ste%20im%20Alpstein%20f%C3%BCr%20Natur%20und%20Landschaft%20sensibilisieren.pdf"
-  - label: "Appenzell Rh.-Int. – Standeskommission : le canton fixe le cap du tourisme de camping (2025)"
-    url: "https://ai.ch/politik/standeskommission/mitteilungen/medienmitteilungen-2025/mitteilungen-2025/mm-kanton-appenzell-i-rh-stellt-weichen-im-campingtourismus.pdf"
+    url: "https://www.belex.sites.be.ch/api/annex_document_dictionaries/63255"
+  - label: "Uri – Motion Inderkum sur le camping sauvage : réponse du Conseil d’État (4.11.2025) et suite au Landrat (en allemand)"
+    url: "https://www.ur.ch/politbusiness/132458"
+  - label: "Appenzell Rh.-Int. – SRF : le gouvernement veut une loi contre le camping sauvage (17.12.2026, en allemand)"
+    url: "https://www.srf.ch/news/schweiz/overtourism-im-alpstein-innerrhoder-regierung-will-gesetz-gegen-wildcamping"
+  - label: "Appenzell Rh.-Int. – Swissinfo/Keystone-ATS : nouvelles règles pour la tente et le bivouac (19.7.2025, en allemand)"
+    url: "https://www.swissinfo.ch/ger/innerrhoden-begegnet-dem-zunehmenden-tourismus-mit-verboten/89705286"
   - label: "Zurich – Fiche « Visiteurs en forêt » de l’Office du paysage et de la nature (2017)"
     url: "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/wald/merkblaetter/merkblatt_2_besucher_im_wald_2017.pdf"
 hero: "../../../assets/guides/tente-camping-hero.jpg"
 heroAlt: "Tente de randonnée montée sur un replat d’alpage, face aux sommets"
 published: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 import SafetyBox from '../../../components/SafetyBox.astro';
 
@@ -77,11 +77,11 @@ Avant de partir, ouvrez map.geo.admin.ch et affichez les couches « districts fr
 | Canton | Règle cantonale | Texte officiel |
 | :--- | :--- | :--- |
 | Appenzell Rh.-Ext. | Pas de texte cantonal trouvé | — |
-| Appenzell Rh.-Int. | Tente seulement avec l’accord du propriétaire. Le canton, principal propriétaire dans l’Alpstein, n’y veut pas de camping sauvage. Une règle légale est en préparation. | [Standeskommission 2020](https://www.ai.ch/politik/standeskommission/mitteilungen/medienmitteilungen-2020/stk-mitteilungen-2020/mm-gaste-im-alpstein-fur-natur-und-landschaft.pdf/@@download/file/MM%20G%C3%A4ste%20im%20Alpstein%20f%C3%BCr%20Natur%20und%20Landschaft%20sensibilisieren.pdf), [2025](https://ai.ch/politik/standeskommission/mitteilungen/medienmitteilungen-2025/mitteilungen-2025/mm-kanton-appenzell-i-rh-stellt-weichen-im-campingtourismus.pdf) |
+| Appenzell Rh.-Int. | Pas encore de loi cantonale, donc pas d’amende hors des districts francs fédéraux. Le canton veut n’autoriser la tente et le bivouac dans l’Alpstein qu’avec l’accord du propriétaire. La Landsgemeinde doit voter en 2028 ; pas d’amendes avant 2029. | [SRF, 17.12.2026](https://www.srf.ch/news/schweiz/overtourism-im-alpstein-innerrhoder-regierung-will-gesetz-gegen-wildcamping), [Swissinfo, 19.7.2025](https://www.swissinfo.ch/ger/innerrhoden-begegnet-dem-zunehmenden-tourismus-mit-verboten/89705286) |
 | Argovie | Pas de texte cantonal trouvé | — |
 | Bâle-Campagne | Pas de texte cantonal trouvé | — |
 | Bâle-Ville | Pas de texte cantonal trouvé | — |
-| Berne | Pas de règle générale. Camping et bivouac interdits dans plusieurs zones de protection de la faune. | [BSG 922.63, annexe 2](https://www.belex.sites.be.ch/frontend/annex_document_dictionaries/63255) |
+| Berne | Pas de règle générale. Camping et bivouac interdits dans plusieurs zones de protection de la faune. | [BSG 922.63, annexe 2](https://www.belex.sites.be.ch/api/annex_document_dictionaries/63255) |
 | Fribourg | Pas de règle générale. Camper et bivouaquer sont interdits dans les zones de tranquillité pendant leur période de protection. | [OZdT du 24.06.2026](https://www.fr.ch/document/600626) |
 | Genève | Tentes interdites en forêt, sauf aux emplacements prévus. Amende jusqu’à 60 000 CHF. | [LForêts, art. 16 et 62](https://silgeneve.ch/legis/data/rsg_m5_10.htm) |
 | Glaris | Pas de texte cantonal trouvé | — |
@@ -97,7 +97,7 @@ Avant de partir, ouvrez map.geo.admin.ch et affichez les couches « districts fr
 | Soleure | Pas de texte cantonal trouvé | — |
 | Tessin | Camper seulement dans les campings autorisés. Exception : la tente pour un bivouac en montagne. Amende de 50 à 10 000 CHF. | [Legge sui campeggi, art. 2 et 27](https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/pdfatto/atto/631) |
 | Thurgovie | Pas de texte cantonal trouvé | — |
-| Uri | Pas de règle cantonale. Göschenen, Gurtnellen, Andermatt, Hospental et Realp l’interdisent dans leurs règlements communaux. Une base légale cantonale est à l’étude. | [Conseil d’État, 4.11.2025](https://www.ur.ch/_doc/433504) |
+| Uri | Pas de règle cantonale. Göschenen, Gurtnellen, Andermatt, Hospental et Realp l’interdisent dans leurs règlements communaux. Le parlement cantonal a accepté en partie une motion pour une interdiction cantonale. | [Motion Inderkum, Landrat d’Uri](https://www.ur.ch/politbusiness/132458) |
 | Valais | Pas de texte cantonal trouvé | — |
 | Vaud | Camping hors des places autorisées seulement avec l’accord du propriétaire. Plus de 4 jours : autorisation de la commune. Amende jusqu’à 10 000 CHF. | [LCCR, art. 27 et 44](https://www.lexfind.ch/tolv/209386/fr) |
 | Zoug | Pas de texte cantonal trouvé | — |
