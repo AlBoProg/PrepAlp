@@ -3,12 +3,16 @@ key: about
 lang: fr
 title: "À propos et méthodologie"
 description: "Qui écrit PrepAlp, comment nous choisissons les produits, d’où viennent les prix en CHF et comment nous restons indépendants."
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 PrepAlp est un site indépendant de guides outdoor pour la Suisse : randonnée, camping et bivouac, hiver et neige, préparation et sécurité. Il est publié en allemand, en français et en italien.
 
 PrepAlp est édité par PrepAlp, société simple établie en Suisse. Contact : [contact@prepalp.ch](mailto:contact@prepalp.ch).
+
+## Qui est derrière PrepAlp
+
+Le site est tenu par un Fribourgeois de 23 ans, passionné de randonnée et surtout de raquettes l’hiver. Il marche régulièrement avec des Lowa Explorer GTX et possède plusieurs paires de raquettes.
 
 ## Qui écrit les guides
 

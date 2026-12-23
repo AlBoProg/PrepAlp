@@ -10,6 +10,7 @@ import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import QuickAnswer from '../../components/QuickAnswer.astro';
+import FinderTool from '../../components/FinderTool.astro';
 import areasData from '../../data/areas.json';
 import {
   LOCALES, THEMES, FIXED_PAGES, themeByKey, themeUrl, fixedPageUrl, homeUrl, absolute, alternatesFor,
@@ -146,6 +147,7 @@ if (props.kind === 'hub') {
           <h1>{view.text.h1}</h1>
           {view.text.intro.map((p: string) => <p class="lead">{p}</p>)}
         </header>
+        {props.themeKey === 'destinations' && <FinderTool lang={lang} mode="snow" />}
         <section aria-labelledby="hub-guides">
           <h2 id="hub-guides">{s.hubGuides}</h2>
           {view.list.length > 0 ? (

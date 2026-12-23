@@ -129,22 +129,22 @@ export const homeText: Record<Lang, { title: string; description: string; h1: st
   de: {
     title: 'PrepAlp – Outdoor-Ratgeber für die Schweiz',
     description: 'Unabhängige Ratgeber für Wandern, Camping, Winter und Vorsorge in der Schweiz: Ausrüstung, Richtpreise in CHF, offizielle Quellen.',
-    h1: 'Gut ausgerüstet in den Schweizer Bergen',
-    lead: 'Ratgeber für Wandern, Camping, Winter und Vorsorge: klare Antworten, Richtpreise in CHF und nur Händler, die in die Schweiz liefern.',
+    h1: 'Wohin in der Schweiz, und womit',
+    lead: 'Schneeschuhtrails, Biwakregeln, Ausrüstung und Notvorrat. Die Angaben stammen von Kantonen, Tourismusbüros und vom Bund, mit dem Datum der Erhebung.',
     safety: 'Für Lawinen, Hochtouren und Notfälle verweisen wir immer auf die offiziellen Stellen: SLF, SAC, BFU und Rega.',
   },
   fr: {
     title: 'PrepAlp – Guides outdoor pour la Suisse',
     description: 'Guides indépendants pour la randonnée, le camping, l’hiver et la préparation en Suisse : équipement, prix indicatifs en CHF, sources officielles.',
-    h1: 'Bien équipé dans les montagnes suisses',
-    lead: 'Des guides pour la randonnée, le camping, l’hiver et la préparation : des réponses claires, des prix indicatifs en CHF et uniquement des marchands qui livrent en Suisse.',
+    h1: 'Où aller, et avec quoi, en Suisse',
+    lead: 'Sentiers raquettes, règles de bivouac, matériel et réserves d’urgence. Les infos viennent des cantons, des offices du tourisme et de la Confédération, avec la date du relevé.',
     safety: 'Pour les avalanches, la haute montagne et les urgences, nous renvoyons toujours aux sources officielles : SLF, CAS, BPA et Rega.',
   },
   it: {
     title: 'PrepAlp – Guide outdoor per la Svizzera',
     description: 'Guide indipendenti per escursionismo, campeggio, inverno e preparazione in Svizzera: attrezzatura, prezzi indicativi in CHF, fonti ufficiali.',
-    h1: 'Ben attrezzati sulle montagne svizzere',
-    lead: 'Guide per escursionismo, campeggio, inverno e preparazione: risposte chiare, prezzi indicativi in CHF e solo rivenditori che consegnano in Svizzera.',
+    h1: 'Dove andare in Svizzera, e con cosa',
+    lead: 'Percorsi per ciaspole, regole del bivacco, attrezzatura e scorte d’emergenza. Le informazioni vengono dai cantoni, dagli uffici turistici e dalla Confederazione, con la data del rilevamento.',
     safety: 'Per valanghe, alta montagna ed emergenze rimandiamo sempre alle fonti ufficiali: SLF, CAS, UPI e Rega.',
   },
 };

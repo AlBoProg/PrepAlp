@@ -1,10 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { LOCALES, THEMES, themeUrl, homeUrl, alternatesFor } from '../../data/site.mjs';
-import { homeText, hubs } from '../../data/hubs';
+import FinderTool from '../../components/FinderTool.astro';
+import { LOCALES, THEMES, themeUrl, homeUrl, fixedPageUrl, alternatesFor } from '../../data/site.mjs';
+import { homeText } from '../../data/hubs';
 import { t, type Lang } from '../../data/ui';
-import { allGuides, urlOf, type Guide } from '../../lib/content';
+import { allGuides, urlOf } from '../../lib/content';
+import lioson from '../../assets/guides/raquettes-lac-lioson.jpg';
 
 export function getStaticPaths() {
   return LOCALES.map((lang) => ({ params: { lang } }));
@@ -13,7 +15,86 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const s = t(lang);
 const h = homeText[lang];
-const latest = (await allGuides()).filter((g) => g.data.lang === lang).slice(0, 6);
+const guides = (await allGuides()).filter((g) => g.data.lang === lang);
+const link = (key: string) => urlOf(guides.find((g) => g.data.key === key)!);
+
+/** Short names for the list of guides, in order. A guide missing here still shows, with its full title. */
+const SHORT: Record<string, Record<Lang, string>> = {
+  'emergency-radio': { de: 'Notfallradio', fr: 'Radio d’urgence', it: 'Radio d’emergenza' },
+  'emergency-supplies': { de: 'Notvorrat', fr: 'Provisions', it: 'Scorte' },
+  'blackout-preparedness': { de: 'Blackout', fr: 'Black-out', it: 'Blackout' },
+  'evacuation-bag': { de: 'Fluchtrucksack', fr: 'Sac d’évacuation', it: 'Zaino d’emergenza' },
+  'prepper-basics': { de: 'Prepper in der Schweiz', fr: 'Prepper en Suisse', it: 'Prepper in Svizzera' },
+  'emergency-light': { de: 'Notfalllampen', fr: 'Lampes', it: 'Lampade' },
+  'powerbank-emergency': { de: 'Powerbanks', fr: 'Batteries externes', it: 'Power bank' },
+  'water-filter': { de: 'Wasserfilter', fr: 'Filtres à eau', it: 'Filtri per l’acqua' },
+  'crank-radio': { de: 'Kurbelradio', fr: 'Radio à manivelle', it: 'Radio a manovella' },
+  'fm-radio-switzerland': { de: 'Altes UKW-Radio', fr: 'Vieille radio FM', it: 'Vecchia radio FM' },
+  snowshoes: { de: 'Schneeschuhe wählen', fr: 'Choisir ses raquettes', it: 'Scegliere le ciaspole' },
+  'winter-car-kit': { de: 'Notfallset fürs Auto', fr: 'Kit voiture d’hiver', it: 'Kit auto invernale' },
+  'hiking-boots': { de: 'Wanderschuhe', fr: 'Chaussures', it: 'Scarponi' },
+  'hiking-backpack': { de: 'Rucksäcke', fr: 'Sacs à dos', it: 'Zaini' },
+  'trekking-poles': { de: 'Wanderstöcke', fr: 'Bâtons', it: 'Bastoncini' },
+  'wild-camping-rules': { de: 'Regeln fürs Biwak', fr: 'Règles du bivouac', it: 'Regole del bivacco' },
+  'camping-tent': { de: 'Zelte', fr: 'Tentes', it: 'Tende' },
+  'sleeping-bag': { de: 'Schlafsäcke', fr: 'Sacs de couchage', it: 'Sacchi a pelo' },
+  'camping-stove': { de: 'Kocher', fr: 'Réchauds', it: 'Fornelli' },
+  'snowshoe-rental-fribourg': { de: 'Miete in Freiburg', fr: 'Location à Fribourg', it: 'Noleggio a Friburgo' },
+};
+const order = Object.keys(SHORT);
+const themes = THEMES.map((th) => ({
+  th,
+  items: [
+    ...(th.key === 'destinations' ? [{ url: themeUrl(lang, th.key), text: { de: 'Schneeschuhe nach Kanton', fr: 'Raquettes par canton', it: 'Ciaspole per cantone' }[lang] }] : []),
+    // The car kit belongs to the preparation theme, but people look for it under winter.
+    ...guides
+      .filter((g) => (g.data.key === 'winter-car-kit' ? th.key === 'winter' : g.data.theme === th.key) && !(g.data.key.startsWith('snowshoe-') && !SHORT[g.data.key]))
+      .sort((a, b) => (order.indexOf(a.data.key) + 1 || 99) - (order.indexOf(b.data.key) + 1 || 99))
+      .map((g) => ({ url: urlOf(g), text: SHORT[g.data.key]?.[lang] ?? g.data.title })),
+  ],
+}));
+
+const X = {
+  fr: {
+    guides: 'Les guides par thème', prep: 'Se préparer à une panne ou à une évacuation',
+    facts: [
+      ['9 litres', 'd’eau par personne pour trois jours, c’est la base de la réserve.', 'La liste des provisions', 'emergency-supplies'],
+      ['65 CHF', 'pour la moins chère des quatre radios d’urgence DAB+ et FM comparées.', 'Les radios d’urgence', 'emergency-radio'],
+      ['7,1 kg', 'pour un sac d’évacuation complet, sac compris. Faites le calcul avec le vôtre.', 'Peser mon sac', 'evacuation-bag'],
+      ['72 heures', 'sans courant : ce qui s’arrête, dans quel ordre, et quoi avoir chez soi.', 'Le guide du black-out', 'blackout-preparedness'],
+    ],
+    who: 'Qui est derrière PrepAlp', bio: 'Fribourgeois, 23 ans, je suis passionné de randonnée. L’hiver, c’est surtout en raquettes.',
+    gear: 'Je marche régulièrement avec des Lowa Explorer GTX et je possède plusieurs paires de raquettes.',
+    points: ['Si un produit n’a pas été essayé, la page le dit.', 'Les prix sont en francs, avec la date du relevé.', 'Certains liens rapportent une commission. Le prix reste le même pour vous.'],
+    method: 'Notre méthode', alt: 'Deux jambes couvertes de neige, raquettes aux pieds, face aux Préalpes enneigées', cap: 'En raquettes au lac Lioson, dans le canton de Vaud.',
+  },
+  de: {
+    guides: 'Ratgeber nach Thema', prep: 'Vorbereitet auf Stromausfall und Evakuierung',
+    facts: [
+      ['9 Liter', 'Wasser pro Person für drei Tage: Damit beginnt der Notvorrat.', 'Liste zum Notvorrat', 'emergency-supplies'],
+      ['65 CHF', 'kostet das günstigste der vier verglichenen Notfallradios mit DAB+ und UKW.', 'Notfallradios', 'emergency-radio'],
+      ['7,1 kg', 'wiegt ein vollständiger Fluchtrucksack. Rechne mit deinem eigenen nach.', 'Rucksack wägen', 'evacuation-bag'],
+      ['72 Stunden', 'ohne Strom: was wann ausfällt und was du zu Hause brauchst.', 'Ratgeber zum Blackout', 'blackout-preparedness'],
+    ],
+    who: 'Wer hinter PrepAlp steht', bio: 'Ich bin 23, komme aus dem Kanton Freiburg und wandere leidenschaftlich gern. Im Winter am liebsten mit Schneeschuhen.',
+    gear: 'Unterwegs bin ich regelmässig in meinen Lowa Explorer GTX, und ich besitze mehrere Paar Schneeschuhe.',
+    points: ['Wurde ein Produkt nicht ausprobiert, steht das auf der Seite.', 'Preise in Franken, mit dem Datum der Erhebung.', 'Für einige Links gibt es eine Provision. Du zahlst deswegen nicht mehr.'],
+    method: 'Unsere Methodik', alt: 'Zwei verschneite Beine mit Schneeschuhen, dahinter die verschneiten Voralpen', cap: 'Mit Schneeschuhen am Lac Lioson im Kanton Waadt.',
+  },
+  it: {
+    guides: 'Le guide per tema', prep: 'Prepararsi a un blackout o a un’evacuazione',
+    facts: [
+      ['9 litri', 'd’acqua a persona per tre giorni: la scorta comincia da qui.', 'La lista delle scorte', 'emergency-supplies'],
+      ['65 CHF', 'per la meno cara delle quattro radio d’emergenza DAB+ e FM a confronto.', 'Le radio d’emergenza', 'emergency-radio'],
+      ['7,1 kg', 'per uno zaino d’emergenza completo. Fai il conto con il tuo.', 'Pesare lo zaino', 'evacuation-bag'],
+      ['72 ore', 'senza corrente: cosa si ferma, in che ordine e cosa tenere in casa.', 'La guida al blackout', 'blackout-preparedness'],
+    ],
+    who: 'Chi c’è dietro PrepAlp', bio: 'Ho 23 anni, sono friburghese e appassionato di escursionismo. D’inverno soprattutto con le ciaspole.',
+    gear: 'Cammino regolarmente con le mie Lowa Explorer GTX e possiedo diverse paia di ciaspole.',
+    points: ['Se un prodotto non è stato provato, la pagina lo dice.', 'I prezzi sono in franchi, con la data del rilevamento.', 'Alcuni link generano una commissione. Per te il prezzo non cambia.'],
+    method: 'La nostra metodologia', alt: 'Due gambe coperte di neve con le ciaspole ai piedi, davanti alle Prealpi innevate', cap: 'Con le ciaspole al lago Lioson, nel Canton Vaud.',
+  },
+}[lang];
 ---
 <Base
   lang={lang}
@@ -23,46 +104,70 @@ const latest = (await allGuides()).filter((g) => g.data.lang === lang).slice(0, 
   alternates={alternatesFor((l: Lang) => homeUrl(l))}
   type="website"
 >
-  <section class="home-hero">
+  <div class="wrap home-top">
+    <h1>{h.h1}</h1>
+    <p class="lead">{h.lead}</p>
+    <FinderTool lang={lang} mode="both" short />
+  </div>
+
+  <section class="band soft" aria-labelledby="themes-h">
     <div class="wrap">
-      <p class="eyebrow">{s.tagline}</p>
-      <h1>{h.h1}</h1>
-      <p class="lead">{h.lead}</p>
+      <h2 id="themes-h">{X.guides}</h2>
+      <div class="guide-index">
+        {themes.map(({ th, items }) => (
+          <div>
+            <h3><a href={themeUrl(lang, th.key)}>{th.title[lang]}</a></h3>
+            <ul>{items.map((i) => <li><a href={i.url}>{i.text}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 
-  <div class="wrap">
-    <section aria-labelledby="themes-h">
-      <h2 id="themes-h">{s.themes}</h2>
-      <ul class="theme-grid">
-        {THEMES.map((th) => (
-          <li>
-            <a class="theme-card" href={themeUrl(lang, th.key)}>
-              <span class="theme-title">{th.title[lang]}</span>
-              <span class="theme-desc">{hubs[th.key][lang].description}</span>
-            </a>
-          </li>
+  <section class="band sun" aria-labelledby="prep-h">
+    <div class="wrap">
+      <h2 id="prep-h">{X.prep}</h2>
+      <div class="facts">
+        {X.facts.map(([big, text, cta, key]) => (
+          <a href={link(key)}><strong>{big}</strong><span>{text}</span><u>{cta}</u></a>
         ))}
-      </ul>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    {latest.length > 0 && (
-      <section aria-labelledby="latest-h">
-        <h2 id="latest-h">{s.latestGuides}</h2>
-        <ul class="card-grid">
-          {latest.map((g: Guide) => (
-            <li class="card">
-              <a href={urlOf(g)}>
-                <Image src={g.data.hero} alt="" width={640} height={360} format="webp" loading="lazy" />
-                <h3>{g.data.title}</h3>
-                <p>{g.data.description}</p>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )}
-
-    <p class="safety-line">{h.safety}</p>
-  </div>
+  <section class="wrap who" aria-labelledby="who-h">
+    <figure>
+      <Image src={lioson} alt={X.alt} widths={[420, 760]} sizes="(max-width: 760px) 92vw, 380px" width={760} height={950} format="webp" loading="lazy" />
+      <figcaption class="muted small">{X.cap}</figcaption>
+    </figure>
+    <div>
+      <h2 id="who-h">{X.who}</h2>
+      <p class="lead">{X.bio}</p>
+      <p>{X.gear}</p>
+      <ul>{X.points.map((p) => <li>{p}</li>)}</ul>
+      <p><a href={fixedPageUrl(lang, 'about')}>{X.method}</a></p>
+      <p class="safety-line">{h.safety}</p>
+    </div>
+  </section>
 </Base>
+
+<style>
+  .home-top { padding-top: clamp(22px, 3.4vw, 44px); padding-bottom: 14px; }
+  .home-top h1 { font-size: clamp(2rem, 4.2vw, 3.05rem); line-height: 1.12; margin: 0 0 0.3em; }
+  .home-top .lead { max-width: 66ch; margin: 0; }
+  .band { padding-block: clamp(34px, 5vw, 60px); } .band h2 { margin: 0; font-size: clamp(1.5rem, 2.8vw, 2.05rem); }
+  .soft { background: var(--bg-soft); } .sun { background: #ffd21f; }
+  .guide-index { display: grid; grid-template-columns: 2fr 1.2fr 1fr 1.2fr 1.3fr; gap: 28px 32px; margin-top: 24px; }
+  .guide-index h3 { border-top: 3px solid var(--ink); padding-top: 12px; margin: 0; font-size: 1.05rem; } .guide-index h3 a { color: var(--ink); text-decoration: none; } .guide-index h3 a:hover { text-decoration: underline; }
+  .guide-index ul { list-style: none; margin: 8px 0 0; padding: 0; } .guide-index > div:first-child ul { columns: 2; column-gap: 24px; } .guide-index li { break-inside: avoid; }
+  .guide-index li a { display: block; padding: 6px 0; line-height: 1.45; color: var(--ink); text-decoration-color: #b5afa4; } .guide-index li a:hover { text-decoration-color: var(--ink); }
+  .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; margin-top: 24px; }
+  .facts a { color: #111; text-decoration: none; border-top: 4px solid #111; padding-top: 12px; line-height: 1.5; } .facts a:hover u { text-decoration-thickness: 3px; }
+  .facts strong { font: 800 clamp(1.8rem, 3.5vw, 2.7rem) / 1.12 var(--heading); display: block; white-space: nowrap; } .facts span { display: block; margin: 6px 0 10px; }
+  .who { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 28px 56px; align-items: center; padding-top: clamp(34px, 5vw, 64px); }
+  .who figure { margin: 0; } .who img { width: 100%; height: auto; border-radius: var(--radius); } .who figcaption { margin-top: 6px; }
+  .who h2 { margin: 0 0 0.5em; } .who ul { padding-left: 1.1em; } .who .safety-line { margin: 20px 0 0; font-size: 0.95rem; }
+  @media (max-width: 1000px) { .guide-index { grid-template-columns: repeat(2, minmax(0, 1fr)); } .guide-index > div:first-child { grid-column: 1 / -1; } }
+  @media (max-width: 860px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 760px) { .who { grid-template-columns: minmax(0, 1fr); } }
+</style>

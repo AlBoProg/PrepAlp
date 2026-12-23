@@ -1,0 +1,120 @@
+---
+/** Evacuation bag: tick what you take, read the weight. Weights in grams; `e` = our estimate. */
+import type { Lang } from '../data/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = {
+  fr: {
+    h: 'Pesez votre sac', full: 'Sac complet', quick: 'Partir tout de suite', none: 'Tout décocher', add: 'Ajouter un objet', g: 'grammes', ok: 'Ajouter', rm: 'ajouté par vous, décochez pour retirer',
+    est: '* Poids estimé par nous. Les autres viennent des fabricants ou des marchands.', load: 'Charge, sans le sac', deuter: '4 à 8 kg : charge conseillée par Deuter pour le Futura 32, notre sac d’exemple.',
+    msg: ['Votre sac est vide.', 'Léger : vous êtes sous la charge conseillée pour ce sac.', 'C’est dans la charge conseillée pour ce sac.', 'C’est trop pour ce sac. Enlevez d’abord des habits, pas de l’eau.'],
+    copy: 'Copier ma liste', done: 'Liste copiée', fail: 'Copie impossible', title: 'Mon sac d’évacuation', total: 'Total', l: 'l',
+    it: { bag: ['Sac à dos de 32 litres', 'vide'], water: ['Eau', ''], food: ['Repas froids pour un jour', 'barres, fruits secs, biscuits'], docs: ['Papiers, argent, médicaments', 'carte d’identité, carte d’assurance'], power: ['Batterie externe et câble', ''], radio: ['Radio à manivelle', ''], lamp: ['Lampe frontale et piles', ''], clothes: ['Habits de rechange', 'veste de pluie, pull, sous-vêtements, chaussettes'], aid: ['Trousse de secours', ''], bivvy: ['Sac de survie', ''], wash: ['Toilette et petite serviette', ''] },
+  },
+  de: {
+    h: 'Wäg deinen Rucksack', full: 'Ganzer Rucksack', quick: 'Sofort weg', none: 'Alles abwählen', add: 'Gegenstand hinzufügen', g: 'Gramm', ok: 'Hinzufügen', rm: 'von dir ergänzt, zum Entfernen abwählen',
+    est: '* Von uns geschätzt. Die anderen Gewichte stammen von Herstellern oder Händlern.', load: 'Zuladung ohne Rucksack', deuter: '4 bis 8 kg: Zuladung, die Deuter für den Futura 32 empfiehlt, unseren Beispielrucksack.',
+    msg: ['Dein Rucksack ist leer.', 'Leicht: weniger als die empfohlene Zuladung für diesen Rucksack.', 'Das liegt in der empfohlenen Zuladung für diesen Rucksack.', 'Zu viel für diesen Rucksack. Nimm zuerst Kleider heraus, kein Wasser.'],
+    copy: 'Liste kopieren', done: 'Liste kopiert', fail: 'Kopieren nicht möglich', title: 'Mein Fluchtrucksack', total: 'Total', l: 'l',
+    it: { bag: ['Rucksack, 32 Liter', 'leer'], water: ['Wasser', ''], food: ['Essen für einen Tag, ohne Kochen', 'Riegel, Nüsse, Dörrfrüchte'], docs: ['Papiere, Bargeld, Medikamente', 'Ausweis, Krankenkassenkarte'], power: ['Powerbank und Kabel', ''], radio: ['Kurbelradio', ''], lamp: ['Stirnlampe und Batterien', ''], clothes: ['Kleider zum Wechseln', 'Regenjacke, Pullover, Unterwäsche, Socken'], aid: ['Erste-Hilfe-Set', ''], bivvy: ['Biwaksack', ''], wash: ['Toilettenartikel, kleines Handtuch', ''] },
+  },
+  it: {
+    h: 'Pesa il tuo zaino', full: 'Zaino completo', quick: 'Partire subito', none: 'Togli tutto', add: 'Aggiungi un oggetto', g: 'grammi', ok: 'Aggiungi', rm: 'aggiunto da te, deseleziona per toglierlo',
+    est: '* Peso stimato da noi. Gli altri vengono dai produttori o dai negozi.', load: 'Carico senza lo zaino', deuter: 'Da 4 a 8 kg: carico consigliato da Deuter per il Futura 32, il nostro zaino d’esempio.',
+    msg: ['Il tuo zaino è vuoto.', 'Leggero: sei sotto il carico consigliato per questo zaino.', 'È nel carico consigliato per questo zaino.', 'È troppo per questo zaino. Togli prima i vestiti, non l’acqua.'],
+    copy: 'Copia la lista', done: 'Lista copiata', fail: 'Copia non riuscita', title: 'Il mio zaino d’emergenza', total: 'Totale', l: 'l',
+    it: { bag: ['Zaino da 32 litri', 'vuoto'], water: ['Acqua', ''], food: ['Cibo freddo per un giorno', 'barrette, frutta secca, cracker'], docs: ['Documenti, contanti, medicamenti', 'carta d’identità, tessera della cassa malati'], power: ['Power bank e cavo', ''], radio: ['Radio a manovella', ''], lamp: ['Lampada frontale e pile', ''], clothes: ['Vestiti di ricambio', 'giacca impermeabile, maglione, biancheria, calze'], aid: ['Set di pronto soccorso', ''], bivvy: ['Sacco di sopravvivenza', ''], wash: ['Articoli da toilette, asciugamano piccolo', ''] },
+  },
+}[lang];
+const dec = (n: number) => String(n).replace('.', ',');
+const ITEMS: { k: keyof typeof T.it; g: number; e?: boolean; q?: boolean; o?: [number, string][] }[] = [
+  { k: 'bag', g: 1350, q: true }, { k: 'water', g: 1500, q: true, o: [500, 1000, 1500, 2000, 3000].map((g) => [g, `${dec(g / 1000)} ${T.l}`]) },
+  { k: 'food', g: 600, e: true, q: true }, { k: 'docs', g: 400, e: true, q: true }, { k: 'power', g: 274, q: true },
+  { k: 'radio', g: 377, o: [[377, 'Sangean, 377 g'], [810, 'Albrecht, 810 g']] }, { k: 'lamp', g: 118 }, { k: 'clothes', g: 1500, e: true },
+  { k: 'aid', g: 370 }, { k: 'bivvy', g: 127 }, { k: 'wash', g: 500, e: true },
+];
+---
+<section class="bag" data-bag data-t={JSON.stringify({ msg: T.msg, load: T.load, rm: T.rm, copy: T.copy, done: T.done, fail: T.fail, title: T.title, total: T.total })} aria-label={T.h}>
+  <p class="bag-h">{T.h}</p>
+  <div class="bag-sum" aria-live="polite"><strong data-kg>7,1 kg</strong><p data-msg>{T.msg[2]}</p>
+    <p class="bag-load"><span data-load>{T.load}: 5,8 kg</span></p>
+    <div class="bag-bar" aria-hidden="true"><i data-bar style="width:48%"></i><span style="left:33.3%">4 kg</span><span style="left:66.6%">8 kg</span></div>
+  </div>
+  <p class="muted small">{T.deuter}</p>
+  <div class="ft-chips"><button type="button" data-set="full" aria-pressed="true">{T.full}</button><button type="button" data-set="quick" aria-pressed="false">{T.quick}</button><button type="button" data-set="none" aria-pressed="false">{T.none}</button></div>
+  <ul data-items>
+    {ITEMS.map((x) => (
+      <li>
+        <input type="checkbox" id={`bag-${x.k}`} data-g={x.g} data-q={x.q ? '' : undefined} data-bagitem={x.k === 'bag' ? '' : undefined} data-n={T.it[x.k][0]} checked />
+        <label for={`bag-${x.k}`}>{T.it[x.k][0]}{T.it[x.k][1] && <small>{T.it[x.k][1]}</small>}</label>
+        {x.o ? <select aria-label={T.it[x.k][0]}>{x.o.map(([g, l]) => <option value={g} selected={g === x.g}>{l}</option>)}</select> : <b>{x.g} g{x.e && ' *'}</b>}
+      </li>
+    ))}
+  </ul>
+  <form data-add><input type="text" maxlength="40" placeholder={T.add} aria-label={T.add} required /><input type="number" min="1" max="20000" placeholder={T.g} aria-label={T.g} required /><button>{T.ok}</button></form>
+  <p class="muted small">{T.est}</p>
+  <button type="button" class="bag-copy" data-copy>{T.copy}</button>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-bag]').forEach((el) => {
+    const t = JSON.parse(el.dataset.t!), q = <E extends HTMLElement>(s: string) => el.querySelector<E>(s)!;
+    const boxes = () => [...el.querySelectorAll<HTMLInputElement>('[data-items] input[type=checkbox]')];
+    const kg = (g: number) => (g / 1000).toFixed(1).replace('.', ',') + ' kg';
+    const grams = (b: HTMLInputElement) => +(b.parentElement!.querySelector('select')?.value ?? b.dataset.g!);
+    const draw = () => {
+      const on = boxes().filter((b) => b.checked), tot = on.reduce((a, b) => a + grams(b), 0);
+      const load = tot - on.filter((b) => 'bagitem' in b.dataset).reduce((a, b) => a + grams(b), 0);
+      q('[data-kg]').textContent = kg(tot);
+      q('[data-load]').textContent = `${t.load}${document.documentElement.lang.startsWith('fr') ? ' ' : ''}: ${kg(load)}`;
+      q('[data-msg]').textContent = t.msg[!load ? 0 : load < 4000 ? 1 : load <= 8000 ? 2 : 3];
+      q('[data-bar]').style.width = Math.min(100, load / 120) + '%';
+      const base = boxes().filter((b) => !('own' in b.dataset)), own = boxes().length > base.length;
+      const is = { full: !own && base.every((b) => b.checked), quick: !own && base.every((b) => b.checked === 'q' in b.dataset), none: !on.length };
+      el.querySelectorAll<HTMLElement>('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(is[b.dataset.set as 'full'])));
+      return { on, tot };
+    };
+    el.addEventListener('change', (e) => { const b = e.target as HTMLInputElement; if (b.dataset && 'own' in b.dataset) b.closest('li')!.remove(); else if (b.tagName === 'SELECT') b.parentElement!.querySelector('input')!.checked = true; draw(); });
+    el.addEventListener('click', async (e) => {
+      const b = (e.target as Element).closest<HTMLElement>('[data-set],[data-copy]');
+      if (!b) return;
+      if (b.dataset.set) { boxes().forEach((x) => { if ('own' in x.dataset) x.closest('li')!.remove(); else x.checked = b.dataset.set === 'full' || (b.dataset.set === 'quick' && 'q' in x.dataset); }); draw(); return; }
+      const { on, tot } = draw();
+      try { await navigator.clipboard.writeText([t.title, ...on.map((x) => `- ${x.dataset.n}: ${grams(x)} g`), `${t.total}: ${kg(tot)}`].join('\n')); b.textContent = t.done; } catch { b.textContent = t.fail; }
+      setTimeout(() => { b.textContent = t.copy; }, 2500);
+    });
+    const form = q<HTMLFormElement>('[data-add]'); let i = 0;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const [n, g] = [...form.querySelectorAll('input')], name = n.value.trim(), w = Math.round(+g.value);
+      if (!name || !(w > 0)) return;
+      const li = document.createElement('li'), box = document.createElement('input'), lab = document.createElement('label'), sm = document.createElement('small'), b = document.createElement('b');
+      box.type = 'checkbox'; box.checked = true; box.id = `bag-own-${i++}`; box.dataset.g = String(w); box.dataset.own = ''; box.dataset.n = name;
+      lab.htmlFor = box.id; lab.textContent = name; sm.textContent = t.rm; lab.append(sm); b.textContent = `${w} g`; li.append(box, lab, b); q('[data-items]').append(li);
+      form.reset(); n.focus(); draw();
+    });
+    draw();
+  });
+</script>
+
+<style is:global>
+  .bag { border: 2px solid var(--ink); border-radius: var(--radius); padding: 20px 22px; margin: 28px 0; line-height: 1.5; }
+  .bag :focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; }
+  .bag-h { font: 800 1.35rem/1.2 var(--heading); margin: 0 0 12px; }
+  .bag-sum { background: var(--bg-soft); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; position: sticky; top: 72px; z-index: 2; }
+  .bag-sum strong { font: 800 2.6rem/1.1 var(--heading); display: block; } .bag-sum p { margin: 4px 0 0; } .bag-load { font-weight: 700; font-size: 0.93rem; }
+  .bag-bar { position: relative; height: 16px; background: #ddd8cf; border-radius: 4px; margin: 8px 0 20px; }
+  .bag-bar i { position: absolute; inset: 0 auto 0 0; background: var(--accent); border-radius: 4px; transition: width 0.2s; }
+  .bag-bar span { position: absolute; top: 0; height: 20px; border-left: 2px solid var(--ink); padding: 18px 0 0 4px; font-size: 0.82rem; white-space: nowrap; }
+  .bag button { font: inherit; cursor: pointer; }
+  .bag .ft-chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 6px 0 14px; }
+  .bag .ft-chips button { min-height: 42px; padding: 6px 13px; border: 1.5px solid #a9a49b; border-radius: 7px; background: #fff; font-weight: 600; font-size: 0.93rem; color: var(--ink); }
+  .bag .ft-chips button[aria-pressed='true'], .bag-copy, .bag form button { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .bag ul { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+  .bag li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; border-bottom: 1px solid var(--line); margin: 0; }
+  .bag li input { width: 24px; height: 24px; accent-color: var(--accent); margin: 0; } .bag label { padding: 9px 0; cursor: pointer; } .bag small { display: block; color: var(--muted); font-size: 0.85rem; } .bag li b { white-space: nowrap; }
+  .bag select { font-size: 16px; min-height: 42px; padding: 5px 8px; border: 1.5px solid #8d887f; border-radius: 8px; background: #fff; margin: 4px 0; max-width: 170px; }
+  .bag form { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; } .bag form input { font-size: 16px; min-height: 46px; padding: 8px 12px; border: 1.5px solid #8d887f; border-radius: 8px; flex: 1 1 170px; min-width: 0; } .bag form input[type='number'] { flex: 0 1 120px; }
+  .bag form button, .bag-copy { border: 0; border-radius: 8px; padding: 10px 18px; font-weight: 700; min-height: 46px; }
+  @media (max-width: 600px) { .bag { padding: 16px; } .bag-sum { position: static; } }
+</style>
