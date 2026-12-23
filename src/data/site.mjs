@@ -12,6 +12,12 @@ export const LANGUAGE_NAMES = { de: 'Deutsch', fr: 'Français', it: 'Italiano' }
 /** The 4 theme hubs (silos). Every guide belongs to exactly one theme. */
 export const THEMES = [
   {
+    key: 'prep',
+    slug: { de: 'vorsorge', fr: 'preparation', it: 'preparazione' },
+    title: { de: 'Vorsorge & Sicherheit', fr: 'Préparation et sécurité', it: 'Preparazione e sicurezza' },
+    icon: 'shield',
+  },
+  {
     key: 'winter',
     slug: { de: 'winter', fr: 'hiver', it: 'inverno' },
     title: { de: 'Winter & Schnee', fr: 'Hiver et neige', it: 'Inverno e neve' },
@@ -28,12 +34,6 @@ export const THEMES = [
     slug: { de: 'camping-biwak', fr: 'camping-bivouac', it: 'campeggio-bivacco' },
     title: { de: 'Camping & Biwak', fr: 'Camping et bivouac', it: 'Campeggio e bivacco' },
     icon: 'tent',
-  },
-  {
-    key: 'prep',
-    slug: { de: 'vorsorge', fr: 'preparation', it: 'preparazione' },
-    title: { de: 'Vorsorge & Sicherheit', fr: 'Préparation et sécurité', it: 'Preparazione e sicurezza' },
-    icon: 'shield',
   },
   {
     key: 'destinations',

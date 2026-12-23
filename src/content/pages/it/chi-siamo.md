@@ -36,7 +36,7 @@ I prezzi sono **fasce indicative in CHF**, rilevate presso i rivenditori alla da
 
 PrepAlp si finanzia con link di affiliazione: se acquisti tramite uno dei nostri link, il rivenditore ci versa una commissione, senza costi aggiuntivi per te. La commissione non cambia né la selezione né l’ordine dei prodotti. Nessuna marca paga per comparire su PrepAlp. Dettagli nella pagina sui [link di affiliazione](/it/link-affiliati/).
 
-## Sicurezza: consigliamo materiale, non itinerari
+## Sicurezza: solo percorsi segnalati
 
 Per valanghe, alta montagna ed emergenze rimandiamo sempre alle fonti ufficiali: SLF (bollettino valanghe), Club Alpino Svizzero CAS, UPI, UFAE e Rega. Le nostre guide non sostituiscono né una formazione né il parere di un professionista.
 
