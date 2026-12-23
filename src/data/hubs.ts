@@ -10,7 +10,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       description: 'Schneeschuhe, Winterwandern und Skitouren in der Schweiz: Ratgeber, Richtpreise in CHF und die wichtigsten Sicherheitsregeln.',
       intro: [
         'Im Winter bietet die Schweiz Hunderte pink signalisierte Winterwanderwege und Schneeschuhtrails. Hier findest du die Ausrüstung, die du dafür wirklich brauchst, mit Richtpreisen in CHF und Händlern, die in die Schweiz liefern.',
-        'Für alles abseits markierter Routen gilt: zuerst das Lawinenbulletin des SLF lesen und eine Lawinenausbildung machen. Wir empfehlen Material, keine Touren.',
+        'Für alles abseits markierter Routen gilt: zuerst das Lawinenbulletin des SLF lesen und eine Lawinenausbildung machen. Wir stellen nur markierte Routen vor.',
       ],
       planned: ['Winterwandern in der Schweiz: die richtige Ausrüstung', 'Skitouren: Ausrüstung für Einsteiger'],
     },
@@ -19,7 +19,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       description: 'Raquettes, randonnée hivernale et ski de randonnée en Suisse : guides d’achat, prix indicatifs en CHF et règles de sécurité essentielles.',
       intro: [
         'En hiver, la Suisse compte des centaines de sentiers de randonnée hivernale et d’itinéraires raquettes balisés en rose. Vous trouverez ici l’équipement vraiment utile, avec des prix indicatifs en CHF et des marchands qui livrent en Suisse.',
-        'Hors des itinéraires balisés, une règle : consulter le bulletin d’avalanches du SLF et suivre une formation. Nous conseillons du matériel, jamais un itinéraire.',
+        'Hors des itinéraires balisés, une règle : consulter le bulletin d’avalanches du SLF et suivre une formation. Nous ne présentons que des itinéraires balisés.',
       ],
       planned: ['Randonnée hivernale en Suisse : l’équipement indispensable', 'Ski de randonnée : le matériel pour débuter'],
     },
@@ -28,7 +28,7 @@ export const hubs: Record<string, Record<Lang, HubText>> = {
       description: 'Ciaspole, escursioni invernali e sci alpinismo in Svizzera: guide all’acquisto, prezzi indicativi in CHF e regole di sicurezza essenziali.',
       intro: [
         'D’inverno la Svizzera offre centinaia di sentieri invernali e percorsi con le ciaspole segnalati in rosa. Qui trovi l’attrezzatura davvero utile, con prezzi indicativi in CHF e rivenditori che consegnano in Svizzera.',
-        'Fuori dai percorsi segnalati vale una regola: consultare il bollettino valanghe dell’SLF e seguire una formazione. Consigliamo materiale, mai itinerari.',
+        'Fuori dai percorsi segnalati vale una regola: consultare il bollettino valanghe dell’SLF e seguire una formazione. Presentiamo solo percorsi segnalati.',
       ],
       planned: ['Escursioni invernali in Svizzera: l’attrezzatura indispensabile', 'Sci alpinismo: il materiale per iniziare'],
     },

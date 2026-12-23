@@ -36,7 +36,7 @@ Les prix sont des **fourchettes indicatives en CHF**, relevées chez les marchan
 
 PrepAlp se finance par des liens d’affiliation : quand vous achetez par l’un de nos liens, le marchand nous verse une commission, sans coût supplémentaire pour vous. Cette commission ne change ni notre sélection ni l’ordre des produits. Aucune marque ne paie pour apparaître sur PrepAlp. Détails dans notre [page sur les liens d’affiliation](/fr/liens-affilies/).
 
-## Sécurité : nous conseillons du matériel, pas des itinéraires
+## Sécurité : uniquement des itinéraires balisés
 
 Pour les avalanches, la haute montagne et les situations d’urgence, nous renvoyons toujours aux sources officielles : SLF (bulletin d’avalanches), Club Alpin Suisse (CAS), BPA, OFAE et Rega. Nos guides ne remplacent ni une formation ni l’avis d’un professionnel.
 

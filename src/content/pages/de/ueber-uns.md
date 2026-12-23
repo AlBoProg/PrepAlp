@@ -36,7 +36,7 @@ Die Preise sind **Richtpreise in CHF**, erhoben bei den Händlern am Datum, das 
 
 PrepAlp finanziert sich über Affiliate-Links: Kaufst du über einen unserer Links, zahlt uns der Händler eine Provision, für dich ohne Mehrkosten. Diese Provision ändert weder unsere Auswahl noch die Reihenfolge der Produkte. Keine Marke bezahlt dafür, auf PrepAlp zu erscheinen. Details im [Affiliate-Hinweis](/de/affiliate-hinweis/).
 
-## Sicherheit: Wir empfehlen Material, keine Touren
+## Sicherheit: nur markierte Routen
 
 Für Lawinen, Hochtouren und Notfälle verweisen wir immer auf die offiziellen Stellen: SLF (Lawinenbulletin), Schweizer Alpen-Club SAC, BFU, BWL und Rega. Unsere Ratgeber ersetzen weder eine Ausbildung noch den Rat einer Fachperson.
 

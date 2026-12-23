@@ -63,6 +63,12 @@ if (props.kind === 'hub') {
     crumbs: [homeCrumb, { name: th.title[lang], url: absolute(themeUrl(lang, th.key)) }],
     text,
     list,
+    // Raquettes : le matériel (Hiver) et les cantons (Où aller) se renvoient l’un à l’autre.
+    cross: th.key === 'winter'
+      ? guides.filter((g) => g.data.lang === lang && g.data.theme === 'destinations')
+      : th.key === 'destinations'
+        ? guides.filter((g) => g.data.lang === lang && g.data.key === 'snowshoes')
+        : [],
     noindex: list.length === 0, // thin hub: kept out of the index until it has guides
   };
 } else if (props.kind === 'page') {
@@ -161,6 +167,12 @@ if (props.kind === 'hub') {
             <ul class="planned">{view.text.planned.map((x: string) => <li>{x}</li>)}</ul>
           )}
         </section>
+        {view.cross.length > 0 && (
+          <section aria-labelledby="cross-h">
+            <h2 id="cross-h">{props.themeKey === 'winter' ? s.crossWhere : s.crossGear}</h2>
+            <ul>{view.cross.map((g: Guide) => <li><a href={urlOf(g)}>{g.data.title}</a></li>)}</ul>
+          </section>
+        )}
       </>
     )}
 
@@ -181,6 +193,8 @@ if (props.kind === 'hub') {
           </p>
         </header>
 
+        <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} areas={(areasData.cantons as any)[view.g.data.key]} headings={view.toc} />
+
         <figure class="hero-figure">
           <Image
             class="hero"
@@ -189,13 +203,10 @@ if (props.kind === 'hub') {
             width={1200}
             height={675}
             format="webp"
-            loading="eager"
-            fetchpriority="high"
+            loading="lazy"
           />
           {view.g.data.heroCaption && <figcaption class="hero-caption muted">{view.g.data.heroCaption}</figcaption>}
         </figure>
-
-        <QuickAnswer lang={lang} answer={view.g.data.answer} products={view.g.data.products} areas={(areasData.cantons as any)[view.g.data.key]} headings={view.toc} />
 
         {view.toc.length > 2 && (
           <nav class="toc" aria-label={s.toc}>
