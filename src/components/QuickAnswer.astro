@@ -7,6 +7,8 @@ import { t, swissDate, type Lang } from '../data/ui';
 interface Area {
   name: Record<Lang, string>; start: string; routes: number; selection: boolean; km: number | null;
   length: [number, number]; time: [number | null, number]; network?: { partialDetail?: boolean; kmPlus?: boolean; approx?: boolean };
+  /** Date of the last check for this canton, when it differs from the global one. */
+  checked?: string;
 }
 interface Props { lang: Lang; answer: string; products: string[]; areas?: Area[]; headings?: { slug: string; text: string }[] }
 const { lang, answer, products, areas, headings = [] } = Astro.props;
@@ -67,7 +69,7 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
           })}
         </tbody>
       </table>
-      <p class="table-note muted">{s.areasNote} {swissDate(areasData.checked)}.</p>
+      <p class="table-note muted">{s.areasNote} {swissDate(areas[0].checked ?? areasData.checked)}.</p>
     </div>
   )}
   {areas && items.length > 0 && (

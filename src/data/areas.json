@@ -756,6 +756,606 @@
      "https://www.myswitzerland.com/en-gb/experiences/route/senda-da-luors/"
     ]
    }
+  ],
+  "snowshoe-uri": [
+   {
+    "name": {
+     "de": "Andermatt und Hospental",
+     "fr": "Andermatt et Hospental",
+     "it": "Andermatt e Hospental"
+    },
+    "start": "Andermatt / Hospental",
+    "routes": 2,
+    "selection": false,
+    "km": 7,
+    "length": [
+     3,
+     4
+    ],
+    "time": [
+     95,
+     100
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-875",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-877"
+    ]
+   },
+   {
+    "name": {
+     "de": "Göschenen",
+     "fr": "Göschenen",
+     "it": "Göschenen"
+    },
+    "start": "Göschenen",
+    "routes": 1,
+    "selection": false,
+    "km": 3,
+    "length": [
+     3,
+     3
+    ],
+    "time": [
+     85,
+     85
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-880"
+    ]
+   },
+   {
+    "name": {
+     "de": "Arnisee",
+     "fr": "Arnisee",
+     "it": "Arnisee"
+    },
+    "start": "Intschi",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     7,
+     7
+    ],
+    "time": [
+     200,
+     200
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-882"
+    ]
+   },
+   {
+    "name": {
+     "de": "Haldi",
+     "fr": "Haldi",
+     "it": "Haldi"
+    },
+    "start": "Schattdorf",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     7,
+     7
+    ],
+    "time": [
+     220,
+     220
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-885"
+    ]
+   },
+   {
+    "name": {
+     "de": "Brüsti",
+     "fr": "Brüsti",
+     "it": "Brüsti"
+    },
+    "start": "Attinghausen",
+    "routes": 1,
+    "selection": false,
+    "km": 4,
+    "length": [
+     4,
+     4
+    ],
+    "time": [
+     145,
+     145
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-886"
+    ]
+   },
+   {
+    "name": {
+     "de": "Eggberge und Ruogig",
+     "fr": "Eggberge et Ruogig",
+     "it": "Eggberge e Ruogig"
+    },
+    "start": "Flüelen",
+    "routes": 1,
+    "selection": false,
+    "km": 5,
+    "length": [
+     5,
+     5
+    ],
+    "time": [
+     180,
+     180
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-895"
+    ]
+   },
+   {
+    "name": {
+     "de": "Gitschenen",
+     "fr": "Gitschenen",
+     "it": "Gitschenen"
+    },
+    "start": "Isenthal, St. Jakob",
+    "routes": 1,
+    "selection": false,
+    "km": 3,
+    "length": [
+     3,
+     3
+    ],
+    "time": [
+     105,
+     105
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-897"
+    ]
+   }
+  ],
+  "snowshoe-schwyz": [
+   {
+    "name": {
+     "de": "Stoos",
+     "fr": "Stoos",
+     "it": "Stoos"
+    },
+    "start": "Schwyz / Morschach",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     7,
+     7
+    ],
+    "time": [
+     205,
+     205
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-820"
+    ]
+   },
+   {
+    "name": {
+     "de": "Rigi",
+     "fr": "Rigi",
+     "it": "Rigi"
+    },
+    "start": "Rigi Kulm / Rigi Scheidegg",
+    "routes": 7,
+    "selection": false,
+    "km": 28.3,
+    "length": [
+     1.5,
+     9.2
+    ],
+    "time": [
+     65,
+     210
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.rigi.ch/erleben/aktivitaeten/schneeschuhlaufen",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-822"
+    ]
+   },
+   {
+    "name": {
+     "de": "Mythen und Ibergeregg",
+     "fr": "Mythen et Ibergeregg",
+     "it": "Mythen e Ibergeregg"
+    },
+    "start": "Ibergeregg / Rotenflue / Brunni",
+    "routes": 10,
+    "selection": true,
+    "km": null,
+    "length": [
+     2,
+     12
+    ],
+    "time": [
+     90,
+     265
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.mythenregion.ch/winter/erlebnisse/schneeschuhtouren/",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-818"
+    ]
+   },
+   {
+    "name": {
+     "de": "Illgau",
+     "fr": "Illgau",
+     "it": "Illgau"
+    },
+    "start": "Ried (Muotathal)",
+    "routes": 3,
+    "selection": false,
+    "km": 19.5,
+    "length": [
+     2.6,
+     10
+    ],
+    "time": [
+     90,
+     290
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.mythenregion.ch/winter/erlebnisse/schneeschuhtouren/",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-819"
+    ]
+   },
+   {
+    "name": {
+     "de": "Sattel-Hochstuckli",
+     "fr": "Sattel-Hochstuckli",
+     "it": "Sattel-Hochstuckli"
+    },
+    "start": "Sattel / Biberegg",
+    "routes": 4,
+    "selection": false,
+    "km": 24.5,
+    "length": [
+     1.5,
+     10
+    ],
+    "time": [
+     90,
+     320
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.sattel-hochstuckli.ch/de/erlebnisse/schneeschuhwandern.html",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-815"
+    ]
+   },
+   {
+    "name": {
+     "de": "Euthal am Sihlsee",
+     "fr": "Euthal, au bord du Sihlsee",
+     "it": "Euthal, sul lago di Sihl"
+    },
+    "start": "Euthal",
+    "routes": 1,
+    "selection": false,
+    "km": 6,
+    "length": [
+     6,
+     6
+    ],
+    "time": [
+     155,
+     155
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-816"
+    ]
+   },
+   {
+    "name": {
+     "de": "Muotathal",
+     "fr": "Muotathal",
+     "it": "Muotathal"
+    },
+    "start": "Muotathal",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     4,
+     4
+    ],
+    "time": [
+     115,
+     115
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-821"
+    ]
+   }
+  ],
+  "snowshoe-obwalden": [
+   {
+    "name": {
+     "de": "Melchsee-Frutt",
+     "fr": "Melchsee-Frutt",
+     "it": "Melchsee-Frutt"
+    },
+    "start": "Stöckalp",
+    "routes": 3,
+    "selection": false,
+    "km": 26,
+    "length": [
+     4,
+     13
+    ],
+    "time": [
+     115,
+     335
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://frutt.ch/entdecken/schneeschuh-touren",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-790",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-791",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-792"
+    ]
+   },
+   {
+    "name": {
+     "de": "Lungern-Schönbüel",
+     "fr": "Lungern-Schönbüel",
+     "it": "Lungern-Schönbüel"
+    },
+    "start": "Lungern",
+    "routes": 2,
+    "selection": true,
+    "km": null,
+    "length": [
+     2.5,
+     8
+    ],
+    "time": [
+     50,
+     275
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://turren.ch/bahn/tarife",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-799"
+    ]
+   },
+   {
+    "name": {
+     "de": "Langis und Glaubenberg",
+     "fr": "Langis et le Glaubenberg",
+     "it": "Langis e Glaubenberg"
+    },
+    "start": "Sarnen",
+    "routes": 2,
+    "selection": false,
+    "km": 14.8,
+    "length": [
+     2.8,
+     12
+    ],
+    "time": [
+     90,
+     340
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.obwalden-tourismus.ch/de/aktivitaeten/winter/schneeschuhlaufen/",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-805"
+    ]
+   },
+   {
+    "name": {
+     "de": "Mörlialp",
+     "fr": "Mörlialp",
+     "it": "Mörlialp"
+    },
+    "start": "Giswil",
+    "routes": 3,
+    "selection": false,
+    "km": 9.2,
+    "length": [
+     1.9,
+     5.1
+    ],
+    "time": [
+     55,
+     120
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.moerlialp.ch/aktivitaeten/schneeschuh-trails/",
+     "https://www.luzern.com/de/tour/alpoglen-trail-moerlialp"
+    ]
+   },
+   {
+    "name": {
+     "de": "Engelberg: Gerschnialp und Trübsee",
+     "fr": "Engelberg : Gerschnialp et Trübsee",
+     "it": "Engelberg: Gerschnialp e Trübsee"
+    },
+    "start": "Engelberg",
+    "routes": 2,
+    "selection": false,
+    "km": 10,
+    "length": [
+     4,
+     6
+    ],
+    "time": [
+     135,
+     165
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.titlis.ch/de/aktivitaeten/schneeschuhlaufen",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-810",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-812"
+    ]
+   },
+   {
+    "name": {
+     "de": "Engelberg: Fürenalp",
+     "fr": "Engelberg : Fürenalp",
+     "it": "Engelberg: Fürenalp"
+    },
+    "start": "Engelberg",
+    "routes": 2,
+    "selection": false,
+    "km": 5.6,
+    "length": [
+     2.1,
+     3.5
+    ],
+    "time": [
+     60,
+     120
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.fuerenalp.ch/de/schneeschuhlaufen",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-811"
+    ]
+   }
+  ],
+  "snowshoe-nidwalden": [
+   {
+    "name": {
+     "de": "Klewenalp und Stockhütte",
+     "fr": "Klewenalp et Stockhütte",
+     "it": "Klewenalp e Stockhütte"
+    },
+    "start": "Beckenried / Emmetten",
+    "routes": 5,
+    "selection": false,
+    "km": 14.7,
+    "length": [
+     2.3,
+     3.7
+    ],
+    "time": [
+     55,
+     98
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.klewenalp.ch/erleben/winter/winterwandern-schneeschuhlaufen",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-850"
+    ]
+   },
+   {
+    "name": {
+     "de": "Wirzweli",
+     "fr": "Wirzweli",
+     "it": "Wirzweli"
+    },
+    "start": "Dallenwil",
+    "routes": 6,
+    "selection": false,
+    "km": 36,
+    "length": [
+     2,
+     14
+    ],
+    "time": [
+     90,
+     300
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.nidwalden.com/fileadmin/Mediendatenbank/Nidwalden/Dokumente/Partner_Broschueren_und_Flyer/Wirzweli_Schneeschuhtrails.pdf"
+    ]
+   },
+   {
+    "name": {
+     "de": "Bannalp",
+     "fr": "Bannalp",
+     "it": "Bannalp"
+    },
+    "start": "Oberrickenbach",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     3,
+     3
+    ],
+    "time": [
+     70,
+     150
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.bannalp.ch/winter/entdecken/schneeschuhlaufen",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-870"
+    ]
+   },
+   {
+    "name": {
+     "de": "Niederbauen",
+     "fr": "Niederbauen",
+     "it": "Niederbauen"
+    },
+    "start": "Emmetten",
+    "routes": 1,
+    "selection": false,
+    "km": 5.5,
+    "length": [
+     5.5,
+     5.5
+    ],
+    "time": [
+     125,
+     125
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://www.nidwalden.com/de/tour/schneeschuhtour-niederbauen-hunds-chopf"
+    ]
+   },
+   {
+    "name": {
+     "de": "Fräkmüntegg",
+     "fr": "Fräkmüntegg",
+     "it": "Fräkmüntegg"
+    },
+    "start": "Kriens (LU)",
+    "routes": 1,
+    "selection": true,
+    "km": null,
+    "length": [
+     3,
+     3
+    ],
+    "time": [
+     95,
+     95
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+     "https://pilatus.ch/aktivitaeten/schneeschuh-wandern",
+     "https://schweizmobil.ch/de/schneeschuhwandern/route-920"
+    ]
+   }
   ]
  }
 }
