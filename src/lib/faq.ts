@@ -51,7 +51,8 @@ export function extractFaq(body: string, maxChars = 600): QA[] {
       flush();
       continue;
     }
-    if (q) buf.push(line);
+    // Table rows make no sense as plain text.
+    if (q && !/^\s*\|/.test(line)) buf.push(line);
   }
   flush();
   return out;

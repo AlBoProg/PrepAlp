@@ -1,0 +1,102 @@
+---
+/** Emergency supply: pick persons and days, get the shopping list with prices. */
+import { stock, WATER, STOCK_CHECKED, type StockKey } from '../lib/stock';
+import { swissDate, type Lang } from '../data/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = {
+  de: {
+    id: 'einkaufsliste', h: 'Deine Einkaufsliste', p: 'Personen', d: 'Tage', sum: '{l} Liter Wasser, {k} kcal Essen (Bedarf: {n} kcal)', w: 'Wasser, 6 × 1,5 l', copy: 'Liste kopieren', done: 'Liste kopiert', fail: 'Kopieren nicht möglich', total: 'Total',
+    note: `Regalpreise bei Migros am ${swissDate(STOCK_CHECKED)}, ohne Aktionen. Alles lässt sich kalt essen. Kalorien gerundet, gerechnet mit 2200 kcal pro Person und Tag.`,
+    n: { oats: 'Haferflocken, 1 kg', rusk: 'Zwieback, 450 g', crisp: 'Knäckebrot, 260 g', chick: 'Kichererbsen, Dose 220 g', beans: 'Rote Bohnen, Dose 310 g', corn: 'Mais, Dose 285 g', tuna: 'Thon, Dose 150 g', milk: 'UHT-Milch, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Apfelmus, 720 g', dried: 'Dörrobst, 200 g', nuts: 'Studentenfutter, 250 g', choc: 'Milchschokolade, 300 g', jam: 'Konfitüre, 450 g', oil: 'Sonnenblumenöl, 500 ml' },
+  },
+  fr: {
+    id: 'liste-de-courses', h: 'Votre liste de courses', p: 'Personnes', d: 'Jours', sum: '{l} litres d’eau, {k} kcal de nourriture (besoin : {n} kcal)', w: 'Eau, 6 × 1,5 l', copy: 'Copier la liste', done: 'Liste copiée', fail: 'Copie impossible', total: 'Total',
+    note: `Prix affichés chez Migros le ${swissDate(STOCK_CHECKED)}, sans les actions. Tout se mange froid. Calories arrondies, sur la base de 2200 kcal par personne et par jour.`,
+    n: { oats: 'Flocons d’avoine, 1 kg', rusk: 'Biscottes, 450 g', crisp: 'Pain croustillant, 260 g', chick: 'Pois chiches, boîte de 220 g', beans: 'Haricots rouges, boîte de 310 g', corn: 'Maïs, boîte de 285 g', tuna: 'Thon, boîte de 150 g', milk: 'Lait UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Compote de pommes, 720 g', dried: 'Fruits secs, 200 g', nuts: 'Noix et raisins secs, 250 g', choc: 'Chocolat au lait, 300 g', jam: 'Confiture, 450 g', oil: 'Huile de tournesol, 500 ml' },
+  },
+  it: {
+    id: 'lista-della-spesa', h: 'La tua lista della spesa', p: 'Persone', d: 'Giorni', sum: '{l} litri d’acqua, {k} kcal di cibo (fabbisogno: {n} kcal)', w: 'Acqua, 6 × 1,5 l', copy: 'Copia la lista', done: 'Lista copiata', fail: 'Copia non riuscita', total: 'Totale',
+    note: `Prezzi esposti da Migros il ${swissDate(STOCK_CHECKED)}, senza azioni. Tutto si può mangiare freddo. Calorie arrotondate, calcolate su 2200 kcal a persona al giorno.`,
+    n: { oats: 'Fiocchi d’avena, 1 kg', rusk: 'Fette biscottate, 450 g', crisp: 'Pane croccante, 260 g', chick: 'Ceci, lattina da 220 g', beans: 'Fagioli rossi, lattina da 310 g', corn: 'Mais, lattina da 285 g', tuna: 'Tonno, lattina da 150 g', milk: 'Latte UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Purea di mele, 720 g', dried: 'Frutta essiccata, 200 g', nuts: 'Noci e uvetta, 250 g', choc: 'Cioccolato al latte, 300 g', jam: 'Marmellata, 450 g', oil: 'Olio di girasole, 500 ml' },
+  },
+}[lang];
+const P = [1, 2, 3, 4, 5, 6], D = [3, 7, 14, 30];
+const start = { p: 1, d: 7 };
+const s = stock(start.p, start.d);
+const chf = (n: number) => n.toFixed(2);
+const big = (n: number) => (lang === 'fr' ? `${Math.round(n)}\u00a0CHF` : `CHF\u00a0${Math.round(n)}`);
+const th = (n: number) => String(n).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+const r100 = (n: number) => Math.round(n / 100) * 100;
+const line = T.sum.replace('{l}', String(s.litres)).replace('{k}', th(r100(s.kcal))).replace('{n}', th(s.need));
+---
+<section class="stock" id={T.id} data-stock data-t={JSON.stringify({ sum: T.sum, w: T.w, h: T.h, p: T.p, d: T.d, copy: T.copy, done: T.done, fail: T.fail, total: T.total, n: T.n, lang })} aria-label={T.h}>
+  <p class="stock-h">{T.h}</p>
+  <div class="stock-pick" role="group" aria-label={T.p}><span>{T.p}</span>{P.map((n) => <button type="button" data-p={n} aria-pressed={String(n === start.p)}>{n}</button>)}</div>
+  <div class="stock-pick" role="group" aria-label={T.d}><span>{T.d}</span>{D.map((n) => <button type="button" data-d={n} aria-pressed={String(n === start.d)}>{n}</button>)}</div>
+  <div class="stock-sum" aria-live="polite"><strong data-total>{big(s.total)}</strong><p data-sum>{line}</p></div>
+  <table>
+    <tbody data-rows>
+      <tr><td>{s.packs} ×</td><td>{T.w}</td><td>{chf(s.packs * WATER.chf)}</td></tr>
+      {s.rows.map((r) => <tr><td>{r.q} ×</td><td>{T.n[r.k as StockKey]}</td><td>{chf(r.q * r.chf)}</td></tr>)}
+    </tbody>
+    <tfoot><tr><td></td><td>{T.total}</td><td data-foot>{chf(s.total)}</td></tr></tfoot>
+  </table>
+  <p class="muted small">{T.note}</p>
+  <button type="button" class="stock-copy" data-copy data-umami-event="copie-liste-provisions">{T.copy}</button>
+</section>
+
+<script>
+  import { stock, WATER, type StockKey } from '../lib/stock';
+  document.querySelectorAll<HTMLElement>('[data-stock]').forEach((el) => {
+    const t = JSON.parse(el.dataset.t!) as { sum: string; w: string; h: string; p: string; d: string; copy: string; done: string; fail: string; total: string; n: Record<StockKey, string>; lang: string };
+    const q = <E extends HTMLElement>(x: string) => el.querySelector<E>(x)!;
+    const th = (n: number) => String(n).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+    let p = 1, d = 7;
+    const list = () => { const s = stock(p, d); return { s, rows: [[s.packs, t.w, s.packs * WATER.chf], ...s.rows.map((r) => [r.q, t.n[r.k], r.q * r.chf])] as [number, string, number][] }; };
+    const draw = () => {
+      const { s, rows } = list();
+      const chf = Math.round(s.total);
+      q('[data-total]').textContent = t.lang === 'fr' ? `${chf}\u00a0CHF` : `CHF\u00a0${chf}`;
+      q('[data-sum]').textContent = t.sum.replace('{l}', String(s.litres)).replace('{k}', th(Math.round(s.kcal / 100) * 100)).replace('{n}', th(s.need));
+      q('[data-foot]').textContent = s.total.toFixed(2);
+      q('[data-rows]').replaceChildren(...rows.map(([n, name, chf]) => {
+        const tr = document.createElement('tr');
+        for (const x of [`${n} ×`, name, chf.toFixed(2)]) { const td = document.createElement('td'); td.textContent = x; tr.append(td); }
+        return tr;
+      }));
+      el.querySelectorAll<HTMLElement>('[data-p]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.p! === p)));
+      el.querySelectorAll<HTMLElement>('[data-d]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.d! === d)));
+    };
+    el.addEventListener('click', async (e) => {
+      const b = (e.target as Element).closest<HTMLElement>('[data-p],[data-d],[data-copy]');
+      if (!b) return;
+      if (b.dataset.p) { p = +b.dataset.p; draw(); return; }
+      if (b.dataset.d) { d = +b.dataset.d; draw(); return; }
+      const { s, rows } = list();
+      const text = [`${t.h} (${t.p}: ${p}, ${t.d}: ${d})`, ...rows.map(([n, name]) => `- ${n} × ${name}`), `${t.total}: CHF ${s.total.toFixed(2)}`, location.href.split('#')[0]].join('\n');
+      try { await navigator.clipboard.writeText(text); b.textContent = t.done; } catch { b.textContent = t.fail; }
+      setTimeout(() => { b.textContent = t.copy; }, 2500);
+    });
+  });
+</script>
+
+<style>
+  .stock { scroll-margin-top: 80px; border: 2px solid var(--ink); border-radius: var(--radius); padding: 20px 22px; margin: 28px 0; line-height: 1.5; }
+  .stock :focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; }
+  .stock-h { font: 800 1.35rem/1.2 var(--heading); margin: 0 0 12px; }
+  .stock-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 9px; }
+  .stock-pick span { font-weight: 600; min-width: 84px; }
+  .stock button { font: inherit; cursor: pointer; }
+  .stock-pick button { min-width: 46px; min-height: 42px; padding: 6px 12px; border: 1.5px solid #a9a49b; border-radius: 7px; background: #fff; font-weight: 600; color: var(--ink); }
+  .stock-pick button[aria-pressed='true'], .stock-copy { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .stock-sum { background: var(--bg-soft); border-radius: 10px; padding: 14px 18px; margin: 14px 0; }
+  .stock-sum strong { font: 800 2.6rem/1.1 var(--heading); display: block; } .stock-sum p { margin: 4px 0 0; font-weight: 600; }
+  .stock table { width: 100%; border-collapse: collapse; margin: 0; display: table; }
+  .stock :global(td) { padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; vertical-align: top; }
+  .stock :global(td:first-child) { width: 54px; white-space: nowrap; font-weight: 700; }
+  .stock :global(td:last-child) { width: 64px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .stock tfoot :global(td) { font-weight: 800; border-bottom: 0; }
+  .stock-copy { border: 0; border-radius: 8px; padding: 10px 18px; font-weight: 700; min-height: 46px; }
+  @media (max-width: 600px) { .stock { padding: 16px; } .stock-pick { gap: 6px; } .stock-pick span { flex-basis: 100%; } .stock-pick button { min-width: 44px; padding: 6px 8px; } }
+</style>

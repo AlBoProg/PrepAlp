@@ -74,18 +74,21 @@
       ]
     },
     {
-      "id": "tsl-325-original-2",
+      "id": "tsl-325-elevation",
       "brand": "TSL",
-      "model": "325 Original 2",
+      "model": "325 Elevation",
       "category": "snowshoes",
       "price": {
-        "min": 130,
-        "max": 150
+        "min": 115,
+        "max": 130
       },
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "specs": {
         "frame": "plastic",
-        "heelLift": true
+        "heelLift": true,
+        "maxLoadKg": 120,
+        "shoeSizes": "39–47",
+        "weightGramsPair": 1800
       },
       "bestFor": {
         "de": "Regelmässige Touren auf markierten Trails",
@@ -93,211 +96,228 @@
         "it": "Uscite regolari su percorsi segnalati"
       },
       "keyPoints": {
-        "de": "Französischer Spezialist, 3 Grössen",
-        "fr": "Spécialiste français, 3 tailles",
-        "it": "Specialista francese, 3 misure"
+        "de": "Kunststoff, Steighilfe, 50–120 kg, Schuhgrösse 39–47, rund 1,8 kg das Paar",
+        "fr": "Plastique, cale de montée, 50 à 120 kg, pointures 39 à 47, environ 1,8 kg la paire",
+        "it": "Plastica, alzatacco, 50–120 kg, scarpe 39–47, circa 1,8 kg al paio"
       },
       "pros": {
         "de": [
-          "Marke, die sich auf Schneeschuhe spezialisiert hat",
-          "In drei Grössen (305, 325, 345) je nach Körpergewicht",
-          "In der Schweiz bei vielen Händlern erhältlich"
+          "Steighilfe für die Aufstiege",
+          "Trägt bis 120 kg, also auch mit schwerem Rucksack",
+          "4,5 von 5 bei 36 Bewertungen auf Amazon.de (24.12.2026)"
         ],
         "fr": [
-          "Marque spécialisée dans la raquette",
-          "Trois tailles (305, 325, 345) selon votre poids",
-          "Facile à trouver chez de nombreux marchands suisses"
+          "Cale de montée pour les pentes",
+          "Porte jusqu’à 120 kg, même avec un sac lourd",
+          "4,5 sur 5 pour 36 avis sur Amazon.de (24.12.2026)"
         ],
         "it": [
-          "Marca specializzata nelle ciaspole",
-          "Tre misure (305, 325, 345) secondo il peso",
-          "Facile da trovare presso molti rivenditori svizzeri"
+          "Alzatacco per le salite",
+          "Regge fino a 120 kg, anche con uno zaino pesante",
+          "4,5 su 5 con 36 recensioni su Amazon.de (24.12.2026)"
         ]
       },
       "cons": {
         "de": [
-          "Kein Metallrahmen: weniger Halt auf vereistem Schnee",
-          "Gewichtsbereich der Grösse vor dem Kauf prüfen"
+          "Kunststoff: auf Eis weniger Halt als ein Metallrahmen",
+          "Erst ab Schuhgrösse 39; die Reihe gibt es auch kleiner (305) und grösser (345)"
         ],
         "fr": [
-          "Pas de cadre métal : moins d’accroche sur neige glacée",
-          "Bien vérifier la plage de poids de la taille avant d’acheter"
+          "Plastique : moins d’accroche sur la glace qu’un cadre en métal",
+          "À partir de la pointure 39 ; la gamme existe aussi en plus petit (305) et plus grand (345)"
         ],
         "it": [
-          "Nessun telaio in metallo: meno presa sulla neve ghiacciata",
-          "Verificare la fascia di peso della misura prima dell’acquisto"
+          "Plastica: sul ghiaccio meno presa di un telaio in metallo",
+          "Dal numero 39 in su; la gamma esiste anche più piccola (305) e più grande (345)"
         ]
       },
-      "consSource": "Spec comparison — to confirm with customer reviews",
+      "consSource": "Amazon.de listing 2026-12-24 (EUR 121.99, weight range, shoe sizes); toppreise.ch: 345 Elevation from CHF 127.85",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0BH2NNY7P",
-          "affiliateUrl": "https://www.amazon.de/dp/B0BH2NNY7P?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
-        },
-        {
-          "merchant": "Manor",
-          "url": "https://www.manor.ch/fr/p/10001306669",
-          "affiliateUrl": null
+          "url": "https://www.amazon.de/dp/B0BF11BWNJ",
+          "affiliateUrl": "https://www.amazon.de/dp/B0BF11BWNJ?tag=prepalp-21"
         }
       ]
     },
     {
-      "id": "msr-evo-trail",
-      "brand": "MSR",
-      "model": "Evo Trail",
-      "category": "snowshoes",
-      "price": {
-        "min": 140,
-        "max": 175
-      },
-      "checked": "2026-12-10",
-      "specs": {
-        "frame": "plastic deck with steel traction rails",
-        "heelLift": true
-      },
-      "bestFor": {
-        "de": "Robustheit und intensive Nutzung",
-        "fr": "Robustesse et usage intensif",
-        "it": "Robustezza e uso intensivo"
-      },
-      "keyPoints": {
-        "de": "Einteiliges Kunststoffdeck, Stahlschienen",
-        "fr": "Plateau plastique monobloc, rails en acier",
-        "it": "Piastra in plastica monoblocco, binari in acciaio"
-      },
-      "pros": {
-        "de": [
-          "Sehr robuste, einfache Bauweise",
-          "Stahlschienen für guten Halt",
-          "Mit «Evo Tails» verlängerbar für Tiefschnee (Zubehör)"
-        ],
-        "fr": [
-          "Construction très robuste et simple",
-          "Rails en acier pour une bonne accroche",
-          "Rallonges « Evo Tails » en option pour la poudreuse"
-        ],
-        "it": [
-          "Costruzione molto robusta e semplice",
-          "Binari in acciaio per una buona presa",
-          "Prolunghe «Evo Tails» opzionali per la neve fresca"
-        ]
-      },
-      "cons": {
-        "de": [
-          "Nur bis 80 kg Körpergewicht (mit Gepäck)",
-          "Für Tiefschnee braucht es die Verlängerungen (Zusatzkosten)"
-        ],
-        "fr": [
-          "Jusqu’à 80 kg seulement (chargement compris)",
-          "Rallonges à acheter en plus pour la neige profonde"
-        ],
-        "it": [
-          "Solo fino a 80 kg (zaino compreso)",
-          "Prolunghe da acquistare a parte per la neve profonda"
-        ]
-      },
-      "consSource": "Specs Bergzeit (Steighilfe vorhanden, max. 80 kg) — mit Kundenmeinungen zu bestätigen",
-      "offers": [
-        {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0BHW7RWLG",
-          "affiliateUrl": "https://www.amazon.de/dp/B0BHW7RWLG?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
-        },
-        {
-          "merchant": "Galaxus",
-          "url": "https://www.galaxus.ch/en/s3/product/msr-evo-trail-22-snowshoes-21628355",
-          "affiliateUrl": null
-        }
-      ]
-    },
-    {
-      "id": "tsl-symbioz-access",
+      "id": "tsl-smart",
       "brand": "TSL",
-      "model": "Symbioz Access",
+      "model": "Smart",
       "category": "snowshoes",
       "price": {
-        "min": 210,
-        "max": 240
+        "min": 173,
+        "max": 173
       },
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "specs": {
-        "frame": "flexible plastic (Hyperflex)",
-        "heelLift": true,
-        "weightGramsPairM": 1820,
-        "maxLoadKg": {
-          "S": 80,
-          "M": 120,
-          "L": 140
-        }
+        "frame": "mini deck, 10 steel spikes, BOA",
+        "weightGramsEach": {
+          "S": 385,
+          "M": 475,
+          "L": 565
+        },
+        "userKg": "15–140"
       },
       "bestFor": {
-        "de": "Komfort und natürliches Abrollen",
-        "fr": "Confort et déroulé du pied naturel",
-        "it": "Comfort e rullata naturale del piede"
+        "de": "Gespurte Wege und harter Schnee",
+        "fr": "Chemins tassés et neige dure",
+        "it": "Sentieri battuti e neve dura"
       },
       "keyPoints": {
-        "de": "Flexibler Rahmen, Ratschenbindung, bis 140 kg",
-        "fr": "Cadre flexible, fixation à cliquet, jusqu’à 140 kg",
-        "it": "Telaio flessibile, attacco a cricchetto, fino a 140 kg"
+        "de": "Halb Schneeschuh, halb Wanderspikes: 10 Stahlspitzen, BOA-Verschluss, 385–565 g pro Stück",
+        "fr": "Entre raquette et crampons : 10 pointes en acier, serrage BOA, 385 à 565 g pièce",
+        "it": "A metà tra ciaspola e ramponcini: 10 punte in acciaio, chiusura BOA, 385–565 g l’una"
       },
       "pros": {
         "de": [
-          "Flexibler Rahmen passt sich dem Gelände an",
-          "Schnelle Ratschenbindung mit gespeicherter Schuhgrösse",
-          "Drei Grössen: bis 80, 120 oder 140 kg"
+          "Klein und leicht: du gehst fast wie ohne",
+          "Drehverschluss BOA, schnell angezogen",
+          "Drei Grössen nach Schuhgrösse, 15 bis 140 kg"
         ],
         "fr": [
-          "Cadre flexible qui épouse le terrain",
-          "Fixation à cliquet rapide, pointure mémorisée",
-          "Trois tailles : jusqu’à 80, 120 ou 140 kg"
+          "Petite et légère : on marche presque comme sans",
+          "Serrage à molette BOA, vite chaussée",
+          "Trois tailles selon la pointure, de 15 à 140 kg"
         ],
         "it": [
-          "Telaio flessibile che si adatta al terreno",
-          "Attacco a cricchetto rapido, misura memorizzata",
-          "Tre misure: fino a 80, 120 o 140 kg"
+          "Piccola e leggera: si cammina quasi come senza",
+          "Chiusura a rotella BOA, si calza in fretta",
+          "Tre misure secondo il numero di scarpa, da 15 a 140 kg"
         ]
       },
       "cons": {
         "de": [
-          "Deutlich teurer als die Einsteigermodelle",
-          "Laut einer Kundenbewertung eher wenig Auftrieb in tiefem, unverspurtem Schnee"
+          "Kleine Fläche: im Pulverschnee sinkst du ein",
+          "TSL gibt keine Steighilfe an"
         ],
         "fr": [
-          "Nettement plus chère que les modèles d’entrée de gamme",
-          "Selon un avis client, portance un peu juste en neige profonde non tracée"
+          "Petite surface : elle s’enfonce dans la poudreuse",
+          "TSL n’annonce pas de cale de montée"
         ],
         "it": [
-          "Decisamente più cara dei modelli entry level",
-          "Secondo una recensione, galleggiamento limitato nella neve profonda non battuta"
+          "Superficie piccola: nella neve fresca affonda",
+          "TSL non indica un alzatacco"
         ]
       },
-      "consSource": "Bergfreunde.ch: 2 reviews (5/5), one mentions limited flotation in deep untracked snow",
+      "consSource": "TSL product page + Gigasport.ch listing, 2026-12-24 (CHF 172.90–173.90)",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B07DPF9NRS",
-          "affiliateUrl": "https://www.amazon.de/dp/B07DPF9NRS?tag=prepalp-21"
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/tsl-schneeschuhe-smart-m-blau-7840404.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Ftsl-schneeschuhe-smart-m-blau-7840404.html",
+          "variant": {
+            "de": "M, Schuhgrösse 40–45",
+            "fr": "M, pointures 40–45",
+            "it": "M, scarpe 40–45"
+          }
         },
         {
           "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+          "url": "https://www.gigasport.ch/tsl-schneeschuhe-smart-s-rot-7840403.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Ftsl-schneeschuhe-smart-s-rot-7840403.html",
+          "variant": {
+            "de": "S, Schuhgrösse 35–41",
+            "fr": "S, pointures 35–41",
+            "it": "S, scarpe 35–41"
+          }
         },
         {
-          "merchant": "Bergfreunde",
-          "url": "https://www.berg-freunde.ch/tsl-symbioz-access-schneeschuhe/",
-          "affiliateUrl": null
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/tsl-schneeschuhe-smart-l-gruen-7840405.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Ftsl-schneeschuhe-smart-l-gruen-7840405.html",
+          "variant": {
+            "de": "L, Schuhgrösse 44–50",
+            "fr": "L, pointures 44–50",
+            "it": "L, scarpe 44–50"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tubbs-flex-rdg",
+      "brand": "Tubbs",
+      "model": "Flex RDG",
+      "category": "snowshoes",
+      "price": {
+        "min": 230,
+        "max": 230
+      },
+      "checked": "2026-12-24",
+      "specs": {
+        "frame": "plastic deck, 3D side rails, BOA",
+        "heelLift": true,
+        "maxLoadKg": {
+          "22": 70,
+          "24": 90
+        },
+        "weightGramsPair": {
+          "22": 1570,
+          "24": 1750
+        }
+      },
+      "bestFor": {
+        "de": "Hügelige Touren, einfache Bindung",
+        "fr": "Sorties vallonnées, fixation simple",
+        "it": "Uscite collinari, attacco semplice"
+      },
+      "keyPoints": {
+        "de": "BOA-Bindung, Steighilfe, geformte Seitenschienen, 1,57–1,75 kg das Paar",
+        "fr": "Fixation BOA, cale de montée, rails latéraux sculptés, 1,57 à 1,75 kg la paire",
+        "it": "Attacco BOA, alzatacco, binari laterali sagomati, 1,57–1,75 kg al paio"
+      },
+      "pros": {
+        "de": [
+          "Bindung mit einem einzigen Drehrad",
+          "Steighilfe und Seitenschienen, die beim Queren greifen",
+          "In der Schweiz direkt bei Gigasport"
+        ],
+        "fr": [
+          "Fixation à une seule molette",
+          "Cale de montée et rails latéraux qui accrochent en dévers",
+          "Vendue directement en Suisse par Gigasport"
+        ],
+        "it": [
+          "Attacco con una sola rotella",
+          "Alzatacco e binari laterali che tengono nei traversi",
+          "Venduta direttamente in Svizzera da Gigasport"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Bis 90 kg (Grösse 24), die 22 nur bis 70 kg",
+          "Für mässig steiles Gelände gebaut, nicht für Steilhänge"
+        ],
+        "fr": [
+          "Jusqu’à 90 kg (taille 24), la 22 seulement 70 kg",
+          "Faite pour un terrain modéré, pas pour les pentes raides"
+        ],
+        "it": [
+          "Fino a 90 kg (misura 24), la 22 solo 70 kg",
+          "Pensata per terreno moderato, non per i pendii ripidi"
+        ]
+      },
+      "consSource": "Gigasport.ch product pages (specs, CHF 229.90), 2026-12-24",
+      "offers": [
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/tubbs-herren-schneeschuhe-flex-rdg-24-schwarz-7493083.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Ftubbs-herren-schneeschuhe-flex-rdg-24-schwarz-7493083.html",
+          "variant": {
+            "de": "Grösse 24, bis 90 kg",
+            "fr": "taille 24, jusqu’à 90 kg",
+            "it": "misura 24, fino a 90 kg"
+          }
+        },
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/tubbs-unisex-schneeschuhe-flex-rdg-22-keine-farbe-7493074.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Ftubbs-unisex-schneeschuhe-flex-rdg-22-keine-farbe-7493074.html",
+          "variant": {
+            "de": "Grösse 22, bis 70 kg",
+            "fr": "taille 22, jusqu’à 70 kg",
+            "it": "misura 22, fino a 70 kg"
+          }
         }
       ]
     },
@@ -310,7 +330,7 @@
         "min": 265,
         "max": 335
       },
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "specs": {
         "frame": "aluminium, 360° traction",
         "heelLift": true
@@ -360,13 +380,8 @@
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B07W4SBFB2",
-          "affiliateUrl": "https://www.amazon.de/dp/B07W4SBFB2?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-wintersport-skitouren-schuhe-schneeschuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-wintersport-skitouren-schuhe-schneeschuhe%2F"
+          "url": "https://www.amazon.de/dp/B07W4DNN9R",
+          "affiliateUrl": "https://www.amazon.de/dp/B07W4DNN9R?tag=prepalp-21"
         },
         {
           "merchant": "Galaxus",
@@ -376,15 +391,15 @@
       ]
     },
     {
-      "id": "albrecht-dr-114",
+      "id": "albrecht-dr-113",
       "brand": "Albrecht",
-      "model": "DR 114",
+      "model": "DR 113",
       "category": "radio",
       "price": {
-        "min": 70,
-        "max": 80
+        "min": 78,
+        "max": 90
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "specs": {
         "dab": true,
         "fm": true,
@@ -392,9 +407,9 @@
         "solar": true,
         "powerbank": true,
         "bluetooth": true,
-        "battery": "5000 mAh Li-Ion",
-        "ip": "IPX5",
-        "weightGrams": 810
+        "battery": "4000 mAh Li-Ion 21700 (wechselbar), 3×AAA als Reserve",
+        "ip": "IPX3",
+        "weightGrams": 560
       },
       "bestFor": {
         "de": "Die meisten Haushalte",
@@ -402,51 +417,51 @@
         "it": "La maggior parte delle famiglie"
       },
       "keyPoints": {
-        "de": "DAB+/UKW, 5000 mAh, Kurbel, Solar, Lampe 80 Lumen, IPX5",
-        "fr": "DAB+/FM, 5000 mAh, manivelle, solaire, lampe 80 lumens, IPX5",
-        "it": "DAB+/FM, 5000 mAh, manovella, solare, lampada 80 lumen, IPX5"
+        "de": "DAB+/UKW, Akku 4000 mAh zum Wechseln, 3 AAA als Reserve, Kurbel, Solar, 560 g",
+        "fr": "DAB+/FM, batterie de 4000 mAh remplaçable, 3 piles AAA en secours, manivelle, solaire, 560 g",
+        "it": "DAB+/FM, batteria da 4000 mAh sostituibile, 3 pile AAA di riserva, manovella, solare, 560 g"
       },
       "pros": {
         "de": [
-          "Platz 1 von 4 mobilen DAB+-Radios bei «Computer Bild» 4/2026 (gut, 2,2)",
-          "Akku mit 5000 mAh, lädt das Handy über USB",
-          "Campinglampe, Taschenlampe und SOS-Alarm eingebaut"
+          "Akku lässt sich tauschen, und drei AAA-Batterien springen ein, wenn er leer ist",
+          "Kurbel, Solar und USB-C; lädt auch das Handy",
+          "Lampe mit 240 Lumen, Leselicht und SOS-Signal"
         ],
         "fr": [
-          "1re sur 4 radios DAB+ portables dans le test « Computer Bild » 4/2026 (bien, 2,2)",
-          "Batterie de 5000 mAh, recharge le téléphone par USB",
-          "Lampe de camping, lampe torche et alarme SOS intégrées"
+          "La batterie se remplace, et trois piles AAA prennent le relais quand elle est vide",
+          "Manivelle, solaire et USB-C ; recharge aussi le téléphone",
+          "Lampe de 240 lumens, liseuse et signal SOS"
         ],
         "it": [
-          "1ª su 4 radio DAB+ portatili nel test «Computer Bild» 4/2026 (buono, 2,2)",
-          "Batteria da 5000 mAh, ricarica il telefono via USB",
-          "Lampada da campeggio, torcia e allarme SOS integrati"
+          "La batteria si può sostituire, e tre pile AAA subentrano quando è scarica",
+          "Manovella, solare e USB-C; ricarica anche il telefono",
+          "Torcia da 240 lumen, luce di lettura e segnale SOS"
         ]
       },
       "cons": {
         "de": [
-          "Wenig Bass, kleine Tasten und kleines Display (laut Test)",
-          "Mit 810 g eher für die Notfallkiste als für den Rucksack"
+          "Noch kein unabhängiger Test, kaum Bewertungen (Stand 24.12.2026)",
+          "Nur gegen Sprühwasser geschützt (IPX3)"
         ],
         "fr": [
-          "Peu de basses, petites touches et petit écran (selon le test)",
-          "Avec 810 g, plutôt pour la caisse d’urgence que pour le sac à dos"
+          "Pas encore de test indépendant, presque pas d’avis (état au 24.12.2026)",
+          "Protégée contre la pluie seulement (IPX3)"
         ],
         "it": [
-          "Pochi bassi, tasti e display piccoli (secondo il test)",
-          "Con 810 g, più adatta alla cassa d’emergenza che allo zaino"
+          "Finora nessun test indipendente, quasi nessuna recensione (stato al 24.12.2026)",
+          "Protetta solo dalla pioggia (IPX3)"
         ]
       },
-      "consSource": "Computer Bild 4/2026 (via testsieger.de); Albrecht data sheet 27912; price Digitec CHF 78.90 on 2026-12-23",
+      "consSource": "Alan Electronics product page DR 113 + Amazon.de listing; toppreise.ch: 4 Swiss offers CHF 77.90–84.90, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0BMLTMMP4",
-          "affiliateUrl": "https://www.amazon.de/dp/B0BMLTMMP4?tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B0HTC1F1NZ",
+          "affiliateUrl": "https://www.amazon.de/dp/B0HTC1F1NZ?tag=prepalp-21"
         },
         {
           "merchant": "Digitec",
-          "url": "https://www.digitec.ch/de/s1/product/albrecht-dr-114-dab-fm-bluetooth-radio-23802090",
+          "url": "https://www.digitec.ch/de/s1/product/albrecht-dr-113-dab-fm-bluetooth-radio-79632770",
           "affiliateUrl": null
         }
       ]
@@ -460,7 +475,7 @@
         "min": 115,
         "max": 125
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "specs": {
         "dab": true,
         "fm": true,
@@ -528,10 +543,10 @@
       "model": "MMR-99 DAB",
       "category": "radio",
       "price": {
-        "min": 142,
-        "max": 160
+        "min": 131,
+        "max": 150
       },
-      "checked": "2026-12-21",
+      "checked": "2026-12-24",
       "specs": {
         "dab": true,
         "fm": true,
@@ -586,12 +601,12 @@
           "Batteria più piccola (2600 mAh) di Albrecht e ROCAM"
         ]
       },
-      "consSource": "Notice Sangean MMR-99 DAB (batterie intégrée 2600 mAh, IP55) ; prix Galaxus + MediaMarkt CH relevés le 21.12.2026",
+      "consSource": "Notice Sangean MMR-99 DAB (batterie intégrée 2600 mAh, IP55) ; toppreise.ch CHF 131.40–149.60 et Amazon.de EUR 152.58 relevés le 24.12.2026",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B09SZ9XSQS",
-          "affiliateUrl": "https://www.amazon.de/dp/B09SZ9XSQS?tag=prepalp-21"
+          "url": "https://www.amazon.de/dp/B09SZB8Y4R",
+          "affiliateUrl": "https://www.amazon.de/dp/B09SZB8Y4R?tag=prepalp-21"
         }
       ]
     },
@@ -604,7 +619,7 @@
         "min": 65,
         "max": 75
       },
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "specs": {
         "dab": true,
         "fm": true,
@@ -613,33 +628,35 @@
         "powerbank": true,
         "bluetooth": true,
         "battery": "12000 mAh",
-        "display": "Farbdisplay"
+        "display": "Farbdisplay",
+        "ip": "IPX6",
+        "weightGrams": 700
       },
       "bestFor": {
-        "de": "Handy mehrmals laden",
-        "fr": "Recharger plusieurs fois le téléphone",
-        "it": "Ricaricare più volte il telefono"
+        "de": "Kleines Budget, Handy laden",
+        "fr": "Petit budget, recharger le téléphone",
+        "it": "Piccolo budget, ricaricare il telefono"
       },
       "keyPoints": {
-        "de": "12000 mAh, DAB+/UKW, Solar, Kurbel, Powerbank, Farbdisplay",
-        "fr": "12000 mAh, DAB+/FM, solaire, manivelle, powerbank, écran couleur",
-        "it": "12000 mAh, DAB+/FM, solare, manovella, powerbank, display a colori"
+        "de": "12000 mAh, DAB+/UKW, Kurbel, Solar, Fach für AAA-Batterien, IPX6, Farbdisplay",
+        "fr": "12000 mAh, DAB+/FM, manivelle, solaire, logement pour piles AAA, IPX6, écran couleur",
+        "it": "12000 mAh, DAB+/FM, manovella, solare, vano per pile AAA, IPX6, display a colori"
       },
       "pros": {
         "de": [
           "Sehr grosser 12000-mAh-Akku, lädt auch das Handy",
-          "DAB+, UKW und Bluetooth in einem Gerät",
-          "Solar, Kurbel und USB-C kombiniert"
+          "Fach für AAA-Batterien, gegen starkes Strahlwasser geschützt (IPX6)",
+          "4,6 von 5 bei 1301 Bewertungen auf Amazon.de (24.12.2026)"
         ],
         "fr": [
-          "Très grosse batterie 12000 mAh, recharge aussi le téléphone",
-          "DAB+, FM et Bluetooth dans un seul appareil",
-          "Solaire, manivelle et USB-C combinés"
+          "Très grosse batterie de 12000 mAh, recharge aussi le téléphone",
+          "Logement pour piles AAA, résiste aux forts jets d’eau (IPX6)",
+          "4,6 sur 5 pour 1301 avis sur Amazon.de (24.12.2026)"
         ],
         "it": [
-          "Batteria molto grande 12000 mAh, ricarica anche il telefono",
-          "DAB+, FM e Bluetooth in un solo apparecchio",
-          "Solare, manovella e USB-C combinati"
+          "Batteria molto grande da 12000 mAh, ricarica anche il telefono",
+          "Vano per pile AAA, resiste ai forti getti d’acqua (IPX6)",
+          "4,6 su 5 con 1301 recensioni su Amazon.de (24.12.2026)"
         ]
       },
       "cons": {
@@ -656,7 +673,7 @@
           "Batteria integrata, non sostituibile"
         ]
       },
-      "consSource": "Spec comparison + press coverage (t-online, inside-digital, iphone-ticker), Dec 2026; price Amazon.de EUR 69.99 on 2026-12-23",
+      "consSource": "Amazon.de listing 2026-12-24 (EUR 69.99, 700 g, IPX6, AAA); press coverage (t-online, inside-digital, iphone-ticker), Dec 2026",
       "offers": [
         {
           "merchant": "Amazon",
@@ -1572,17 +1589,17 @@
     {
       "id": "msr-hubba-hubba-2",
       "brand": "MSR",
-      "model": "Hubba Hubba 2",
+      "model": "Hubba Hubba LT 2",
       "category": "camping-tent",
       "price": {
-        "min": 480,
-        "max": 560
+        "min": 390,
+        "max": 480
       },
       "checked": "2026-12-24",
       "specs": {
         "places": "2",
         "saisons": "3",
-        "poids": "~1.7 kg"
+        "poids": "~1.4–1.5 kg"
       },
       "bestFor": {
         "de": "Die Referenz für zwei Personen",
@@ -1596,19 +1613,19 @@
       },
       "pros": {
         "de": [
-          "Sehr gutes Verhältnis Gewicht/Platz",
-          "Schneller Aufbau",
-          "Zuverlässig bei Wind und Regen"
+          "Sehr gutes Verhältnis von Gewicht und Platz",
+          "Zwei Türen, fast senkrechte Wände",
+          "Schnell aufgebaut"
         ],
         "fr": [
-          "Très bon rapport poids/espace",
-          "Montage rapide",
-          "Fiable sous vent et pluie"
+          "Très bon rapport entre poids et espace",
+          "Deux portes, des parois presque droites",
+          "Montage rapide"
         ],
         "it": [
-          "Ottimo rapporto peso/spazio",
-          "Montaggio rapido",
-          "Affidabile con vento e pioggia"
+          "Ottimo rapporto tra peso e spazio",
+          "Due porte, pareti quasi verticali",
+          "Montaggio rapido"
         ]
       },
       "cons": {
@@ -1628,17 +1645,12 @@
           "Telo esterno di soli 1200 mm"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "MSR/SectionHiker specs; toppreise.ch from CHF 387, Amazon.de EUR 447.45, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B00R501DW2",
-          "affiliateUrl": "https://www.amazon.de/dp/B00R501DW2?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
+          "url": "https://www.amazon.de/dp/B0GFXPDN4J",
+          "affiliateUrl": "https://www.amazon.de/dp/B0GFXPDN4J?tag=prepalp-21"
         }
       ]
     },
@@ -1648,19 +1660,19 @@
       "model": "Cloud Up 2",
       "category": "camping-tent",
       "price": {
-        "min": 90,
-        "max": 140
+        "min": 150,
+        "max": 220
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "places": "2",
         "saisons": "3",
         "poids": "~1.8 kg"
       },
       "bestFor": {
-        "de": "Der günstige Einstieg",
-        "fr": "L'entrée de gamme abordable",
-        "it": "L'entrata di gamma economica"
+        "de": "Leicht unterwegs, kleines Budget",
+        "fr": "Voyager léger à petit prix",
+        "it": "Leggeri con poca spesa"
       },
       "keyPoints": {
         "de": "Leichtes 2-Personen-Zelt zum kleinen Preis",
@@ -1669,18 +1681,18 @@
       },
       "pros": {
         "de": [
-          "Sehr günstig",
-          "Leicht und kompakt",
+          "Leicht für den Preis",
+          "Kompakt verpackt",
           "Guter Einstieg ins Trekking"
         ],
         "fr": [
-          "Très abordable",
-          "Légère et compacte",
+          "Légère pour son prix",
+          "Compacte une fois pliée",
           "Bonne entrée dans le trek"
         ],
         "it": [
-          "Molto economica",
-          "Leggera e compatta",
+          "Leggera per quello che costa",
+          "Compatta da chiusa",
           "Buon inizio nel trekking"
         ]
       },
@@ -1698,87 +1710,209 @@
           "Interno giusto per due"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Naturehike + CleverHiker; Amazon.de EUR 159.99, toppreise.ch CHF 218–257, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
           "url": "https://www.amazon.de/dp/B0BXLHK9RD",
           "affiliateUrl": "https://www.amazon.de/dp/B0BXLHK9RD?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
         }
       ]
     },
     {
-      "id": "vaude-space-seamless-3p",
-      "brand": "Vaude",
-      "model": "Space Seamless 3P",
+      "id": "robens-aster-3-pro",
+      "brand": "Robens",
+      "model": "Aster 3 Pro",
       "category": "camping-tent",
       "price": {
-        "min": 400,
-        "max": 500
+        "min": 193,
+        "max": 193
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "places": "3",
         "saisons": "3",
-        "poids": "~3 kg"
+        "poids": "2.9 kg",
+        "wassersaeule": "4000/6000 mm"
       },
       "bestFor": {
-        "de": "Mehr Platz, für Familie oder Komfort",
-        "fr": "Plus d'espace, famille ou confort",
-        "it": "Più spazio, famiglia o comfort"
+        "de": "Zu zweit mit Gepäck, oder zu dritt",
+        "fr": "À deux avec les sacs, ou à trois",
+        "it": "In due con gli zaini, o in tre"
       },
       "keyPoints": {
-        "de": "Geräumiges 3-Personen-Zelt, nachhaltig produziert",
-        "fr": "Tente 3 places spacieuse, éco-conçue",
-        "it": "Tenda 3 posti spaziosa, eco-progettata"
+        "de": "3 Plätze, 2 Eingänge, Aussenzelt 4000 mm, Boden 6000 mm, 2,9 kg",
+        "fr": "3 places, 2 entrées, double-toit 4000 mm, sol 6000 mm, 2,9 kg",
+        "it": "3 posti, 2 ingressi, telo esterno 4000 mm, pavimento 6000 mm, 2,9 kg"
       },
       "pros": {
         "de": [
-          "Viel Platz und zwei Apsiden",
-          "Umweltfreundlicher hergestellt",
-          "Komfort für Familie oder Paar mit Gepäck"
+          "Viel Reserve bei Regen: 4000 mm aussen, 6000 mm am Boden",
+          "Zwei Türen und zwei Apsiden, freistehendes Innenzelt",
+          "Alugestänge, in der Schweiz direkt bei Gigasport"
         ],
         "fr": [
-          "Beaucoup d'espace et deux absides",
-          "Fabrication plus écologique",
-          "Confort famille ou couple chargé"
+          "Beaucoup de marge sous la pluie : 4000 mm au double-toit, 6000 mm au sol",
+          "Deux portes et deux absides, chambre autoportante",
+          "Arceaux en aluminium, vendue en Suisse par Gigasport"
         ],
         "it": [
-          "Molto spazio e due absidi",
-          "Produzione più ecologica",
-          "Comfort famiglia o coppia carica"
+          "Molto margine con la pioggia: 4000 mm fuori, 6000 mm sul pavimento",
+          "Due porte e due absidi, camera autoportante",
+          "Paleria in alluminio, venduta in Svizzera da Gigasport"
         ]
       },
       "cons": {
         "de": [
-          "Schwerer, eher Auto-Camping",
-          "Grösseres Packmass"
+          "2,9 kg: auf Touren zu zweit aufteilen",
+          "Verpackt 50 cm lang"
         ],
         "fr": [
-          "Plus lourde, plutôt camping en voiture",
-          "Encombrement plus grand"
+          "2,9 kg : à répartir entre deux sacs",
+          "50 cm de long une fois pliée"
         ],
         "it": [
-          "Più pesante, più da campeggio in auto",
-          "Ingombro maggiore"
+          "2,9 kg: da dividere in due zaini",
+          "Lunga 50 cm da chiusa"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Gigasport.ch product page (specs, CHF 192.90), 2026-12-24",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B084KT91RD",
-          "affiliateUrl": "https://www.amazon.de/dp/B084KT91RD?tag=prepalp-21"
-        },
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/robens-zelt-aster-3-pro-olive-7707484.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Frobens-zelt-aster-3-pro-olive-7707484.html"
+        }
+      ]
+    },
+    {
+      "id": "easy-camp-setesdal-3",
+      "brand": "Easy Camp",
+      "model": "Setesdal 3",
+      "category": "camping-tent",
+      "price": {
+        "min": 108,
+        "max": 108
+      },
+      "checked": "2026-12-24",
+      "specs": {
+        "places": "3",
+        "saisons": "3",
+        "poids": "3.7 kg",
+        "wassersaeule": "2000 mm"
+      },
+      "bestFor": {
+        "de": "Camping neben dem Auto",
+        "fr": "Camping à côté de la voiture",
+        "it": "Campeggio accanto all’auto"
+      },
+      "keyPoints": {
+        "de": "3 Plätze, grosser Vorraum mit Boden, 2000 mm, 3,7 kg",
+        "fr": "3 places, grande abside avec tapis de sol, 2000 mm, 3,7 kg",
+        "it": "3 posti, grande abside con pavimento, 2000 mm, 3,7 kg"
+      },
+      "pros": {
+        "de": [
+          "Günstigstes Zelt unserer Auswahl",
+          "Vorraum für Schuhe und Taschen",
+          "Abgedunkeltes Innenzelt, in rund 8 Minuten aufgebaut"
+        ],
+        "fr": [
+          "La moins chère de notre sélection",
+          "Une abside pour les chaussures et les sacs",
+          "Chambre assombrie, montée en 8 minutes environ"
+        ],
+        "it": [
+          "La più economica della nostra selezione",
+          "Un’abside per scarpe e borse",
+          "Camera oscurata, montaggio in circa 8 minuti"
+        ]
+      },
+      "cons": {
+        "de": [
+          "3,7 kg: nichts für den Rucksack",
+          "Fiberglasgestänge und 2000 mm: wenig Reserve bei Sturm"
+        ],
+        "fr": [
+          "3,7 kg : pas pour le sac à dos",
+          "Arceaux en fibre de verre et 2000 mm : peu de marge en cas de tempête"
+        ],
+        "it": [
+          "3,7 kg: non è da zaino",
+          "Paleria in fibra di vetro e 2000 mm: poco margine con la tempesta"
+        ]
+      },
+      "consSource": "Gigasport.ch product page (specs, CHF 107.90), 2026-12-24",
+      "offers": [
         {
           "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-zelte%2F"
+          "url": "https://www.gigasport.ch/easy-camp-zelt-setesdal-3-olive-7707369.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Feasy-camp-zelt-setesdal-3-olive-7707369.html"
+        }
+      ]
+    },
+    {
+      "id": "primus-essential-trail",
+      "brand": "Primus",
+      "model": "Essential Trail Stove",
+      "category": "camping-stove",
+      "price": {
+        "min": 36,
+        "max": 36
+      },
+      "checked": "2026-12-24",
+      "specs": {
+        "type": "gaz",
+        "poids": "~110 g",
+        "watt": 2500
+      },
+      "bestFor": {
+        "de": "Einstieg und Notvorrat",
+        "fr": "Débuter, et la réserve d’urgence",
+        "it": "Iniziare, e le scorte d’emergenza"
+      },
+      "keyPoints": {
+        "de": "Schraubkocher mit 2500 W, 1 Liter in rund 3½ Minuten, rund 110 g",
+        "fr": "Se visse sur la cartouche, 2500 W, 1 litre en 3 min 30 environ, 110 g environ",
+        "it": "Si avvita sulla cartuccia, 2500 W, 1 litro in circa 3 minuti e mezzo, circa 110 g"
+      },
+      "pros": {
+        "de": [
+          "Günstigstes Modell unserer Auswahl",
+          "Topfauflagen, die auch vor Wind schützen",
+          "In der Schweiz direkt bei Gigasport"
+        ],
+        "fr": [
+          "Le moins cher de notre sélection",
+          "Supports de casserole qui protègent aussi du vent",
+          "Vendu directement en Suisse par Gigasport"
+        ],
+        "it": [
+          "Il più economico della nostra selezione",
+          "Supporti per pentole che riparano anche dal vento",
+          "Venduto direttamente in Svizzera da Gigasport"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Kartusche nicht dabei",
+          "Steht auf der Kartusche: weniger stabil als ein Kocher mit Schlauch"
+        ],
+        "fr": [
+          "Cartouche non fournie",
+          "Posé sur la cartouche : moins stable qu’un réchaud à tuyau"
+        ],
+        "it": [
+          "Cartuccia non compresa",
+          "Poggia sulla cartuccia: meno stabile di un fornello con tubo"
+        ]
+      },
+      "consSource": "Gigasport.ch product page (specs, CHF 35.90), 2026-12-24",
+      "offers": [
+        {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/primus-gaskocher-essential-trail-stove-keine-farbe-7835674.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fprimus-gaskocher-essential-trail-stove-keine-farbe-7835674.html"
         }
       ]
     },
@@ -1788,10 +1922,10 @@
       "model": "PocketRocket 2",
       "category": "camping-stove",
       "price": {
-        "min": 45,
-        "max": 60
+        "min": 42,
+        "max": 55
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "type": "gaz",
         "poids": "~73 g"
@@ -1825,42 +1959,102 @@
       },
       "cons": {
         "de": [
-          "Windempfindlich ohne Schutz",
+          "Windempfindlich, und ein Windschutz um die Kartusche ist tabu",
           "Weniger effizient bei Kälte"
         ],
         "fr": [
-          "Sensible au vent sans pare-vent",
+          "Sensible au vent, et le pare-vent autour de la cartouche est exclu",
           "Moins efficace par grand froid"
         ],
         "it": [
-          "Sensibile al vento senza paravento",
+          "Sensibile al vento, e il paravento attorno alla cartuccia è escluso",
           "Meno efficiente al freddo"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "MSR specs; toppreise.ch from CHF 42.40, Amazon.de EUR 52.17, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B079V1YWHL",
-          "affiliateUrl": "https://www.amazon.de/dp/B079V1YWHL?tag=prepalp-21"
-        },
+          "url": "https://www.amazon.de/dp/B01N5O7551",
+          "affiliateUrl": "https://www.amazon.de/dp/B01N5O7551?tag=prepalp-21"
+        }
+      ]
+    },
+    {
+      "id": "primus-express-spider-2",
+      "brand": "Primus",
+      "model": "Express Spider II",
+      "category": "camping-stove",
+      "price": {
+        "min": 84,
+        "max": 84
+      },
+      "checked": "2026-12-24",
+      "specs": {
+        "type": "gaz, cartouche déportée",
+        "poids": "~200 g",
+        "watt": 2000
+      },
+      "bestFor": {
+        "de": "Kälte und grössere Töpfe",
+        "fr": "Froid et grandes casseroles",
+        "it": "Freddo e pentole grandi"
+      },
+      "keyPoints": {
+        "de": "Kartusche am Schlauch, Vorheizspule, 2000 W, 1 Liter in 4 Minuten, rund 200 g",
+        "fr": "Cartouche au bout d’un tuyau, serpentin de préchauffage, 2000 W, 1 litre en 4 min, 200 g environ",
+        "it": "Cartuccia collegata con un tubo, serpentina di preriscaldo, 2000 W, 1 litro in 4 minuti, circa 200 g"
+      },
+      "pros": {
+        "de": [
+          "Steht tief und stabil, die Kartusche liegt daneben",
+          "Vorheizspule für kalte Tage",
+          "Hitzereflektor und Beutel sind dabei"
+        ],
+        "fr": [
+          "Bas et stable, la cartouche reste à côté",
+          "Serpentin de préchauffage pour les jours froids",
+          "Livré avec réflecteur de chaleur et housse"
+        ],
+        "it": [
+          "Basso e stabile, la cartuccia resta di lato",
+          "Serpentina di preriscaldo per i giorni freddi",
+          "Con riflettore di calore e custodia"
+        ]
+      },
+      "cons": {
+        "de": [
+          "Ohne Zündung: Feuerzeug einpacken",
+          "Mehr als doppelt so teuer wie der Essential Trail"
+        ],
+        "fr": [
+          "Sans allumage : prenez un briquet",
+          "Plus de deux fois le prix de l’Essential Trail"
+        ],
+        "it": [
+          "Senza accensione: porta un accendino",
+          "Costa più del doppio dell’Essential Trail"
+        ]
+      },
+      "consSource": "Gigasport.ch product page (specs, CHF 83.90), 2026-12-24",
+      "offers": [
         {
           "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+          "url": "https://www.gigasport.ch/primus-trekking-kocher-express-spider-ii-keine-farbe-7389906.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fprimus-trekking-kocher-express-spider-ii-keine-farbe-7389906.html"
         }
       ]
     },
     {
       "id": "jetboil-flash",
       "brand": "Jetboil",
-      "model": "Flash",
+      "model": "Flash 1.0L",
       "category": "camping-stove",
       "price": {
-        "min": 110,
+        "min": 118,
         "max": 140
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "type": "gaz intégré",
         "poids": "~370 g"
@@ -1906,33 +2100,28 @@
           "Più pesante e più caro"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Jetboil specs, Outdoor Life test; toppreise.ch from CHF 118, Amazon.de EUR 141.65, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B07N1SNHJJ",
-          "affiliateUrl": "https://www.amazon.de/dp/B07N1SNHJJ?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+          "url": "https://www.amazon.de/dp/B0DXQCVVYB",
+          "affiliateUrl": "https://www.amazon.de/dp/B0DXQCVVYB?tag=prepalp-21"
         }
       ]
     },
     {
       "id": "trangia-25",
       "brand": "Trangia",
-      "model": "25 Sturmkocher",
+      "model": "25-2 UL",
       "category": "camping-stove",
       "price": {
         "min": 80,
         "max": 110
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "type": "alcool",
-        "poids": "~740 g"
+        "poids": "~860 g"
       },
       "bestFor": {
         "de": "Ohne Gas, windunabhängig",
@@ -1975,17 +2164,12 @@
           "Più pesante e ingombrante"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Trangia specs (860 g); Amazon.de EUR 87.84, 2026-12-24",
       "offers": [
         {
           "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0BDR94R3R",
-          "affiliateUrl": "https://www.amazon.de/dp/B0BDR94R3R?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-kocher-zubehoer%2F"
+          "url": "https://www.amazon.de/dp/B007FQM906",
+          "affiliateUrl": "https://www.amazon.de/dp/B007FQM906?tag=prepalp-21"
         }
       ]
     },
@@ -2051,22 +2235,17 @@
           "merchant": "Gigasport",
           "url": "https://www.gigasport.ch/deuter-schlafsack-orbit-5-grad-dunkelgruen-7799038.html",
           "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fdeuter-schlafsack-orbit-5-grad-dunkelgruen-7799038.html"
-        },
-        {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0BRXKPSGV",
-          "affiliateUrl": "https://www.amazon.de/dp/B0BRXKPSGV?tag=prepalp-21"
         }
       ]
     },
     {
-      "id": "mammut-relax-fiber-3season",
-      "brand": "Mammut",
-      "model": "Relax Fiber Bag 0C",
+      "id": "deuter-orbit-0",
+      "brand": "Deuter",
+      "model": "Orbit 0°",
       "category": "sleeping-bag",
       "price": {
-        "min": 190,
-        "max": 250
+        "min": 127,
+        "max": 127
       },
       "checked": "2026-12-24",
       "specs": {
@@ -2075,57 +2254,52 @@
         "fuellung": "Kunstfaser"
       },
       "bestFor": {
-        "de": "Sommer in den Bergen und Camper",
-        "fr": "L’été en montagne et le van",
-        "it": "Estate in montagna e camper"
+        "de": "Sommernächte in den Bergen",
+        "fr": "Nuits d’été en montagne",
+        "it": "Notti d’estate in montagna"
       },
       "keyPoints": {
-        "de": "Kunstfaser, Komfort +5 °C, Limit 0 °C",
-        "fr": "Synthétique, confort +5 °C, limite 0 °C",
-        "it": "Sintetico, comfort +5 °C, limite 0 °C"
+        "de": "Kunstfaser, Komfort +5 °C, Limit 0 °C, 1,4 kg",
+        "fr": "Synthétique, confort +5 °C, limite 0 °C, 1,4 kg",
+        "it": "Sintetico, comfort +5 °C, limite 0 °C, 1,4 kg"
       },
       "pros": {
         "de": [
           "Kunstfaser verzeiht Feuchtigkeit",
-          "Pflegeleicht",
-          "Weiter Schnitt, Reissverschluss in der Mitte"
+          "Wärmekragen, Zwei-Wege-Reissverschluss",
+          "In der Schweiz direkt bei Gigasport"
         ],
         "fr": [
           "Le synthétique tolère l’humidité",
-          "Facile d’entretien",
-          "Coupe ample, fermeture au milieu"
+          "Collerette chaude, fermeture à deux curseurs",
+          "Vendu directement en Suisse par Gigasport"
         ],
         "it": [
           "Il sintetico tollera l’umidità",
-          "Facile da curare",
-          "Taglio ampio, cerniera centrale"
+          "Collare termico, cerniera a doppio cursore",
+          "Venduto direttamente in Svizzera da Gigasport"
         ]
       },
       "cons": {
         "de": [
-          "Schwerer als ein Daunenmodell",
-          "Zu kühl, sobald es gegen 0 °C geht"
+          "Zu kühl, sobald es gegen 0 °C geht",
+          "Verpackt 23 × 45 cm, für Personen bis 185 cm"
         ],
         "fr": [
-          "Plus lourd qu’un modèle en duvet",
-          "Trop frais dès qu’on approche de 0 °C"
+          "Trop frais dès qu’on approche de 0 °C",
+          "23 × 45 cm une fois rangé, pour une taille jusqu’à 185 cm"
         ],
         "it": [
-          "Più pesante di un modello in piuma",
-          "Troppo fresco vicino a 0 °C"
+          "Troppo fresco vicino a 0 °C",
+          "Chiuso misura 23 × 45 cm, per persone fino a 185 cm"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Gigasport.ch product page (ISO EN 23537 values, CHF 126.90), 2026-12-24",
       "offers": [
         {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/dp/B0842W9D4L",
-          "affiliateUrl": "https://www.amazon.de/dp/B0842W9D4L?tag=prepalp-21"
-        },
-        {
           "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
+          "url": "https://www.gigasport.ch/deuter-kunstfaserschlafsack-orbit-00-gruen-7671024.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fdeuter-kunstfaserschlafsack-orbit-00-gruen-7671024.html"
         }
       ]
     },
@@ -2135,7 +2309,7 @@
       "model": "Helium 600",
       "category": "sleeping-bag",
       "price": {
-        "min": 350,
+        "min": 390,
         "max": 450
       },
       "checked": "2026-12-24",
@@ -2150,9 +2324,9 @@
         "it": "Notti fredde di primavera e autunno"
       },
       "keyPoints": {
-        "de": "Daune, Komfort −5 °C, Limit −11 °C, rund 950 g",
-        "fr": "Duvet, confort −5 °C, limite −11 °C, environ 950 g",
-        "it": "Piuma, comfort −5 °C, limite −11 °C, circa 950 g"
+        "de": "Daune, Komfort −5 °C, Limit −11 °C, rund 1 kg",
+        "fr": "Duvet, confort −5 °C, limite −11 °C, 1 kg environ",
+        "it": "Piuma, comfort −5 °C, limite −11 °C, circa 1 kg"
       },
       "pros": {
         "de": [
@@ -2188,17 +2362,12 @@
           "Non è un vero sacco invernale"
         ]
       },
-      "consSource": "Spec comparison + press, Dec 2026",
+      "consSource": "Bergzeit.ch product page (1030 g, from CHF 394.80), 2026-12-24",
       "offers": [
         {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
-        },
-        {
-          "merchant": "Amazon",
-          "url": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag",
-          "affiliateUrl": "https://www.amazon.de/s?k=Mountain+Equipment+Helium+sleeping+bag&tag=prepalp-21"
+          "merchant": "Bergzeit",
+          "url": "https://www.bergzeit.ch/p/mountain-equipment-helium-600-schlafsack/5048505/",
+          "affiliateUrl": null
         }
       ]
     },
