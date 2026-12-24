@@ -6,19 +6,19 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const T = {
   de: {
-    id: 'einkaufsliste', h: 'Deine Einkaufsliste', p: 'Personen', d: 'Tage', sum: '{l} Liter Wasser, {k} kcal Essen (Bedarf: {n} kcal)', w: 'Wasser, 6 × 1,5 l', copy: 'Liste kopieren', done: 'Liste kopiert', fail: 'Kopieren nicht möglich', total: 'Total',
+    id: 'einkaufsliste', h: 'Deine Einkaufsliste', p: 'Personen', d: 'Tage', sum: '{l} Liter Wasser, {k} kcal Essen (Bedarf: {n} kcal)', w: 'Wasser, 6 × 1,5 l', copy: 'Liste kopieren', done: 'Liste kopiert', fail: 'Kopieren nicht möglich', total: 'Total',
     note: `Regalpreise bei Migros am ${swissDate(STOCK_CHECKED)}, ohne Aktionen. Alles lässt sich kalt essen. Kalorien gerundet, gerechnet mit 2200 kcal pro Person und Tag.`,
-    n: { oats: 'Haferflocken, 1 kg', rusk: 'Zwieback, 450 g', crisp: 'Knäckebrot, 260 g', chick: 'Kichererbsen, Dose 220 g', beans: 'Rote Bohnen, Dose 310 g', corn: 'Mais, Dose 285 g', tuna: 'Thon, Dose 150 g', milk: 'UHT-Milch, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Apfelmus, 720 g', dried: 'Dörrobst, 200 g', nuts: 'Studentenfutter, 250 g', choc: 'Milchschokolade, 300 g', jam: 'Konfitüre, 450 g', oil: 'Sonnenblumenöl, 500 ml' },
+    n: { oats: 'Haferflocken, 1 kg', rusk: 'Zwieback, 450 g', crisp: 'Knäckebrot, 260 g', chick: 'Kichererbsen, Dose 220 g', beans: 'Rote Bohnen, Dose 310 g', corn: 'Mais, Dose 285 g', tuna: 'Thon, Dose 150 g', milk: 'UHT-Milch, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Apfelmus, 720 g', dried: 'Dörrobst, 200 g', nuts: 'Studentenfutter, 250 g', choc: 'Milchschokolade, 300 g', jam: 'Konfitüre, 450 g', oil: 'Sonnenblumenöl, 500 ml' },
   },
   fr: {
-    id: 'liste-de-courses', h: 'Votre liste de courses', p: 'Personnes', d: 'Jours', sum: '{l} litres d’eau, {k} kcal de nourriture (besoin : {n} kcal)', w: 'Eau, 6 × 1,5 l', copy: 'Copier la liste', done: 'Liste copiée', fail: 'Copie impossible', total: 'Total',
+    id: 'liste-de-courses', h: 'Votre liste de courses', p: 'Personnes', d: 'Jours', sum: '{l} litres d’eau, {k} kcal de nourriture (besoin : {n} kcal)', w: 'Eau, 6 × 1,5 l', copy: 'Copier la liste', done: 'Liste copiée', fail: 'Copie impossible', total: 'Total',
     note: `Prix affichés chez Migros le ${swissDate(STOCK_CHECKED)}, sans les actions. Tout se mange froid. Calories arrondies, sur la base de 2200 kcal par personne et par jour.`,
-    n: { oats: 'Flocons d’avoine, 1 kg', rusk: 'Biscottes, 450 g', crisp: 'Pain croustillant, 260 g', chick: 'Pois chiches, boîte de 220 g', beans: 'Haricots rouges, boîte de 310 g', corn: 'Maïs, boîte de 285 g', tuna: 'Thon, boîte de 150 g', milk: 'Lait UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Compote de pommes, 720 g', dried: 'Fruits secs, 200 g', nuts: 'Noix et raisins secs, 250 g', choc: 'Chocolat au lait, 300 g', jam: 'Confiture, 450 g', oil: 'Huile de tournesol, 500 ml' },
+    n: { oats: 'Flocons d’avoine, 1 kg', rusk: 'Biscottes, 450 g', crisp: 'Pain croustillant, 260 g', chick: 'Pois chiches, boîte de 220 g', beans: 'Haricots rouges, boîte de 310 g', corn: 'Maïs, boîte de 285 g', tuna: 'Thon, boîte de 150 g', milk: 'Lait UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Compote de pommes, 720 g', dried: 'Fruits secs, 200 g', nuts: 'Noix et raisins secs, 250 g', choc: 'Chocolat au lait, 300 g', jam: 'Confiture, 450 g', oil: 'Huile de tournesol, 500 ml' },
   },
   it: {
-    id: 'lista-della-spesa', h: 'La tua lista della spesa', p: 'Persone', d: 'Giorni', sum: '{l} litri d’acqua, {k} kcal di cibo (fabbisogno: {n} kcal)', w: 'Acqua, 6 × 1,5 l', copy: 'Copia la lista', done: 'Lista copiata', fail: 'Copia non riuscita', total: 'Totale',
+    id: 'lista-della-spesa', h: 'La tua lista della spesa', p: 'Persone', d: 'Giorni', sum: '{l} litri d’acqua, {k} kcal di cibo (fabbisogno: {n} kcal)', w: 'Acqua, 6 × 1,5 l', copy: 'Copia la lista', done: 'Lista copiata', fail: 'Copia non riuscita', total: 'Totale',
     note: `Prezzi esposti da Migros il ${swissDate(STOCK_CHECKED)}, senza azioni. Tutto si può mangiare freddo. Calorie arrotondate, calcolate su 2200 kcal a persona al giorno.`,
-    n: { oats: 'Fiocchi d’avena, 1 kg', rusk: 'Fette biscottate, 450 g', crisp: 'Pane croccante, 260 g', chick: 'Ceci, lattina da 220 g', beans: 'Fagioli rossi, lattina da 310 g', corn: 'Mais, lattina da 285 g', tuna: 'Tonno, lattina da 150 g', milk: 'Latte UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Purea di mele, 720 g', dried: 'Frutta essiccata, 200 g', nuts: 'Noci e uvetta, 250 g', choc: 'Cioccolato al latte, 300 g', jam: 'Marmellata, 450 g', oil: 'Olio di girasole, 500 ml' },
+    n: { oats: 'Fiocchi d’avena, 1 kg', rusk: 'Fette biscottate, 450 g', crisp: 'Pane croccante, 260 g', chick: 'Ceci, lattina da 220 g', beans: 'Fagioli rossi, lattina da 310 g', corn: 'Mais, lattina da 285 g', tuna: 'Tonno, lattina da 150 g', milk: 'Latte UHT, 250 ml', cheese: 'Sbrinz, 100 g', apple: 'Purea di mele, 720 g', dried: 'Frutta essiccata, 200 g', nuts: 'Noci e uvetta, 250 g', choc: 'Cioccolato al latte, 300 g', jam: 'Marmellata, 450 g', oil: 'Olio di girasole, 500 ml' },
   },
 }[lang];
 const P = [1, 2, 3, 4, 5, 6], D = [3, 7, 14, 30];
