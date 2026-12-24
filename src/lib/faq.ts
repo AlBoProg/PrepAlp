@@ -46,6 +46,11 @@ export function extractFaq(body: string, maxChars = 600): QA[] {
       if (/\?\s*$/.test(h[1])) q = stripMd(h[1]);
       continue;
     }
+    // A horizontal rule ends the answer (closing note about our method).
+    if (/^---\s*$/.test(line)) {
+      flush();
+      continue;
+    }
     if (q) buf.push(line);
   }
   flush();

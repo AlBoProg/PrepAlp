@@ -1019,7 +1019,7 @@
         "terrain": "sentiers"
       },
       "bestFor": {
-        "de": "Sentiers et randos faciles",
+        "de": "Wanderwege und einfache Touren",
         "fr": "Sentiers et randos faciles",
         "it": "Sentieri e gite facili"
       },
@@ -1568,7 +1568,7 @@
         "min": 480,
         "max": 560
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "places": "2",
         "saisons": "3",
@@ -1604,15 +1604,18 @@
       "cons": {
         "de": [
           "Hoher Preis",
-          "Nicht für Hochwinter gedacht"
+          "Nicht für Hochwinter gedacht",
+          "Aussenzelt nur 1200 mm Wassersäule"
         ],
         "fr": [
           "Prix élevé",
-          "Pas conçue pour le plein hiver"
+          "Pas conçue pour le plein hiver",
+          "Double-toit à 1200 mm seulement"
         ],
         "it": [
           "Prezzo elevato",
-          "Non pensata per pieno inverno"
+          "Non pensata per pieno inverno",
+          "Telo esterno di soli 1200 mm"
         ]
       },
       "consSource": "Spec comparison + press, Dec 2026",
@@ -1983,9 +1986,9 @@
       "category": "sleeping-bag",
       "price": {
         "min": 70,
-        "max": 90
+        "max": 120
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "saison": "été",
         "confort": "~+8 °C",
@@ -2049,57 +2052,57 @@
     {
       "id": "mammut-relax-fiber-3season",
       "brand": "Mammut",
-      "model": "Relax Fiber Bag",
+      "model": "Relax Fiber Bag 0C",
       "category": "sleeping-bag",
       "price": {
-        "min": 120,
-        "max": 160
+        "min": 190,
+        "max": 250
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "saison": "3 saisons",
-        "confort": "~0 °C",
+        "confort": "+5 °C",
         "fuellung": "Kunstfaser"
       },
       "bestFor": {
-        "de": "Der Allrounder für drei Jahreszeiten",
-        "fr": "La polyvalente trois saisons",
-        "it": "Il tuttofare tre stagioni"
+        "de": "Sommer in den Bergen und Camper",
+        "fr": "L’été en montagne et le van",
+        "it": "Estate in montagna e camper"
       },
       "keyPoints": {
-        "de": "Kunstfaser-Schlafsack mit Komfort um 0 °C",
-        "fr": "Sac synthétique, confort autour de 0 °C",
-        "it": "Sacco sintetico, comfort intorno a 0 °C"
+        "de": "Kunstfaser, Komfort +5 °C, Limit 0 °C",
+        "fr": "Synthétique, confort +5 °C, limite 0 °C",
+        "it": "Sintetico, comfort +5 °C, limite 0 °C"
       },
       "pros": {
         "de": [
-          "Deckt Frühling bis Herbst ab",
           "Kunstfaser verzeiht Feuchtigkeit",
-          "Gutes Preis-Leistungs-Verhältnis"
+          "Pflegeleicht",
+          "Weiter Schnitt, Reissverschluss in der Mitte"
         ],
         "fr": [
-          "Couvre du printemps à l'automne",
-          "Le synthétique tolère l'humidité",
-          "Bon rapport qualité-prix"
+          "Le synthétique tolère l’humidité",
+          "Facile d’entretien",
+          "Coupe ample, fermeture au milieu"
         ],
         "it": [
-          "Copre dalla primavera all'autunno",
-          "Il sintetico tollera l'umidità",
-          "Buon rapporto qualità-prezzo"
+          "Il sintetico tollera l’umidità",
+          "Facile da curare",
+          "Taglio ampio, cerniera centrale"
         ]
       },
       "cons": {
         "de": [
           "Schwerer als ein Daunenmodell",
-          "Für tiefen Winter zu kühl"
+          "Zu kühl, sobald es gegen 0 °C geht"
         ],
         "fr": [
-          "Plus lourd qu'un modèle en duvet",
-          "Trop frais pour l'hiver profond"
+          "Plus lourd qu’un modèle en duvet",
+          "Trop frais dès qu’on approche de 0 °C"
         ],
         "it": [
           "Più pesante di un modello in piuma",
-          "Troppo fresco per l'inverno profondo"
+          "Troppo fresco vicino a 0 °C"
         ]
       },
       "consSource": "Spec comparison + press, Dec 2026",
@@ -2119,57 +2122,60 @@
     {
       "id": "mountain-equipment-helium",
       "brand": "Mountain Equipment",
-      "model": "Helium",
+      "model": "Helium 600",
       "category": "sleeping-bag",
       "price": {
         "min": 350,
         "max": 450
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "saison": "froid",
-        "confort": "~ -10 °C",
+        "confort": "−5 °C",
         "fuellung": "Daune"
       },
       "bestFor": {
-        "de": "Kalte Nächte und Höhe",
-        "fr": "Nuits froides et altitude",
-        "it": "Notti fredde e quota"
+        "de": "Kalte Nächte in Frühling und Herbst",
+        "fr": "Nuits froides de printemps et d’automne",
+        "it": "Notti fredde di primavera e autunno"
       },
       "keyPoints": {
-        "de": "Daunenschlafsack für tiefe Temperaturen",
-        "fr": "Sac en duvet pour températures basses",
-        "it": "Sacco in piuma per basse temperature"
+        "de": "Daune, Komfort −5 °C, Limit −11 °C, rund 950 g",
+        "fr": "Duvet, confort −5 °C, limite −11 °C, environ 950 g",
+        "it": "Piuma, comfort −5 °C, limite −11 °C, circa 950 g"
       },
       "pros": {
         "de": [
           "Sehr warm bei geringem Gewicht",
           "Kleines Packmass (Daune)",
-          "Für Winter und Höhe geeignet"
+          "Reicht bis zu leichtem Frost"
         ],
         "fr": [
           "Très chaud pour un poids réduit",
           "Petit encombrement (duvet)",
-          "Adapté hiver et altitude"
+          "Tient jusqu’à de petites gelées"
         ],
         "it": [
           "Molto caldo con peso ridotto",
           "Ingombro piccolo (piuma)",
-          "Adatto a inverno e quota"
+          "Regge fino a leggere gelate"
         ]
       },
       "cons": {
         "de": [
           "Teuer",
-          "Daune mag keine Nässe"
+          "Daune mag keine Nässe",
+          "Kein echter Winterschlafsack"
         ],
         "fr": [
           "Cher",
-          "Le duvet n'aime pas l'humidité"
+          "Le duvet n'aime pas l'humidité",
+          "Pas un vrai sac d’hiver"
         ],
         "it": [
           "Caro",
-          "La piuma non ama l'umidità"
+          "La piuma non ama l'umidità",
+          "Non è un vero sacco invernale"
         ]
       },
       "consSource": "Spec comparison + press, Dec 2026",
