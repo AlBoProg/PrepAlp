@@ -1082,7 +1082,7 @@
         "min": 200,
         "max": 250
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "cut": "mid",
         "membrane": "GTX",
@@ -1132,14 +1132,19 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/lowa-herren-wanderschuhe-renegade-evo-gtx-mid-grau-7801364.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Flowa-herren-wanderschuhe-renegade-evo-gtx-mid-grau-7801364.html",
+          "variant": {
+            "de": "Evo, Herren",
+            "fr": "Evo, homme",
+            "it": "Evo, uomo"
+          }
+        },
+        {
           "merchant": "Amazon",
           "url": "https://www.amazon.de/dp/B0DT1LXJFB",
           "affiliateUrl": "https://www.amazon.de/dp/B0DT1LXJFB?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-schuhe-trekking-wander-schuhe/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-schuhe-trekking-wander-schuhe%2F"
         }
       ]
     },
@@ -1497,9 +1502,9 @@
       "category": "trekking-poles",
       "price": {
         "min": 150,
-        "max": 190
+        "max": 195
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-24",
       "specs": {
         "material": "carbone",
         "type": "pliable"
@@ -1548,14 +1553,19 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/leki-wanderstoecke-makalu-fx-carbon-compact-olive-7760087.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fleki-wanderstoecke-makalu-fx-carbon-compact-olive-7760087.html",
+          "variant": {
+            "de": "Compact, 100–120 cm",
+            "fr": "Compact, 100–120 cm",
+            "it": "Compact, 100–120 cm"
+          }
+        },
+        {
           "merchant": "Amazon",
           "url": "https://www.amazon.de/dp/B09SQ6572J",
           "affiliateUrl": "https://www.amazon.de/dp/B09SQ6572J?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-wanderstoecke%2F"
         }
       ]
     },
@@ -2038,14 +2048,14 @@
       "consSource": "Spec comparison + press, Dec 2026",
       "offers": [
         {
+          "merchant": "Gigasport",
+          "url": "https://www.gigasport.ch/deuter-schlafsack-orbit-5-grad-dunkelgruen-7799038.html",
+          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fdeuter-schlafsack-orbit-5-grad-dunkelgruen-7799038.html"
+        },
+        {
           "merchant": "Amazon",
           "url": "https://www.amazon.de/dp/B0BRXKPSGV",
           "affiliateUrl": "https://www.amazon.de/dp/B0BRXKPSGV?tag=prepalp-21"
-        },
-        {
-          "merchant": "Gigasport",
-          "url": "https://www.gigasport.ch/shop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke/",
-          "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=22149&awinaffid=3187211&ued=https%3A%2F%2Fwww.gigasport.ch%2Fshop-sportart-outdoor-ausruestung-zubehoer-camping-trekking-schlafsaecke%2F"
         }
       ]
     },

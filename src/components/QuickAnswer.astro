@@ -86,7 +86,7 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
             <th scope="col">{s.colModel}</th>
             <th scope="col">{s.colBestFor}</th>
             <th scope="col">{s.colKey}</th>
-            <th scope="col">{s.colPrice}</th>
+            <th scope="col" class="price-d">{s.colPrice}</th>
           </tr>
         </thead>
         <tbody>
@@ -96,6 +96,7 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
             <tr>
               <th scope="row">
                 <a href={`#${productAnchor(p)}`}>{productName(p)}</a>
+                <span class="price-m">{s.priceRange(p.price.min, p.price.max)}</span>
                 {o && (
                   <a class="btn btn-sm" href={offerHref(o)} rel="nofollow sponsored noopener" target="_blank"
                     data-umami-event="clic-marchand" data-umami-event-marchand={o.merchant}
@@ -104,7 +105,7 @@ const checked = items.length ? items.map((p) => p.checked).sort().at(-1)! : null
               </th>
               <td>{p.bestFor[lang]}</td>
               <td>{p.keyPoints[lang]}</td>
-              <td class="nowrap">{s.priceRange(p.price.min, p.price.max)}</td>
+              <td class="nowrap price-d">{s.priceRange(p.price.min, p.price.max)}</td>
             </tr>
             );
           })}

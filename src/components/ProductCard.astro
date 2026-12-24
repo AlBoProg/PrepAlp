@@ -1,11 +1,15 @@
 ---
-import { getProduct, productName, productAnchor, offerHref } from '../lib/products';
+import { getProduct, productName, productAnchor, offerHref, isProductPage, isSearchPage, type Offer } from '../lib/products';
 import { t, swissDate, type Lang } from '../data/ui';
 
 interface Props { id: string; lang: Lang; rank?: number }
 const { id, lang, rank } = Astro.props;
 const p = getProduct(id);
 const s = t(lang);
+// The label must match where the link lands: the product, a search, or a whole category.
+const label = (o: Offer) => isProductPage(o.url)
+  ? s.seePrice(o.merchant) + (o.variant ? ` (${o.variant[lang]})` : '')
+  : isSearchPage(o.url) ? s.searchAt(o.merchant) : s.seeSimilar(o.merchant);
 ---
 <article class="product-card" id={productAnchor(p)}>
   <header>
@@ -33,9 +37,9 @@ const s = t(lang);
     </p>
     <div class="offers">
       {p.offers.map((o) => (
-        <a class="btn" href={offerHref(o)} rel={o.affiliateUrl ? "nofollow sponsored noopener" : "nofollow noopener"} target="_blank"
+        <a class:list={["btn", { "btn-alt": !isProductPage(o.url) }]} href={offerHref(o)} rel={o.affiliateUrl ? "nofollow sponsored noopener" : "nofollow noopener"} target="_blank"
           data-umami-event="clic-marchand" data-umami-event-marchand={o.merchant}
-          data-umami-event-produit={productName(p)} data-umami-event-emplacement="fiche">{s.seePrice(o.merchant)}</a>
+          data-umami-event-produit={productName(p)} data-umami-event-emplacement="fiche">{label(o)}</a>
       ))}
     </div>
   </footer>
